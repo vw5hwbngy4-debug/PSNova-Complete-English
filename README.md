@@ -57,6 +57,16 @@ SHA-256: ebf2cea4c8158f32557d52c58b111101c1818157d862cd7b1c570b096730e4ba
 See [BUILD.md](BUILD.md) and [INSTALL_VITA3K.md](INSTALL_VITA3K.md).
 
 ## Runtime evidence
+### 🎥 Runtime gameplay video
+
+**Phantasy Star Nova in English – Full-Game Rough Translation Gameplay**
+
+https://youtu.be/7zgZTWiC03Y
+
+This video shows the released English build running in real gameplay.
+
+GitHub repository:
+https://github.com/vw5hwbngy4-debug/PSNova-Complete-English
 
 Additional screenshots are under [`screenshots/`](screenshots/). The screenshots show live English story dialogue rendered by the full-merge build in Vita3K.
 
