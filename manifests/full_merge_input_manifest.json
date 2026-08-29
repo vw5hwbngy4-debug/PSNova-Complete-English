@@ -1,0 +1,33 @@
+{
+  "pass": 12,
+  "strategy": "APPEND_ONLY_FULL_MERGE_PRESERVE_ORIGINAL_CONTENT_OFFSETS",
+  "app": {
+    "path": "/mnt/data/NOVA_FileList_Vita.cpk",
+    "size": 2834095024,
+    "sha256": "ad85c330c3258b0f18f57dcf77736f9fbea89c40b66dfef3fbb5c4daeff77e7a",
+    "files": 87268,
+    "rmd_ids": 21377,
+    "content_offset": 5041304,
+    "old_etoc_offset": 2833396760
+  },
+  "overlay": {
+    "path": "/mnt/data/v24work/runtime/rePatch/PCSG00351/NOVA_FileList_Vita_patch.cpk",
+    "size": 606683059,
+    "sha256": "887a32c15927c227e989366f28f1624c95d7dbef9d8b781c4a6266040a160d17",
+    "files": 28115,
+    "rmd_ids": 25138
+  },
+  "translation_database_sha256": "3bddc5e284fa616259ec2502d98e1a5c5f785f87743917f9bb6e74b9c8390e4e",
+  "glyphs_sha256": "f478608ee70a5579252fbcffdae8268e49396be8925dd0183d3383d3b909758a",
+  "enabled_compiled_ids": 24850,
+  "app_direct_replacements": 20930,
+  "patch_only_additions": 3920,
+  "final_file_count": 91188,
+  "toc_size": 4844650,
+  "toc_capacity_before_original_content": 5039256,
+  "toc_zero_gap_remaining": 194606,
+  "append_payload_start": 2833396760,
+  "new_etoc_offset": 3251498872,
+  "new_etoc_size": 729611,
+  "predicted_output_size": 3252228483
+}

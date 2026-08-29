@@ -1,0 +1,1422 @@
+{
+  "recovered_basic_0000": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "\t",
+    "References": [
+      [
+        "BasicCharSet",
+        489
+      ]
+    ]
+  },
+  "recovered_basic_0001": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": " ",
+    "References": [
+      [
+        "BasicCharSet",
+        488
+      ]
+    ]
+  },
+  "recovered_basic_0002": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "!",
+    "References": [
+      [
+        "BasicCharSet",
+        497
+      ]
+    ]
+  },
+  "recovered_basic_0003": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "\"",
+    "References": [
+      [
+        "BasicCharSet",
+        658
+      ]
+    ]
+  },
+  "recovered_basic_0004": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "%",
+    "References": [
+      [
+        "BasicCharSet",
+        510
+      ]
+    ]
+  },
+  "recovered_basic_0005": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "&",
+    "References": [
+      [
+        "BasicCharSet",
+        639
+      ]
+    ]
+  },
+  "recovered_basic_0006": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "'",
+    "References": [
+      [
+        "BasicCharSet",
+        141
+      ]
+    ]
+  },
+  "recovered_basic_0007": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "(",
+    "References": [
+      [
+        "BasicCharSet",
+        645
+      ]
+    ]
+  },
+  "recovered_basic_0008": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": ")",
+    "References": [
+      [
+        "BasicCharSet",
+        499
+      ]
+    ]
+  },
+  "recovered_basic_0009": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "*",
+    "References": [
+      [
+        "BasicCharSet",
+        660
+      ]
+    ]
+  },
+  "recovered_basic_0010": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "+",
+    "References": [
+      [
+        "BasicCharSet",
+        661
+      ]
+    ]
+  },
+  "recovered_basic_0011": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": ",",
+    "References": [
+      [
+        "BasicCharSet",
+        640
+      ]
+    ]
+  },
+  "recovered_basic_0012": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "-",
+    "References": [
+      [
+        "BasicCharSet",
+        139
+      ]
+    ]
+  },
+  "recovered_basic_0013": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": ".",
+    "References": [
+      [
+        "BasicCharSet",
+        140
+      ]
+    ]
+  },
+  "recovered_basic_0014": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "/",
+    "References": [
+      [
+        "BasicCharSet",
+        681
+      ]
+    ]
+  },
+  "recovered_basic_0015": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "0",
+    "References": [
+      [
+        "BasicCharSet",
+        129
+      ]
+    ]
+  },
+  "recovered_basic_0016": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "1",
+    "References": [
+      [
+        "BasicCharSet",
+        130
+      ]
+    ]
+  },
+  "recovered_basic_0017": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "2",
+    "References": [
+      [
+        "BasicCharSet",
+        131
+      ]
+    ]
+  },
+  "recovered_basic_0018": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "3",
+    "References": [
+      [
+        "BasicCharSet",
+        132
+      ]
+    ]
+  },
+  "recovered_basic_0019": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "4",
+    "References": [
+      [
+        "BasicCharSet",
+        133
+      ]
+    ]
+  },
+  "recovered_basic_0020": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "5",
+    "References": [
+      [
+        "BasicCharSet",
+        134
+      ]
+    ]
+  },
+  "recovered_basic_0021": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "6",
+    "References": [
+      [
+        "BasicCharSet",
+        135
+      ]
+    ]
+  },
+  "recovered_basic_0022": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "7",
+    "References": [
+      [
+        "BasicCharSet",
+        136
+      ]
+    ]
+  },
+  "recovered_basic_0023": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "8",
+    "References": [
+      [
+        "BasicCharSet",
+        137
+      ]
+    ]
+  },
+  "recovered_basic_0024": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "9",
+    "References": [
+      [
+        "BasicCharSet",
+        138
+      ]
+    ]
+  },
+  "recovered_basic_0025": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": ":",
+    "References": [
+      [
+        "BasicCharSet",
+        641
+      ]
+    ]
+  },
+  "recovered_basic_0026": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": ";",
+    "References": [
+      [
+        "BasicCharSet",
+        642
+      ]
+    ]
+  },
+  "recovered_basic_0027": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": ">",
+    "References": [
+      [
+        "BasicCharSet",
+        501
+      ]
+    ]
+  },
+  "recovered_basic_0028": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "?",
+    "References": [
+      [
+        "BasicCharSet",
+        495
+      ]
+    ]
+  },
+  "recovered_basic_0029": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "A",
+    "References": [
+      [
+        "BasicCharSet",
+        142
+      ]
+    ]
+  },
+  "recovered_basic_0030": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "B",
+    "References": [
+      [
+        "BasicCharSet",
+        143
+      ]
+    ]
+  },
+  "recovered_basic_0031": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "C",
+    "References": [
+      [
+        "BasicCharSet",
+        144
+      ]
+    ]
+  },
+  "recovered_basic_0032": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "D",
+    "References": [
+      [
+        "BasicCharSet",
+        145
+      ]
+    ]
+  },
+  "recovered_basic_0033": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "E",
+    "References": [
+      [
+        "BasicCharSet",
+        146
+      ]
+    ]
+  },
+  "recovered_basic_0034": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "F",
+    "References": [
+      [
+        "BasicCharSet",
+        147
+      ]
+    ]
+  },
+  "recovered_basic_0035": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "G",
+    "References": [
+      [
+        "BasicCharSet",
+        148
+      ]
+    ]
+  },
+  "recovered_basic_0036": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "H",
+    "References": [
+      [
+        "BasicCharSet",
+        149
+      ]
+    ]
+  },
+  "recovered_basic_0037": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "I",
+    "References": [
+      [
+        "BasicCharSet",
+        150
+      ]
+    ]
+  },
+  "recovered_basic_0038": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "J",
+    "References": [
+      [
+        "BasicCharSet",
+        151
+      ]
+    ]
+  },
+  "recovered_basic_0039": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "K",
+    "References": [
+      [
+        "BasicCharSet",
+        152
+      ]
+    ]
+  },
+  "recovered_basic_0040": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "L",
+    "References": [
+      [
+        "BasicCharSet",
+        153
+      ]
+    ]
+  },
+  "recovered_basic_0041": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "M",
+    "References": [
+      [
+        "BasicCharSet",
+        154
+      ]
+    ]
+  },
+  "recovered_basic_0042": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "N",
+    "References": [
+      [
+        "BasicCharSet",
+        155
+      ]
+    ]
+  },
+  "recovered_basic_0043": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "O",
+    "References": [
+      [
+        "BasicCharSet",
+        156
+      ]
+    ]
+  },
+  "recovered_basic_0044": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "P",
+    "References": [
+      [
+        "BasicCharSet",
+        157
+      ]
+    ]
+  },
+  "recovered_basic_0045": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "Q",
+    "References": [
+      [
+        "BasicCharSet",
+        158
+      ]
+    ]
+  },
+  "recovered_basic_0046": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "R",
+    "References": [
+      [
+        "BasicCharSet",
+        159
+      ]
+    ]
+  },
+  "recovered_basic_0047": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "S",
+    "References": [
+      [
+        "BasicCharSet",
+        160
+      ]
+    ]
+  },
+  "recovered_basic_0048": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "T",
+    "References": [
+      [
+        "BasicCharSet",
+        161
+      ]
+    ]
+  },
+  "recovered_basic_0049": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "U",
+    "References": [
+      [
+        "BasicCharSet",
+        162
+      ]
+    ]
+  },
+  "recovered_basic_0050": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "V",
+    "References": [
+      [
+        "BasicCharSet",
+        163
+      ]
+    ]
+  },
+  "recovered_basic_0051": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "W",
+    "References": [
+      [
+        "BasicCharSet",
+        164
+      ]
+    ]
+  },
+  "recovered_basic_0052": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "X",
+    "References": [
+      [
+        "BasicCharSet",
+        165
+      ]
+    ]
+  },
+  "recovered_basic_0053": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "Y",
+    "References": [
+      [
+        "BasicCharSet",
+        166
+      ]
+    ]
+  },
+  "recovered_basic_0054": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "Z",
+    "References": [
+      [
+        "BasicCharSet",
+        167
+      ]
+    ]
+  },
+  "recovered_basic_0055": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "[",
+    "References": [
+      [
+        "BasicCharSet",
+        649
+      ]
+    ]
+  },
+  "recovered_basic_0056": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "]",
+    "References": [
+      [
+        "BasicCharSet",
+        503
+      ]
+    ]
+  },
+  "recovered_basic_0057": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "_",
+    "References": [
+      [
+        "BasicCharSet",
+        684
+      ]
+    ]
+  },
+  "recovered_basic_0058": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "a",
+    "References": [
+      [
+        "BasicCharSet",
+        168
+      ]
+    ]
+  },
+  "recovered_basic_0059": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "b",
+    "References": [
+      [
+        "BasicCharSet",
+        169
+      ]
+    ]
+  },
+  "recovered_basic_0060": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "c",
+    "References": [
+      [
+        "BasicCharSet",
+        170
+      ]
+    ]
+  },
+  "recovered_basic_0061": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "d",
+    "References": [
+      [
+        "BasicCharSet",
+        171
+      ]
+    ]
+  },
+  "recovered_basic_0062": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "e",
+    "References": [
+      [
+        "BasicCharSet",
+        172
+      ]
+    ]
+  },
+  "recovered_basic_0063": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "f",
+    "References": [
+      [
+        "BasicCharSet",
+        173
+      ]
+    ]
+  },
+  "recovered_basic_0064": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "g",
+    "References": [
+      [
+        "BasicCharSet",
+        174
+      ]
+    ]
+  },
+  "recovered_basic_0065": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "h",
+    "References": [
+      [
+        "BasicCharSet",
+        175
+      ]
+    ]
+  },
+  "recovered_basic_0066": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "i",
+    "References": [
+      [
+        "BasicCharSet",
+        176
+      ]
+    ]
+  },
+  "recovered_basic_0067": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "j",
+    "References": [
+      [
+        "BasicCharSet",
+        177
+      ]
+    ]
+  },
+  "recovered_basic_0068": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "k",
+    "References": [
+      [
+        "BasicCharSet",
+        178
+      ]
+    ]
+  },
+  "recovered_basic_0069": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "l",
+    "References": [
+      [
+        "BasicCharSet",
+        179
+      ]
+    ]
+  },
+  "recovered_basic_0070": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "m",
+    "References": [
+      [
+        "BasicCharSet",
+        180
+      ]
+    ]
+  },
+  "recovered_basic_0071": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "n",
+    "References": [
+      [
+        "BasicCharSet",
+        181
+      ]
+    ]
+  },
+  "recovered_basic_0072": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "o",
+    "References": [
+      [
+        "BasicCharSet",
+        182
+      ]
+    ]
+  },
+  "recovered_basic_0073": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "p",
+    "References": [
+      [
+        "BasicCharSet",
+        183
+      ]
+    ]
+  },
+  "recovered_basic_0074": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "q",
+    "References": [
+      [
+        "BasicCharSet",
+        184
+      ]
+    ]
+  },
+  "recovered_basic_0075": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "r",
+    "References": [
+      [
+        "BasicCharSet",
+        185
+      ]
+    ]
+  },
+  "recovered_basic_0076": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "s",
+    "References": [
+      [
+        "BasicCharSet",
+        186
+      ]
+    ]
+  },
+  "recovered_basic_0077": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "t",
+    "References": [
+      [
+        "BasicCharSet",
+        187
+      ]
+    ]
+  },
+  "recovered_basic_0078": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "u",
+    "References": [
+      [
+        "BasicCharSet",
+        188
+      ]
+    ]
+  },
+  "recovered_basic_0079": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "v",
+    "References": [
+      [
+        "BasicCharSet",
+        189
+      ]
+    ]
+  },
+  "recovered_basic_0080": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "w",
+    "References": [
+      [
+        "BasicCharSet",
+        190
+      ]
+    ]
+  },
+  "recovered_basic_0081": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "x",
+    "References": [
+      [
+        "BasicCharSet",
+        191
+      ]
+    ]
+  },
+  "recovered_basic_0082": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "y",
+    "References": [
+      [
+        "BasicCharSet",
+        192
+      ]
+    ]
+  },
+  "recovered_basic_0083": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "z",
+    "References": [
+      [
+        "BasicCharSet",
+        193
+      ]
+    ]
+  },
+  "recovered_basic_0084": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "®",
+    "References": [
+      [
+        "BasicCharSet",
+        913
+      ]
+    ]
+  },
+  "recovered_basic_0085": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "×",
+    "References": [
+      [
+        "BasicCharSet",
+        690
+      ]
+    ]
+  },
+  "recovered_basic_0086": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "α",
+    "References": [
+      [
+        "BasicCharSet",
+        915
+      ]
+    ]
+  },
+  "recovered_basic_0087": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "β",
+    "References": [
+      [
+        "BasicCharSet",
+        920
+      ]
+    ]
+  },
+  "recovered_basic_0088": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "’",
+    "References": [
+      [
+        "BasicCharSet",
+        141
+      ]
+    ]
+  },
+  "recovered_basic_0089": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "“",
+    "References": [
+      [
+        "BasicCharSet",
+        658
+      ]
+    ]
+  },
+  "recovered_basic_0090": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "”",
+    "References": [
+      [
+        "BasicCharSet",
+        659
+      ]
+    ]
+  },
+  "recovered_basic_0091": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "•",
+    "References": [
+      [
+        "BasicCharSet",
+        660
+      ]
+    ]
+  },
+  "recovered_basic_0092": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "…",
+    "References": [
+      [
+        "BasicCharSet",
+        688
+      ]
+    ]
+  },
+  "recovered_basic_0093": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "※",
+    "References": [
+      [
+        "BasicCharSet",
+        947
+      ]
+    ]
+  },
+  "recovered_basic_0094": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "→",
+    "References": [
+      [
+        "BasicCharSet",
+        917
+      ]
+    ]
+  },
+  "recovered_basic_0095": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "■",
+    "References": [
+      [
+        "BasicCharSet",
+        913
+      ]
+    ]
+  },
+  "recovered_basic_0096": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "□",
+    "References": [
+      [
+        "BasicCharSet",
+        919
+      ]
+    ]
+  },
+  "recovered_basic_0097": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "★",
+    "References": [
+      [
+        "BasicCharSet",
+        756
+      ]
+    ]
+  },
+  "recovered_basic_0098": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "☆",
+    "References": [
+      [
+        "BasicCharSet",
+        756
+      ]
+    ]
+  },
+  "recovered_basic_0099": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "♪",
+    "References": [
+      [
+        "BasicCharSet",
+        689
+      ]
+    ]
+  },
+  "recovered_basic_0100": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "「",
+    "References": [
+      [
+        "BasicCharSet",
+        653
+      ]
+    ]
+  },
+  "recovered_basic_0101": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "」",
+    "References": [
+      [
+        "BasicCharSet",
+        507
+      ]
+    ]
+  },
+  "recovered_basic_0102": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "『",
+    "References": [
+      [
+        "BasicCharSet",
+        654
+      ]
+    ]
+  },
+  "recovered_basic_0103": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "』",
+    "References": [
+      [
+        "BasicCharSet",
+        508
+      ]
+    ]
+  },
+  "recovered_basic_0104": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "【",
+    "References": [
+      [
+        "BasicCharSet",
+        913
+      ]
+    ]
+  },
+  "recovered_basic_0105": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "】",
+    "References": [
+      [
+        "BasicCharSet",
+        916
+      ]
+    ]
+  },
+  "recovered_basic_0106": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "！",
+    "References": [
+      [
+        "BasicCharSet",
+        498
+      ]
+    ]
+  },
+  "recovered_basic_0107": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "＆",
+    "References": [
+      [
+        "BasicCharSet",
+        667
+      ]
+    ]
+  },
+  "recovered_basic_0108": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "＊",
+    "References": [
+      [
+        "BasicCharSet",
+        672
+      ]
+    ]
+  },
+  "recovered_basic_0109": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "１",
+    "References": [
+      [
+        "BasicCharSet",
+        694
+      ]
+    ]
+  },
+  "recovered_basic_0110": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "２",
+    "References": [
+      [
+        "BasicCharSet",
+        695
+      ]
+    ]
+  },
+  "recovered_basic_0111": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "：",
+    "References": [
+      [
+        "BasicCharSet",
+        668
+      ]
+    ]
+  },
+  "recovered_basic_0112": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "Ａ",
+    "References": [
+      [
+        "BasicCharSet",
+        703
+      ]
+    ]
+  },
+  "recovered_basic_0113": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "Ｂ",
+    "References": [
+      [
+        "BasicCharSet",
+        704
+      ]
+    ]
+  },
+  "recovered_basic_0114": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "Ｃ",
+    "References": [
+      [
+        "BasicCharSet",
+        705
+      ]
+    ]
+  },
+  "recovered_basic_0115": {
+    "Filename": "RECOVERED_OR_ALIAS",
+    "Text": "～",
+    "References": [
+      [
+        "BasicCharSet",
+        687
+      ]
+    ]
+  },
+  "recovered_ruby_0116": {
+    "Filename": "RECOVERED",
+    "Text": "あ",
+    "References": [
+      [
+        "BasicRubySet",
+        2177
+      ]
+    ]
+  },
+  "recovered_ruby_0117": {
+    "Filename": "RECOVERED",
+    "Text": "い",
+    "References": [
+      [
+        "BasicRubySet",
+        2178
+      ]
+    ]
+  },
+  "recovered_ruby_0118": {
+    "Filename": "RECOVERED",
+    "Text": "う",
+    "References": [
+      [
+        "BasicRubySet",
+        2179
+      ]
+    ]
+  },
+  "recovered_ruby_0119": {
+    "Filename": "RECOVERED",
+    "Text": "か",
+    "References": [
+      [
+        "BasicRubySet",
+        2182
+      ]
+    ]
+  },
+  "recovered_ruby_0120": {
+    "Filename": "RECOVERED",
+    "Text": "く",
+    "References": [
+      [
+        "BasicRubySet",
+        2184
+      ]
+    ]
+  },
+  "recovered_ruby_0121": {
+    "Filename": "RECOVERED",
+    "Text": "こ",
+    "References": [
+      [
+        "BasicRubySet",
+        2186
+      ]
+    ]
+  },
+  "recovered_ruby_0122": {
+    "Filename": "RECOVERED",
+    "Text": "し",
+    "References": [
+      [
+        "BasicRubySet",
+        2188
+      ]
+    ]
+  },
+  "recovered_ruby_0123": {
+    "Filename": "RECOVERED",
+    "Text": "じ",
+    "References": [
+      [
+        "BasicRubySet",
+        2229
+      ]
+    ]
+  },
+  "recovered_ruby_0124": {
+    "Filename": "RECOVERED",
+    "Text": "せ",
+    "References": [
+      [
+        "BasicRubySet",
+        2190
+      ]
+    ]
+  },
+  "recovered_ruby_0125": {
+    "Filename": "RECOVERED",
+    "Text": "た",
+    "References": [
+      [
+        "BasicRubySet",
+        2192
+      ]
+    ]
+  },
+  "recovered_ruby_0126": {
+    "Filename": "RECOVERED",
+    "Text": "ち",
+    "References": [
+      [
+        "BasicRubySet",
+        2193
+      ]
+    ]
+  },
+  "recovered_ruby_0127": {
+    "Filename": "RECOVERED",
+    "Text": "っ",
+    "References": [
+      [
+        "BasicRubySet",
+        2256
+      ]
+    ]
+  },
+  "recovered_ruby_0128": {
+    "Filename": "RECOVERED",
+    "Text": "つ",
+    "References": [
+      [
+        "BasicRubySet",
+        2194
+      ]
+    ]
+  },
+  "recovered_ruby_0129": {
+    "Filename": "RECOVERED",
+    "Text": "と",
+    "References": [
+      [
+        "BasicRubySet",
+        2196
+      ]
+    ]
+  },
+  "recovered_ruby_0130": {
+    "Filename": "RECOVERED",
+    "Text": "ね",
+    "References": [
+      [
+        "BasicRubySet",
+        2200
+      ]
+    ]
+  },
+  "recovered_ruby_0131": {
+    "Filename": "RECOVERED",
+    "Text": "び",
+    "References": [
+      [
+        "BasicRubySet",
+        2239
+      ]
+    ]
+  },
+  "recovered_ruby_0132": {
+    "Filename": "RECOVERED",
+    "Text": "ふ",
+    "References": [
+      [
+        "BasicRubySet",
+        2204
+      ]
+    ]
+  },
+  "recovered_ruby_0133": {
+    "Filename": "RECOVERED",
+    "Text": "べ",
+    "References": [
+      [
+        "BasicRubySet",
+        2241
+      ]
+    ]
+  },
+  "recovered_ruby_0134": {
+    "Filename": "RECOVERED",
+    "Text": "ほ",
+    "References": [
+      [
+        "BasicRubySet",
+        2206
+      ]
+    ]
+  },
+  "recovered_ruby_0135": {
+    "Filename": "RECOVERED",
+    "Text": "ぼ",
+    "References": [
+      [
+        "BasicRubySet",
+        2242
+      ]
+    ]
+  },
+  "recovered_ruby_0136": {
+    "Filename": "RECOVERED",
+    "Text": "や",
+    "References": [
+      [
+        "BasicRubySet",
+        2212
+      ]
+    ]
+  },
+  "recovered_ruby_0137": {
+    "Filename": "RECOVERED",
+    "Text": "ょ",
+    "References": [
+      [
+        "BasicRubySet",
+        2255
+      ]
+    ]
+  },
+  "recovered_ruby_0138": {
+    "Filename": "RECOVERED",
+    "Text": "ら",
+    "References": [
+      [
+        "BasicRubySet",
+        2215
+      ]
+    ]
+  },
+  "recovered_ruby_0139": {
+    "Filename": "RECOVERED",
+    "Text": "れ",
+    "References": [
+      [
+        "BasicRubySet",
+        2218
+      ]
+    ]
+  },
+  "recovered_ruby_0140": {
+    "Filename": "RECOVERED",
+    "Text": "わ",
+    "References": [
+      [
+        "BasicRubySet",
+        2220
+      ]
+    ]
+  },
+  "recovered_ruby_0141": {
+    "Filename": "RECOVERED",
+    "Text": "ん",
+    "References": [
+      [
+        "BasicRubySet",
+        2222
+      ]
+    ]
+  }
+}

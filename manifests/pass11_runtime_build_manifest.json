@@ -1,0 +1,41 @@
+{
+  "translation_database_sha256": "3bddc5e284fa616259ec2502d98e1a5c5f785f87743917f9bb6e74b9c8390e4e",
+  "definitive_translations_sha256": "3bddc5e284fa616259ec2502d98e1a5c5f785f87743917f9bb6e74b9c8390e4e",
+  "glyphs_json_sha256": "f478608ee70a5579252fbcffdae8268e49396be8925dd0183d3383d3b909758a",
+  "canonical_source_manifest_sha256": "1c845172139e9278750a7db686f65eca06d2d9a598d926fd4909a26317528f7c",
+  "compiled_rmd_count": 24850,
+  "compiled_manifest_sha256": "08ea40291c28441c303c22462c16c5dd6a5d176e8bc466cd52e20708e51e34d5",
+  "compile_failures": 0,
+  "patch_source_sha256": "50c733ec4ab5ccc57c6d7e1e0f30d6b8dca2f0ad8104a00f31ca33294bd0466a",
+  "final_patch_cpk_sha256": "887a32c15927c227e989366f28f1624c95d7dbef9d8b781c4a6266040a160d17",
+  "final_patch_cpk_size": 606683059,
+  "final_patch_cpk_files": 28115,
+  "effective_translated_runtime_ids": 24850,
+  "runtime_test_status": "READY_FOR_DEVICE_TEST",
+  "build_tools": {
+    "rmd_inserter": "tools/psnova_textinserter_py.py (C#-compatible reconstructed)",
+    "cpk_builder": "tools/build_runtime_cpk.py (mode-1 @UTF/TOC/ETOC builder preserving raw public-patch payloads)"
+  },
+  "build_commands": [
+    "PSNOVA_SCRIPTS=/mnt/data/PSNova_Canonical_FullTest/scripts python tools/psnova_textinserter_py.py",
+    "python tools/build_runtime_cpk.py",
+    "python tools/finalize_runtime_build.py"
+  ],
+  "translation_status": "COMPLETE",
+  "rmd_validation": "PASS",
+  "patch_cpk_validation": "PASS",
+  "translation_queue": 0,
+  "compile_text_normalizations": 7,
+  "v22_translation_database_sha256": "47d09ffc779a18746f56f93b76862b39d0d52c65bba87b539761413d66b789ad",
+  "v23_translation_database_sha256": "3bddc5e284fa616259ec2502d98e1a5c5f785f87743917f9bb6e74b9c8390e4e",
+  "glyph_status": "RECONSTRUCTED",
+  "glyph_source": "RECONSTRUCTED_MINIMAL_FROM_KNOWN_PLAINTEXT_RMDS_WITH_VISUAL_ALIASES",
+  "glyph_coverage": {
+    "normal": "116/116",
+    "ruby": "26/26",
+    "unmapped": []
+  },
+  "minimal_translation_repairs": 7,
+  "rmd_build_status": "COMPLETE",
+  "patch_cpk_status": "BUILT"
+}

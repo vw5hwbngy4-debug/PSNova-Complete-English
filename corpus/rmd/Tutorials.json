@@ -1,0 +1,1387 @@
+{
+  "770000": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "770001": {
+    "OriginalText": "『移動とカメラ燥作』",
+    "Text": "[Moving and Camera Usage]",
+    "Enabled": true
+  },
+  "770002": {
+    "OriginalText": "『ハンターとレンジャーの攻撃』",
+    "Text": "[Attacking as a Hunter/Ranger]",
+    "Enabled": true
+  },
+  "770003": {
+    "OriginalText": "『ハンターの回避』",
+    "Text": "[Dodging as a Hunter]",
+    "Enabled": true
+  },
+  "770004": {
+    "OriginalText": "『ジャストアタックとサブパレット』",
+    "Text": "[Just Attacks and Subpalette]",
+    "Enabled": true
+  },
+  "770005": {
+    "OriginalText": "『武器切り替えとロックオン』",
+    "Text": "[Weapon Switching and Lock-on]",
+    "Enabled": true
+  },
+  "770006": {
+    "OriginalText": "『グランアーツ』",
+    "Text": "[Gran Arts]",
+    "Enabled": true
+  },
+  "770007": {
+    "OriginalText": "『テクニック』",
+    "Text": "[Techniques]",
+    "Enabled": true
+  },
+  "770008": {
+    "OriginalText": "『チェインとグランバースト』",
+    "Text": "[Chain and Gran BURST]",
+    "Enabled": true
+  },
+  "770009": {
+    "OriginalText": "『戦闘不能』",
+    "Text": "[Incapacitation]",
+    "Enabled": true
+  },
+  "770010": {
+    "OriginalText": "『状態異常』",
+    "Text": "[Status Ailments]",
+    "Enabled": true
+  },
+  "770011": {
+    "OriginalText": "『グランリンク』",
+    "Text": "[Gran Link]",
+    "Enabled": true
+  },
+  "770012": {
+    "OriginalText": "『攻撃について』",
+    "Text": "[Attacking]",
+    "Enabled": true
+  },
+  "770013": {
+    "OriginalText": "『ステップアタック』",
+    "Text": "[Step Attack]",
+    "Enabled": true
+  },
+  "770014": {
+    "OriginalText": "『ジャストガード』",
+    "Text": "[Just Guard]",
+    "Enabled": true
+  },
+  "770015": {
+    "OriginalText": "『ハンター』",
+    "Text": "[Hunter]",
+    "Enabled": true
+  },
+  "770016": {
+    "OriginalText": "『レンジャー』",
+    "Text": "[Ranger]",
+    "Enabled": true
+  },
+  "770017": {
+    "OriginalText": "『フォース』",
+    "Text": "[Force]",
+    "Enabled": true
+  },
+  "770018": {
+    "OriginalText": "『バスター』",
+    "Text": "[Buster]",
+    "Enabled": true
+  },
+  "770019": {
+    "OriginalText": "『バスター』",
+    "Text": "[Buster]",
+    "Enabled": true
+  },
+  "770020": {
+    "OriginalText": "『ムービングショット』",
+    "Text": "[Moving Shot]",
+    "Enabled": true
+  },
+  "770021": {
+    "OriginalText": "『ヘイロウ』",
+    "Text": "[Halo]",
+    "Enabled": true
+  },
+  "770022": {
+    "OriginalText": "『リングフィールド』",
+    "Text": "[Ring Field]",
+    "Enabled": true
+  },
+  "770023": {
+    "OriginalText": "『パイルとバスター』",
+    "Text": "[Pile and Buster]",
+    "Enabled": true
+  },
+  "770024": {
+    "OriginalText": "『ブーストエネミー』",
+    "Text": "[Boosted Enemy]",
+    "Enabled": true
+  },
+  "770025": {
+    "OriginalText": "『レアエネミー』",
+    "Text": "[Rare Enemy]",
+    "Enabled": true
+  },
+  "770026": {
+    "OriginalText": "『部位破壊』",
+    "Text": "[Part Destruction]",
+    "Enabled": true
+  },
+  "770027": {
+    "OriginalText": "『設定とヘルプ』",
+    "Text": "[Options and Help]",
+    "Enabled": true
+  },
+  "770028": {
+    "OriginalText": "『マルチプレイとゲストクルー』",
+    "Text": "[Multiplayer and Guest Crew]",
+    "Enabled": true
+  },
+  "770029": {
+    "OriginalText": "『クエストの受け方』",
+    "Text": "[Starting Quests]",
+    "Enabled": true
+  },
+  "770030": {
+    "OriginalText": "『スキルボード』",
+    "Text": "[Skill Board]",
+    "Enabled": true
+  },
+  "770031": {
+    "OriginalText": "『スキルボードの拡張と切替』",
+    "Text": "[Skill Board Expansion and Switching]",
+    "Enabled": true
+  },
+  "770032": {
+    "OriginalText": "『コールドスリープからの解凍』",
+    "Text": "[Defrosting From Cold Sleep]",
+    "Enabled": true
+  },
+  "770033": {
+    "OriginalText": "『施設の開発』",
+    "Text": "[Facility Development]",
+    "Enabled": true
+  },
+  "770034": {
+    "OriginalText": "『施設の配置と移動』",
+    "Text": "[Moving and Placing Facilities]",
+    "Enabled": true
+  },
+  "770035": {
+    "OriginalText": "『クルーの配属』",
+    "Text": "[Crew Assignment]",
+    "Enabled": true
+  },
+  "770036": {
+    "OriginalText": "『クラスカウンター』",
+    "Text": "[Class Counter]",
+    "Enabled": true
+  },
+  "770037": {
+    "OriginalText": "『食堂』",
+    "Text": "[Restaurant]",
+    "Enabled": true
+  },
+  "770038": {
+    "OriginalText": "『武器ショップ』",
+    "Text": "[Weapon Shop]",
+    "Enabled": true
+  },
+  "770039": {
+    "OriginalText": "『アタッチパーツ』",
+    "Text": "[Attachments]",
+    "Enabled": true
+  },
+  "770040": {
+    "OriginalText": "『武器カスタマイズ』",
+    "Text": "[Weapon Customization]",
+    "Enabled": true
+  },
+  "770041": {
+    "OriginalText": "『防具ショップ』",
+    "Text": "[Shield Shop]",
+    "Enabled": true
+  },
+  "770042": {
+    "OriginalText": "『アイテムショップ』",
+    "Text": "[Item Shop]",
+    "Enabled": true
+  },
+  "770043": {
+    "OriginalText": "『コスチュームショップ』",
+    "Text": "[Costume Shop]",
+    "Enabled": true
+  },
+  "770044": {
+    "OriginalText": "『エステ』",
+    "Text": "[Makeover Shop]",
+    "Enabled": true
+  },
+  "770045": {
+    "OriginalText": "『スタイル』",
+    "Text": "[Styles]",
+    "Enabled": true
+  },
+  "770046": {
+    "OriginalText": "『特微』",
+    "Text": "[Skills]",
+    "Enabled": true
+  },
+  "770047": {
+    "OriginalText": "『倉庫と一時倉庫』",
+    "Text": "[Storage and Temp Storage]",
+    "Enabled": true
+  },
+  "770048": {
+    "OriginalText": "『メインメニュー』",
+    "Text": "[Main Menu]",
+    "Enabled": true
+  },
+  "770049": {
+    "OriginalText": "『プロミスオーダー』",
+    "Text": "[Promise Orders]",
+    "Enabled": true
+  },
+  "770050": {
+    "OriginalText": "フィルディアの依頼",
+    "Text": "Fildia's Request",
+    "Enabled": true
+  },
+  "770051": {
+    "OriginalText": "グランド・アクトⅡ開始！！",
+    "Text": "Grand Act II Begins!!",
+    "Enabled": true
+  },
+  "770052": {
+    "OriginalText": "『グランブースター』",
+    "Text": "[Gran Booster]",
+    "Enabled": true
+  },
+  "770053": {
+    "OriginalText": "『アイテム探知伝置』",
+    "Text": "[Item Detection System]",
+    "Enabled": true
+  },
+  "770054": {
+    "OriginalText": "『エネミーレーダー』",
+    "Text": "[Enemy Radar]",
+    "Enabled": true
+  },
+  "770055": {
+    "OriginalText": "『バースト加速伝置』",
+    "Text": "BURST Acceleration Device",
+    "Enabled": true
+  },
+  "770056": {
+    "OriginalText": "『探索隊』",
+    "Text": "Search Team",
+    "Enabled": true
+  },
+  "770057": {
+    "OriginalText": "『ギガンテス捕獲所』",
+    "Text": "[Gigantes Capture Facility]",
+    "Enabled": true
+  },
+  "770058": {
+    "OriginalText": "『シアタースコープ』",
+    "Text": "Theater Terminal",
+    "Enabled": true
+  },
+  "770059": {
+    "OriginalText": "クラスカウンターへ",
+    "Text": "To Class Counter",
+    "Enabled": true
+  },
+  "770060": {
+    "OriginalText": "新しい任務",
+    "Text": "New Duties",
+    "Enabled": true
+  },
+  "770061": {
+    "OriginalText": "上層の開放",
+    "Text": "Upper Level Opened",
+    "Enabled": true
+  },
+  "770062": {
+    "OriginalText": "下層の開放",
+    "Text": "Lower Level Opened",
+    "Enabled": true
+  },
+  "770063": {
+    "OriginalText": "フィルディアの元へ",
+    "Text": "Fildia's Location",
+    "Enabled": true
+  },
+  "770064": {
+    "OriginalText": "レイヴァンの助手の元へ",
+    "Text": "Raven's Assistant's Position",
+    "Enabled": true
+  },
+  "770065": {
+    "OriginalText": "クエストゲートへ",
+    "Text": "Quest Gate",
+    "Enabled": true
+  },
+  "770066": {
+    "OriginalText": "コールドスリープルームへ",
+    "Text": "Cold Sleep Chamber",
+    "Enabled": true
+  },
+  "770067": {
+    "OriginalText": "マルチプレイルームへ",
+    "Text": "Multiplayer Room",
+    "Enabled": true
+  },
+  "770068": {
+    "OriginalText": "新しい世界へ",
+    "Text": "To the New World",
+    "Enabled": true
+  },
+  "770069": {
+    "OriginalText": "インフォメーション",
+    "Text": "Information",
+    "Enabled": true
+  },
+  "770070": {
+    "OriginalText": "『グラン』",
+    "Text": "Gran",
+    "Enabled": true
+  },
+  "770071": {
+    "OriginalText": "『戦闘演習２：テクニック』",
+    "Text": "Battle Excerise 2: Techniques",
+    "Enabled": true
+  },
+  "770072": {
+    "OriginalText": "『戦闘演習３：ガード』",
+    "Text": "Battle Excerise 3: Guard",
+    "Enabled": true
+  },
+  "770073": {
+    "OriginalText": "ＰＳＯ２連動特典解放",
+    "Text": "PSO2 Save Bonus Award",
+    "Enabled": true
+  },
+  "770074": {
+    "OriginalText": "『クエストインフォメーション』",
+    "Text": "[Quest Information]",
+    "Enabled": true
+  },
+  "770075": {
+    "OriginalText": "『フォースの攻撃』",
+    "Text": "[Attacking as a Force]",
+    "Enabled": true
+  },
+  "770076": {
+    "OriginalText": "『レンジャーの回避』",
+    "Text": "[Dodging as a Ranger]",
+    "Enabled": true
+  },
+  "770077": {
+    "OriginalText": "『フォースの回避』",
+    "Text": "[Dodging as a Force]",
+    "Enabled": true
+  },
+  "770078": {
+    "OriginalText": "ＰＳＯ２連動特典追加",
+    "Text": "PSO2 Save Bonus Added",
+    "Enabled": true
+  },
+  "770079": {
+    "OriginalText": "『回避と防御について』",
+    "Text": "[About Dodging and Defense]",
+    "Enabled": true
+  },
+  "770080": {
+    "OriginalText": "難易度ハード",
+    "Text": "Hard Difficulty",
+    "Enabled": true
+  },
+  "770081": {
+    "OriginalText": "難易度ベリーハード",
+    "Text": "Very Hard Difficulty",
+    "Enabled": true
+  },
+  "770082": {
+    "OriginalText": "グランド・アクトⅠ開始！！",
+    "Text": "Grand Act I Begins!!",
+    "Enabled": true
+  },
+  "770083": {
+    "OriginalText": "ver.1.01アップデート！",
+    "Text": "Version 1.01 Updates!",
+    "Enabled": true
+  },
+  "770084": {
+    "OriginalText": "ver.1.02アップデート！",
+    "Text": "Version 1.02 Updates!",
+    "Enabled": true
+  },
+  "770085": {
+    "OriginalText": "ver.1.03アップデート！",
+    "Text": "Version 1.03 Updates!",
+    "Enabled": true
+  },
+  "770086": {
+    "OriginalText": "ver.1.05アップデート！",
+    "Text": "Version 1.05 Updates!",
+    "Enabled": true
+  },
+  "770087": {
+    "OriginalText": "『コア精錬所』",
+    "Text": "[Core Refinery]",
+    "Enabled": true
+  },
+  "770088": {
+    "OriginalText": "難易度スーパーハード",
+    "Text": "Super Hard Difficulty",
+    "Enabled": true
+  },
+  "770089": {
+    "OriginalText": "難易度エクストラハード",
+    "Text": "Extra Hard Difficulty",
+    "Enabled": true
+  },
+  "770090": {
+    "OriginalText": "『武器エクステンド』",
+    "Text": "[Weapon Extension]",
+    "Enabled": true
+  },
+  "770091": {
+    "OriginalText": "『再キャラクタークリエイト』",
+    "Text": "[Recreate Character]",
+    "Enabled": true
+  },
+  "770092": {
+    "OriginalText": "ver.1.05アップデート！ その１",
+    "Text": "Version 1.05 Updates! Part 1",
+    "Enabled": true
+  },
+  "770093": {
+    "OriginalText": "ver.1.05アップデート！ その２",
+    "Text": "Version 1.05 Updates! Part 2",
+    "Enabled": true
+  },
+  "770094": {
+    "OriginalText": "予備",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "780000": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "780001": {
+    "OriginalText": "『カメラ燥作』\n\n[f 66] で[a 07]周りを見回す[b]ことができます。\nカメラを標準の視点にリセットするには\n[f 79] を押します。\n\nメインメニューの\n［設定/ヘルプ］＞［カメラ設定］で\n通常カメラの設定を変更することができます。",
+    "Text": "[Camera Control]\n\nUse [f 66] to [a 07]look around[b] and move the camera.\nTo reset the camera to the default view,\npress the [f 79] button.",
+    "Enabled": true
+  },
+  "780002": {
+    "OriginalText": "『移動とジャンプ』\n\nキャラクターは [f 65] で[a 07]移動[b]させることが\nできます。\n\nまた [f 75] を押すことで[a 07]ジャンプ[b]ができます。\n\n[a 07]ボタンを長押し[b]することでより高くジャンプ\nすることも可能です。\n\nまずはキャラクターを動かして指定された場\n所まで近づいてみましょう。",
+    "Text": "[Moving and jumping]\n\nUse the [f 65] to [a 07]move[b].\n\nBy pressing [f 75] you can [a 07]jump[b]\ninto the air. You can jump higher by\npressing the button longer.",
+    "Enabled": true
+  },
+  "780003": {
+    "OriginalText": "『攻撃と連続攻撃』\n\n[f 73] を押すことで、[a 07]通常攻撃[b]を行います。\n\n通常攻撃は１種類ですが、[f 73] を[a 07]連打または\n押し続ける[b]ことで、[a 07]３段攻撃[b]を連続して行う\n「連続攻撃」ができます。",
+    "Text": "[Attacking continuously]\n\nPressing [f 73] will do a [a 07]normal attack[b].\n\nIf you continue to press/hold [f 73],\nyou will do [a 07]additional attacks[b].",
+    "Enabled": true
+  },
+  "780004": {
+    "OriginalText": "『フォトンアーツ』\n\nフォトンアーツとは、フォトンの力を用いた\n強力な攻撃です。\n\nフォトンアーツには射程や属性の異なる\nさままな種類があります。\n\n[f 78] を押しながら [f 73] や [f 74] を押すと\n[a 07]伝備している武器に対応したフォトンアーツ[b]を\n繰り出します。",
+    "Text": "[Photon Arts]\n\nPhoton Arts are powerful attacks using\nphotons.\n\nWhile holding [f 78], you can press [f 73] or [f 74]\n[a 07]to use a Photon Art[b].",
+    "Enabled": true
+  },
+  "780005": {
+    "OriginalText": "\nフォトンアーツは繰り出すごとに\n[a 07]ＰＰ（フォトンポイント）を消費[b]します。\n\nＰＰは[a 07]時間経過[b]、または[a 07]通常攻撃をヒット[b]\nさせることで回復します。\n\n通常攻撃とフォトンアーツを\nうまく組み合わせて戦いましょう。",
+    "Text": "\nEvery time you use a Photon Art, you\nwill [a 07]consume PP (Photon Points)[b].\n\nPP can [a 07]recover over time[b], or \nregained [a 07]by attacking normally.[b]",
+    "Enabled": true
+  },
+  "780006": {
+    "OriginalText": "『テクニック』\n\nテクニックとは、フォースがフォトンの力を\n用いて扱う強力な法術です。\n\n[a 07]遠隔攻撃[b]をはじめ、[a 07]パーティーメンバーの\n治癒[b]や[a 07]戦闘ダメージの軽滅[b]など、\nさままなテクニックが存在します。\n\nテクニックは [f 74][a 07] 長押し溜めで発動[b]します。",
+    "Text": "[Techniques]\n\nTechniques are powerful skills utilized by Force\nvia harnessing the power of photons.\n\nThey include things such as [a 07]ranged attacks[b], [a 07]healing party members[b],\nand [a 07]offensive and defensive buffs[b].\n\nYou can [a 07]charge[b] a Technique by\nholding down [f 74].",
+    "Enabled": true
+  },
+  "780007": {
+    "OriginalText": "\nテクニックは繰り出す度に\n[a 07]ＰＰ（フォトンポイント）を消費[b]します。\n\nＰＰは[a 07]時間経過[b]、または[a 07]通常攻撃をヒット[b]させる\nことで回復します。\n\n通常攻撃とテクニックをうまく組み合わせて\n戦いましょう。",
+    "Text": "\nTechniques [a 07]consume PP (Photon Points)[b]\nwhen they are used.\n\nPP will [a 07]slowly recover over time[b],\nor by hitting enemies with [a 07]normal attacks[b].\n\nYou can fight using both normal attacks\nand Techniques.",
+    "Enabled": true
+  },
+  "780008": {
+    "OriginalText": "『ハンターの回避アクション』\n\n[f 77] の入力で、[a 07]移動方向へ回避[b]を行います。\n\nハンターの回避アクション「[a 07]ステップ[b]」は、\n最小限の移動距離ですばやく身をかわします。\n\nクラスによって回避アクションは異なります。",
+    "Text": "[Dodging as a Hunter]\n\nBy holding and pressing [f 77]\nyou [a 07]can perform a Dodge Action[b]\nin the direction of where you're\nmoving towards.\n\nYou will only move in a short distance\nas a Hunter. Other Classes will perform\ndifferent Dodge Actions.",
+    "Enabled": true
+  },
+  "780009": {
+    "OriginalText": "『メインパレットの裏表を切り替える』\n\n画面右下の「メインパレット」に、[a 07]攻撃ボタ\nンとそれに対応するアクションが表示[b]されて\nいます。\n\n[f 78] を押している間は、[a 07]メインパレットが\n裏パレットに切り替わります[b]。\n\nこのときに [f 73] や [f 74] を押すことで割り\n当てられた行動をします。",
+    "Text": "[Swapping the Palettes]\nThe Main Palette in the lower right\ncorner of the screen shows [a 07]the\nattack buttons and their actions[b].\nBy holding [f 78], you will [a 07]swap\nto the back palette[b].\n\nPressing [f 73] or [f 74] will\nperform any actions that are\nassigned to them.",
+    "Enabled": true
+  },
+  "780010": {
+    "OriginalText": "『ガード』\n\nハンターは、武器を使ってガードをすることで\n敵からの[a 07]攻撃ダメージを軽滅[b]できます。\nガード時には[a 07]ＰＰを消費[b]します。\n\n初期設定では、ガードは [f 74] に登録されて\nいます。",
+    "Text": "Hunters can [a 07]reduce damage taken[b]\nfrom enemy attacks by guarding with\ntheir weapon. A guard consumes PP.\n\nGuard is assigned to [f 74] by default.",
+    "Enabled": true
+  },
+  "780011": {
+    "OriginalText": "『ジャストアタック』\n\n攻撃後、体の周囲に光る円が表示されます。\n\n[a 07]円が赤く光っているタイミングで攻撃ボタン\nを押す[b]とジャストアタックとなります。",
+    "Text": "'Just Attack'\n\nAfter attacking, a glowing ring appears around you.\n\n[a 07]Press the attack button when the ring glows red\n[b]to perform a Just Attack.",
+    "Enabled": true
+  },
+  "780012": {
+    "OriginalText": "\nジャストアタックに成功すると大きなダメー\nジを与えることができます。\n\nさらに敵のやられリアクションも大きくなり\nます。\n\nフォトンアーツやチャージテクニックなどと\n組み合わせて活用しましょう。",
+    "Text": "\nA successful Just Attack deals much more dam-\nage.\n\nIt also causes a stronger reaction from the\nenemy.\n\nUse it together with Gran Arts and charged\nTechniques.",
+    "Enabled": true
+  },
+  "780013": {
+    "OriginalText": "『サブパレット』\n\nサブパレットは画面の下と右に表示されている\nアイコンパレットです。\n\n[a 07]各アイコンにタッチ[b]すると、[a 07]登録されて\nいるアイテムやスキルなどを使用[b]できます。\n\nＨＰが滅ったら、始めからセットされている\n「モノメイト」をタッチしてみましょう。\nＨＰが少量回復します。",
+    "Text": "'Sub-Palette'\n\nThe Sub-Palette is the icon palette shown at the\nbottom and right side of the screen.\n\n[a 07]Touch an icon[b] to [a 07]use the item or skill\nassigned to it[b].\n\nIf HP drops, touch the preset\n'Monomate'.\nIt restores a little HP.",
+    "Enabled": true
+  },
+  "780014": {
+    "OriginalText": "\n[f 7a][f 7b] を押すことで[a 07]３剤[b]のサブパレット\nを切り替えて使うことができます。",
+    "Text": "\nPress [f 7a][f 7b] to switch between the [a 07]three[b]\nSub-Palettes.",
+    "Enabled": true
+  },
+  "780015": {
+    "OriginalText": "『武器切り替え』\n\n状況に応じて[a 07]使用する武器を切り替える[b]ことで、\n戦闘を有利に進めることができます。\n\n[f 7c][f 7d] で[a 07]武器パレットを選択し、[b]\n[f 02][a 07]で決定[b]することで、\n武器を切り替えることができます。",
+    "Text": "'Switching Weapons'\n\n[a 07]Switch weapons to suit the situation[b] to gain\nan advantage in battle.\n\nUse [f 7c][f 7d] to [a 07]select a Weapon Palette,[b]\npress [f 02][a 07] to confirm[b],\nthen switch weapons.",
+    "Enabled": true
+  },
+  "780016": {
+    "OriginalText": "『ロックオン』\n\n[f 79][a 07] を押し続ける[b]ことでエネミーを常に\n画面内に捉え、攻撃しやすくなります。\n\n[f 79] を離すとロックオンを解除できます。\n\nエネミーが復数存在する場合、\n[f 66][a 07] 左右でロックオン対象を切り替え可能[b]です。",
+    "Text": "'Lock-On'\n\n[a 07]Hold [f 79][b] to keep an enemy on screen and\nmake it easier to attack.\n\nRelease [f 79] to cancel lock-on.\n\nWhen several enemies are present,\nuse [f 66][a 07] left/right to change lock-on targets[b].",
+    "Enabled": true
+  },
+  "780017": {
+    "OriginalText": "\nロックオンの燥作は２通りから選べます。\n\n・ [f 79] 長押し（ホールド）でロックオン\n・ [f 79] を一度押すとロックオン\n\nロックオンの燥作方法はメインメニューの\n［設定/ヘルプ］＞[基本設定]で変更できます。",
+    "Text": "\nYou can choose between two lock-on controls.\n\n- Hold [f 79] to lock on\n- Press [f 79] once to lock on\n\nChange the lock-on method from Main Menu\n[Settings/Help] > [Basic Settings].",
+    "Enabled": true
+  },
+  "780018": {
+    "OriginalText": "『グランアーツ』\n\nグランアーツは、ＧＰ（グランポイント）を\n消費して放つ通常攻撃よりも強力な攻撃です。\n\n[f 78] を押しながら [f 73] や [f 74] を押すと\n[a 07]伝備している武器に対応したグランアーツ[b]を\n繰り出します。\n\nグランアーツは裏パレットにもセットされて\nいます。",
+    "Text": "'Gran Arts'\n\nGran Arts are stronger attacks than normal attacks\nthat consume GP (Gran Points).\n\nHold [f 78] and press [f 73] or [f 74] to use\n[a 07]a Gran Art for your equipped weapon[b]\nin battle.\n\nGran Arts are also assigned to the back palette\nas well.",
+    "Enabled": true
+  },
+  "780019": {
+    "OriginalText": "\nグランアーツは繰り出す度に\n[a 07]ＧＰ（グランポイント）を消費[b]します。\n\nＧＰは[a 07]時間経過[b]、または[a 07]通常攻撃をヒット[b]させる\nことで回復します。\n\n通常攻撃とグランアーツをうまく組み合わせ\nて戦いましょう。",
+    "Text": "\nEach Gran Art [a 07]uses GP (Gran Points)[b].\n\nGP recovers [a 07]over time[b], or by [a 07]landing normal attacks[b].\n\nMix normal attacks and Gran Arts effectively in battle.",
+    "Enabled": true
+  },
+  "780020": {
+    "OriginalText": "『テクニック』\n\nテクニックとは、フォースがグランの力を用いて\n放つ強力な法術です。\n\nテクニックは [f 74][a 07] 長押し溜めで発動[b]します。\n\nテクニックは裏パレットにもセットされて\nいます。",
+    "Text": "Techniques are powerful Force skills\nthat harness Gran.\n\nHold [f 74] to [a 07]charge[b] a Technique.\n\nPlace Techniques on a [a 07]Weapon Palette[b] or\n[a 07]Subpalette[b].",
+    "Enabled": true
+  },
+  "780021": {
+    "OriginalText": "\nテクニックは繰り出す度に\n[a 07]ＧＰ（グランポイント）を消費[b]します。\n\nＧＰは[a 07]時間経過[b]、または[a 07]通常攻撃をヒット[b]させる\nことで回復します。\n\n通常攻撃とテクニックをうまく組み合わせて\n戦いましょう。",
+    "Text": "\nTechniques [a 07]consume GP (Gran Points)[b]\nwhen used.\n\nGP [a 07]slowly recovers over time[b],\nor by landing [a 07]normal attacks[b] on enemies.\n\nMix normal attacks and Techniques to fight.",
+    "Enabled": true
+  },
+  "780022": {
+    "OriginalText": "『チェイン』\n\n[a 07]一定時間似内に敵に攻撃を当てる[b]ことで\n[a 07]チェインがカウントアップ[b]されます。\n\nチェイン数が増えると、より大きなダメージ\nを与えられます。\n\nジャストアタックでチェインに成功すると\nよりチェインがつながりやすくなり、\n与えるダメージにもボーナスがつきます。",
+    "Text": "\"Chain\"\n\n[a 07]Hit an enemy again within a short time[b] to [a 07]increase the Chain count[b].\n\nHigher Chains deal more damage.\n\nSuccessful Just Attacks keep Chains going longer and add a damage bonus.",
+    "Enabled": true
+  },
+  "780023": {
+    "OriginalText": "\nチェインは、一定範囲内にいれば[a 07]別の敵に\n対しても発生[b]します。\n\nパーティーメンバーと協力すれば、チェイン\nを長くつなげやすくなります。\n\n",
+    "Text": "\nChains can also continue [a 07]against another enemy[b] if it is within range.\n\nWork with party members to keep a Chain going longer.\n\n",
+    "Enabled": true
+  },
+  "780024": {
+    "OriginalText": "『グランバースト』\n\n[a 07]チェインをつなげていると、[b]画面上部の\n「バーストゲージ」がたまっていきます。\n\n[a 07]バーストゲージがいっぱいにたまり切ると\n「グランバースト」が発生[b]します。\n\nグランバースト発生中は、チェインがさら\nにつながりやすくなります。",
+    "Text": "\"Gran Burst\"\n\n[a 07]Keeping a Chain going[b] fills the Burst Gauge at the top of the screen.\n\n[a 07]When the Burst Gauge is full, Gran Burst activates.[b]\n\nDuring Gran Burst, Chains are easier to maintain.",
+    "Enabled": true
+  },
+  "780025": {
+    "OriginalText": "『戦闘不能』\n\n[a 07]キャラクターのＨＰ（体力）が０[b]になると、\n[a 07]戦闘不能[b]となり、行動ができなくなって\nしまいます。\n",
+    "Text": "'Incapacitated'\n\nWhen a [a 07]character's HP reaches 0[b], they become\n[a 07]incapacitated[b] and can no longer\nact.\n",
+    "Enabled": true
+  },
+  "780026": {
+    "OriginalText": "\nプレイヤーが戦闘不能となった時は、\n[a 07]スケープドールを使うことで復活[b]させる\nことができます。\n\n復活させずに「拠点へ帰還する」を選択すると\nクエストを終了して拠点に戻ります。",
+    "Text": "\nIf the player is incapacitated,\n[a 07]use a Scape Doll to revive[b]\nthem.\n\nChoose 'Return to Base' instead to end the quest\nand return to base.",
+    "Enabled": true
+  },
+  "780027": {
+    "OriginalText": "\n[a 07]パーティーメンバー[b]は、戦闘不能となっても\n[a 07]一定時間経過後に自動的に復活[b]します。\n[a 07]ムーンアトマイザーを使えば、即座に復活[b]\nさせることもできます。\n\nマルチプレイでは、他のプレイヤーが\n戦闘不能の時にムーンアトマイザーを使うことで\nそのプレイヤーを復活させられます。",
+    "Text": "\n[a 07]Party members[b] who are incapacitated will\n[a 07]revive automatically after some time[b].\nUse a [a 07]Moon Atomizer to revive them immediately[b]\nas well.\n\nIn multiplayer, when another player is down,\nuse a Moon Atomizer\nto revive that player.",
+    "Enabled": true
+  },
+  "780028": {
+    "OriginalText": "『状態異常』\n\n敵の攻撃によって、プレイヤーやパーティー\nメンバーが[a 07]状態異常になる[b]ことがあります。\n\n状態異常は[a 07]一定時間で自動的に回復[b]しますが、\n[a 07]アイテム「ソルアトマイザー」[b]や[a 07]テクニック\n「アンティ」[b]を使えば同エリアにいる全員が\n回復します。",
+    "Text": "'Status Ailments'\n\nEnemy attacks may cause the player or party\nmembers to suffer [a 07]status ailments[b].\n\nAilments [a 07]recover automatically after some time[b],\nbut an [a 07]'Sol Atomizer'[b] or the Technique\n[a 07]'Anti'[b] will cure everyone in the same area\nat once.",
+    "Enabled": true
+  },
+  "780029": {
+    "OriginalText": "『様々な種類の状態異常』\n\n【グラン中毒】\n過度のグランが体内に入り行動を阻害します。\n攻撃などの行動ができなくなり、移動速度が\n低下します。\n\n【バインド】\nその場に拘束され、移動ができなくなります。\n",
+    "Text": "\"Various Status Ailments\"\n\n【Gran Poison】\nExcess Gran disrupts the body.\nYou cannot attack and movement speed drops.\n\n【Bind】\nYou are restrained and cannot move.\n",
+    "Enabled": true
+  },
+  "780030": {
+    "OriginalText": "\n【インフェクション】\n病に感染し一定時間ダメージを受け続けます。\n近くのパーティーメンバーにも感染します。\n\n【ブラインド】\n視覚を阻害され、視界が狭くなります。\n\n【属性異常（炎・劇・雷・風・光・闇・全て）】\n各属性に対する耐性が滅少します。",
+    "Text": "\n【Infection】\nTake damage over time from infection.\nIt can spread to nearby party members.\n\n【Blind】\nYour vision is impaired and narrowed.\n\n【Element Down (Fire/Ice/Lightning/Wind/Light/Dark/All)】\nResistance to that element is reduced.",
+    "Enabled": true
+  },
+  "780031": {
+    "OriginalText": "『グランリンク』\n\n「グランリンク」は[a 07]「パイル」を使って\nギガンテスの制御を奪い捕獲[b]する技術です。\n\nグランリンクで捕獲したギガンテスは、拠点\nに連れ帰ることができます。",
+    "Text": "\"Gran Link\"\n\nGran Link uses a [a 07]Pile to seize control of and capture a Gigantes[b].\n\nCaptured Gigantes can be brought back to the base.",
+    "Enabled": true
+  },
+  "780032": {
+    "OriginalText": "『グランリンクを実行するには』\n\nパイルを使って[a 07]ギガンテスに杭を刺します。[b]\n\n[a 07]ギガンテスのＨＰが残りわずか[b]となった時に\n[a 07]サブパレットから「イグニッション」\nのスキルを使い、杭を爆発[b]させればグランリ\nンクが成功します！\n",
+    "Text": "\"Using Gran Link\"\n\nUse a Pile to [a 07]drive a stake into the Gigantes.[b]\n\nWhen the [a 07]Gigantes is almost out of HP[b], use [a 07]Ignition from the Sub-Palette to detonate the stake[b]. Gran Link will succeed!\n",
+    "Enabled": true
+  },
+  "780033": {
+    "OriginalText": "『イグニッションのセット』\n\nグランリンクをするための準備として、[a 07]サブ\nパレットにスキル「イグニッション」\nをセット[b]する必要があります。\n\nメインメニュー[伝備]＞[サブパレット伝備]\nから配置するパレットを選び、\n「イグニッション」をセットします。",
+    "Text": "\"Setting Ignition\"\n\nTo use Gran Link, you must [a 07]set the Ignition skill on your Sub-Palette[b].\n\nFrom Main Menu > Equipment > Sub-Palette Equipment, choose a palette and set Ignition.",
+    "Enabled": true
+  },
+  "780034": {
+    "OriginalText": "『倉庫』\n\n倉庫はアイテムを預けることができます。\n\nアイテムパック（手持ちのアイテム）が\n容量上限の２００個入っている時に\nアイテムを入手した場合、そのアイテム\nは倉庫に自動的に入ります。\n\n「モノメイト」など所持量制限のあるアイテム\nを制限数似上に入手した場合も、\nそのアイテムは倉庫へ送られます。",
+    "Text": "\"Storage\"\n\nYou can deposit items in Storage.\n\nIf your Item Pack reaches its 200-item limit, newly obtained items are sent to Storage automatically.\n\nItems with carrying limits, such as Monomates, are also sent there when you exceed their limit.",
+    "Enabled": true
+  },
+  "780035": {
+    "OriginalText": "『一時倉庫』\n\n倉庫が容量上限の５０００個入っている\n時にアイテムを入手した場合、\nアイテムは一時倉庫に自動的に入ります。\n\n一時倉庫にアイテムがある状態ではクエスト\nゲートやショップにアクセスできません。\n一時倉庫を空にしてからアクセスしてください。",
+    "Text": "\"Temporary Storage\"\n\nIf Storage reaches its 5000-item limit, newly obtained items are sent to Temporary Storage.\n\nYou cannot access the Quest Gate or shops while Temporary Storage contains items. Empty it first.",
+    "Enabled": true
+  },
+  "780036": {
+    "OriginalText": "『ステップアタック』\n\n[a 07]回避中に通常攻撃を入力[b]することで、回避後\nの立ち上がりから[a 07]素早く攻撃[b]を始めることが\nできるようになるスキルです。\n\nステップアタックは[a 07]スキルボードにセット[b]\nすれば使えるようになります。",
+    "Text": "\"Step Attack\"\n\nThis skill lets you [a 07]enter a normal attack during an evade[b] to [a 07]attack quickly[b] as the evade ends.\n\nStep Attack becomes usable when [a 07]set on the Skill Board[b].",
+    "Enabled": true
+  },
+  "780037": {
+    "OriginalText": "『ジャストガード』\n\n敵からの[a 07]攻撃を受ける直前にタイミングよく\n「ガード」[b]を行うことで「ジャストガード」\nが発生するようになるスキルです。\n\n[a 07]受けるダメージを０[b]にして、さらに[a 07]近距離の\n敵に反撃ダメージ[b]を与えます。\nＧＰ（グランポイント）の消費もありません。",
+    "Text": "\"Just Guard\"\n\nThis skill triggers Just Guard when you [a 07]Guard just before an enemy attack hits[b].\n\nIt [a 07]reduces damage to 0[b] and deals [a 07]counter damage to nearby enemies[b]. It also costs no GP.",
+    "Enabled": true
+  },
+  "780038": {
+    "OriginalText": "\nジャストガードを行うには、\n[a 07]「ジャストガード」をスキルボードにセット[b]し、\n[a 07]「ガード」を武器パレットにセット[b]する必要が\nあります。",
+    "Text": "\nTo perform Just Guard, [a 07]set Just Guard on the Skill Board[b] and [a 07]set Guard on the Weapon Palette[b].",
+    "Enabled": true
+  },
+  "780039": {
+    "OriginalText": "『ハンター』\n\nハンターは[a 07]近接攻撃[b]を得意とする戦闘タイプ\nです。\n\n打撃武器である[a 07]ソード・パルチザン・\nダブルセイバー・ナックル[b]を使いこなします。\n\nハンターの回避アクション「ステップ」は\n最小限の移動距離ですばやく身をかわします。",
+    "Text": "Hunters are a class [a 07]specialized\nin melee combat[b].\n\nThey're proficient with [a 07]Swords, Partizans,\nDouble Sabers, & Knuckles[b].\n\nA Hunter's evasion move, [a 07][Step][b],\nlets them dodge with\nminimal movement.",
+    "Enabled": true
+  },
+  "780040": {
+    "OriginalText": "『レンジャー』\n\nレンジャーは[a 07]中～遠距離からの攻撃[b]を得意と\nする戦闘タイプです。\n\n射撃武器である[a 07]アサルトライフルや\nツインマシンガン[b]を使いこなします。\n\nレンジャーの回避アクション「ダイブロール」は\n地面で前転し攻撃を回避します。\n[a 07]ジャストアタックにつなげることが可能[b]です。",
+    "Text": "Rangers specialize in attacking\nfrom [a 07]medium to long range[b].\n\nThey're proficient with weapons such\nas the [a 07]Assault Rifle & Twin Machineguns[b].\n\nTheir evasion skill, [a 07][Dive Roll][b], rolls\nforward on the ground to dodge attacks,\nand can [a 07]chain into a [Just Attack][b].",
+    "Enabled": true
+  },
+  "780041": {
+    "OriginalText": "『肩越し視点』\n\n肩越し視点は[a 07]射撃武器用の視点モード[b]です。\n\n[f 66] を使い手動で照準を合わせられます。\n\nまた、[f 07] を押すと\n照準が近くの敵に補正されます。\n\n肩越し視点を使いこなすことで、攻撃したい\n場所を自由に、より精密に狙えます。",
+    "Text": "\"Over-the-Shoulder View\"\n\nThis is a [a 07]view mode for ranged weapons[b].\n\nUse [f 66] to aim manually.\n\nPress [f 07] to assist your aim toward a nearby enemy.\n\nMaster this view to target precise locations freely.",
+    "Enabled": true
+  },
+  "780042": {
+    "OriginalText": "\n肩越し視点に変更するには\n・[a 07]自分のキャラクターをタッチ[b]します。\n\n通常視点に戻すには\n・再度、[a 07]自分のキャラクターをタッチ[b]します。\n\n\n[PlayStation®Vita TVでの燥作]\nPlayStation®Vita TVでは、\n[f 72][a 07] 押しこみ[b]で視点切り替えができます。",
+    "Text": "\nTo switch to over-the-shoulder view:\n• [a 07]Touch your character.[b]\n\nTo return to normal view:\n• [a 07]Touch your character again.[b]\n\n\n[PlayStation®Vita TV Controls]\nOn PlayStation®Vita TV, press [f 72][a 07] in[b] to switch views.",
+    "Enabled": true
+  },
+  "780043": {
+    "OriginalText": "『フォース』\n\nフォースは[a 07]遠距離からの攻撃[b]を得意とする\n戦闘タイプです。\n\n法撃武器である[a 07]ロッド・タリス・ウォンド[b]を\n使いこなします。\n\nフォースの回避アクション、\n「ミラージュエスケープ」は瞬間的に\n姿を消し、離れた場所へ出現します。\n\n[a 07]姿が消えている間は攻撃を受けません。[b]",
+    "Text": "Forces are a class that specializes\nin [a 07]long-range attacks[b].\n\nThey wield magical weapons such\nas [a 07]Rods, Talis, & Wands[b].\n\nTheir evasion move, [a 07][Mirage Escape][b],\ncauses them to vanish and briefly\nreappear at a short distance.",
+    "Enabled": true
+  },
+  "780044": {
+    "OriginalText": "『グランアーツ/テクニック』\n\n[a 07]グランアーツ[b]とは、グランを用いた\n強力な攻撃です。\n\nグランアーツは様々な種類があり\n射程や属性が異なります。\n\n[f 74] を押すと[a 07]伝備している武器に\n対応したグランアーツ[b]を繰り出します。\n\n[a 07]フォース、バスターのテクニックは[b]\n[f 74][a 07] 長押し溜めで発動[b]します。",
+    "Text": "\"Gran Arts / Techniques\"\n\n[a 07]Gran Arts[b] are powerful attacks that use Gran.\n\nThey come in many types with different ranges and elements.\n\nPress [f 74] to use a [a 07]Gran Art for your equipped weapon[b].\n\n[a 07]Force and Buster Techniques[b] activate by [f 74][a 07] holding to charge[b].",
+    "Enabled": true
+  },
+  "780045": {
+    "OriginalText": "\nグランアーツは繰り出すごとに\n[a 07]ＧＰ（グランポイント）を消費[b]します。\n\nＧＰは[a 07]時間経過[b]、または[a 07]通常攻撃を\nヒット[b]させることで回復します。\n\n通常攻撃とグランアーツをうまく組み合わせて\n戦いましょう。",
+    "Text": "\nEach Gran Art [a 07]uses GP (Gran Points)[b].\n\nGP recovers [a 07]over time[b] or by [a 07]landing normal attacks[b].\n\nMix normal attacks and Gran Arts effectively in battle.",
+    "Enabled": true
+  },
+  "780046": {
+    "OriginalText": "『カメラ燥作』\n\n[f 66] で[a 07]周りを見回す[b]ことができます。\nカメラを標準の視点にリセットするには\n[f 07] を押します。\n\nメインメニューの\n［設定］＞［カメラ設定］で\nカメラの設定を変更することができます。",
+    "Text": "\"Camera Controls\"\n\nUse [f 66] to [a 07]look around[b].\nPress [f 07] to reset the camera.\n\nCamera settings can be changed under Main Menu > Settings > Camera Settings.",
+    "Enabled": true
+  },
+  "780047": {
+    "OriginalText": "\nジャストアタックに成功すると\n大きなダメージを与えることができます。\n\nさらに敵のやられリアクションも\n大きくなります。\n\nグランアーツやチャージテクニックなどと\n組み合わせて活用しましょう。",
+    "Text": "\nA successful Just Attack deals more damage.\n\nIt also causes a stronger enemy reaction.\n\nCombine it with Gran Arts and charged Techniques.",
+    "Enabled": true
+  },
+  "780048": {
+    "OriginalText": "『サブパレット』\n\nサブパレットは画面の下と右に\n表示されているアイコンパレットです。\n\n[a 07]アイコンをタッチ[b]すると、\n[a 07]アイテムを使用[b]できます。\n\n始めからセットされている「モノメイト」を\nタッチするとＨＰが少量回復します。\n\n[a 07]テクニックはアイコンを\nしばらくタッチ[b]すると発動します。",
+    "Text": "\"Sub-Palette\"\n\nThe Sub-Palette is the icon palette shown at the bottom and right of the screen.\n\n[a 07]Touch an icon[b] to [a 07]use an item[b].\n\nTouch the default Monomate to recover a small amount of HP.\n\n[a 07]Touch and hold a Technique icon[b] to activate it.",
+    "Enabled": true
+  },
+  "780049": {
+    "OriginalText": "『ガード』\n\nハンターは、武器を使ってガードをすることで\n敵からの[a 07]攻撃ダメージを軽滅[b]できます。\nガード時には[a 07]ＧＰを消費[b]します。\n\n初期設定では、ガードは [f 74] に\n登録されています。",
+    "Text": "\"Guard\"\n\nHunters can use their weapon to Guard and [a 07]reduce damage from enemy attacks[b]. Guarding [a 07]uses GP[b].\n\nBy default, Guard is assigned to [f 74].",
+    "Enabled": true
+  },
+  "780050": {
+    "OriginalText": "\n[a 07]赤いガイドアイコン[b]は、洋語が\n進行する場所に表示されます。\n\n迷った時は赤いガイドアイコンを\n探してみましょう。",
+    "Text": "The [a 07]red guide marker[b] points to the\nstory section.\n\nIf you get stuck,\nlook for the red marker.",
+    "Enabled": true
+  },
+  "780051": {
+    "OriginalText": "『ムービングショット』\n\n[a 07]アサルトライフルや一部のグランアーツ[b]では、\n[a 07]移動しながら射撃[b]をおこなう\n「[a 07]ムービングショット[b]」が使えます。\n\n敵の攻撃を避けながら攻撃するという\n安全な立ち回りが可能となります。",
+    "Text": "Moving Shot: Assault Rifles and some Gran\nArts can fire while moving, letting you\n[a 07]attack while avoiding enemy attacks.[b]\n[a 07][b]\n[a 07][b]\n\n\n",
+    "Enabled": true
+  },
+  "780052": {
+    "OriginalText": "\nムービングショットは、通常の射撃に比べて\n弾丸の着弾位置がバラけやすくなります。\n\n正確な射撃をする場合は立ち止まって攻撃し、\n敵の攻撃を避けて戦う時に\nムービングショットを使うとよいでしょう。",
+    "Text": "\nMoving Shots are less accurate than normal shots.\n\nStand still when you need accuracy, and use Moving Shot when fighting while avoiding attacks.",
+    "Enabled": true
+  },
+  "780053": {
+    "OriginalText": "『ガード』\n\nハンターは、武器を使ってガードをすることで\n敵からの[a 07]攻撃ダメージを軽滅[b]できます。\nガード時には[a 07]ＧＰを消費[b]します。\n\n初期設定では、ガードは裏パレットの [f 74] に\n登録されています。",
+    "Text": "\"Guard\"\n\nHunters can use their weapon to Guard and [a 07]reduce damage from enemy attacks[b]. Guarding [a 07]uses GP[b].\n\nBy default, Guard is assigned to [f 74] on the back palette.",
+    "Enabled": true
+  },
+  "780054": {
+    "OriginalText": "\nバスターのレベルを上げて獲得するスキル\n「[a 07]武伝伝備パイル[b]」を使えば、[a 07]他のクラスでも\nパイルを伝備できます[b]。\n\nまた、[a 07]ルティナたちもパイルを使用します[b]。\n他のパーティーメンバーが杭を打ち込んだ時に\n「[a 07]イグニッション[b]」を使うことでも\n[a 07]ギガンテスを捕獲[b]することができます。",
+    "Text": "\nWith the Buster skill [a 07]Pile Weapon Equip[b], [a 07]other classes can equip a Pile[b].\n\n[a 07]Lutina and the others also use Piles[b]. If another party member drives in a stake, use [a 07]Ignition[b] to [a 07]capture the Gigantes[b].",
+    "Enabled": true
+  },
+  "780055": {
+    "OriginalText": "\n難易度[a 07]ハード[b]のクエストが追加されました。\n\nハードの難易度は出現する敵が強くなりますが、\nノーマルにはない[a 07]良い素村を入手[b]できます。\n\n伝備を整え、積冷的に挑戦しましょう。\n\nどうしても歯が立たない時は、\n他のクエストをこなしてレベルを上げ、\n伝備を強化していきましょう。",
+    "Text": "\n[a 07]Hard[b] difficulty quests are now available.\n\nEnemies are stronger, but you can [a 07]obtain better materials[b] than on Normal.\n\nPrepare your equipment and take them on.\n\nIf they are too difficult, clear other quests to level up and improve your gear.",
+    "Enabled": true
+  },
+  "780056": {
+    "OriginalText": "\n難易度[a 07]ベリーハード[b]のクエストが追加されました。\n\nベリーハードは、ハードを超える難易度です。\nさらに敵が強くなりますが、\nハードにはない[a 07]良い素村を入手[b]できます。\n\nレベルを上げ、伝備を整えて、挑戦しましょう。",
+    "Text": "\n[a 07]Very Hard[b] difficulty quests are now available.\n\nVery Hard is tougher than Hard, with stronger enemies, but you can [a 07]obtain better materials[b] unavailable on Hard.\n\nLevel up, prepare your gear, and challenge it.",
+    "Enabled": true
+  },
+  "780057": {
+    "OriginalText": "『ヘイロウ』\n\nヘイロウは対ギガンテス用に開発された\n遠距離戦向きの法撃武器です。\n\n[f 74][a 07] を押すとギガンテスと戦う足場\n「リングフィールド」を空中に展開[b]できます。\n\nアイテム[a 07]「リングジェネレーター」[b]を\n使うことでもリングフィールドを展開できます。",
+    "Text": "The Halo is a weapon built for\nlong-range combat against the Gigantes.\n\n[f 74] deploys the [Ring Field],\na mobile platform letting you\nfight a Gigantes from the air.\n\nYou can also deploy a [Ring Field]\nusing a Ring Generator.",
+    "Enabled": true
+  },
+  "780058": {
+    "OriginalText": "『リングフィールド』\n\n巨大なギガンテスと戦うときは、\n「リングフィールド」を足場として\n活用しましょう。\n\n[a 07]ヘイロウを伝備し、 [b][f 74][a 07] を押すと\nリングフィールドが空中に展開[b]されます。\n\n[a 07]リングフィールドの下で [b][f 76][a 07] を押す[b]ことで\nリングフィールドに乗ることができます。",
+    "Text": "Ring Field: Equip a Halo and press the\nshown button to deploy a Ring Field in\nmidair. Stand below it and press the shown\nbutton to climb onto it.\n\n\n[a 07][b][f 74][a 07]\n[b]\n\n[a 07][b][f 76][a 07][b]\n",
+    "Enabled": true
+  },
+  "780059": {
+    "OriginalText": "\nリングフィールドは上に重ねて階層を\n作ることでもできます。\n\nリングフィールド上では、[a 07]中臨マーク上で [b]\n[f 76][a 07] を押す[b]ことで上階層に移動できます。\n\nリングフィールドの[a 07]外周部で[b][f 76][a 07] を押す[b]と、\n下に降りることができます。",
+    "Text": "Ring Fields can be stacked into multiple levels.\nUse the center marker to move up, or\nuse the outer edge to descend.\n\n[a 07][b]\n[f 76][a 07][b]\n\n[a 07][b][f 76][a 07][b]\n",
+    "Enabled": true
+  },
+  "780060": {
+    "OriginalText": "『パイル』\n\nパイルは対ギガンテス用に開発された武器です。\n\n打撃と射撃の両方の特性を持ち、[a 07]近距離では\n直接打撃[b]、[a 07]遠距離に対しては杭を撃ち出し[b]て\n攻撃します。\n\n[a 07]ギガンテスに杭を打ち込んだのち[b]に\n「[a 07]イグニッション[b]」をおこなえば、\n[a 07]ギガンテスを捕獲[b]することもできます。",
+    "Text": "The Pile is a weapon made to\ncounter the Gigantes.\n\nIt has [a 07]both Strike & Ranged\ncapabilities[b]; [a 07]melee hits up close,\nfiring stakes at a distance.[b]\n\nBy driving stakes into a Gigantes,\nyou can perform an [Ignition] to capture it.",
+    "Enabled": true
+  },
+  "780061": {
+    "OriginalText": "\nこれよりあなたは「惑星脱出」を目指して\n自由に活動することができます。\n\n今起きているどの問題から解決するか、\nそれとも最初に伝備を強化するか、\n自身で良いと思うままに行動してみてください。\n\nこれから重ねる行動がやがて「惑星脱出」へと\n結びつくでしょう。",
+    "Text": "From here, you're free to take\nwhatever steps you need to\nachieve [Planetary Escape].\n\nTackle pressing issues first,\nor strengthen yourself; Act as you will.\n\nAll actions will eventually\nlead to [Planetary Escape].",
+    "Enabled": true
+  },
+  "780062": {
+    "OriginalText": "『ブーストエネミー』\n\nエネミーの中には、能力がブーストしてい\nる個体がまれに存在します。\n\nブーストエネミーは通常のエネミーより強\nく脅威となりますが、倒すと[a 07]多くの経験値や\n良いアイテム[b]を得られます。\n\nブーストエネミーは[a 07]身体の色が通常と異なり\n名前が赤[b]で表示されます。",
+    "Text": "\"Boost Enemies\"\n\nSome enemies rarely appear with boosted abilities.\n\nBoost Enemies are stronger, but defeating them gives [a 07]more EXP and better items[b].\n\nThey have [a 07]different body colors and red names[b].",
+    "Enabled": true
+  },
+  "780063": {
+    "OriginalText": "『レアエネミー』\n\nクエスト中、希少な個体である\n「レアエネミー」がごくまれに出現します。\n\nレアエネミーからは[a 07]特別な素村[b]を手に入れる\nことができるため、積冷的に倒しましょう。\n\nレアエネミーは[a 07]身体の色が通常と異なります。[b]",
+    "Text": "\"Rare Enemies\"\n\nRare Enemies may very rarely appear during quests.\n\nThey can drop [a 07]special materials[b], so defeat them when you find them.\n\nRare Enemies [a 07]have different body colors.[b]",
+    "Enabled": true
+  },
+  "780064": {
+    "OriginalText": "『部位破壊』\n\n大型エネミーやギガンテスは、攻撃を集中す\nることで[a 07]兵器や伝甲を破壊可能[b]です。\n\n兵器を破壊すれば[a 07]攻撃が停止[b]し、伝甲を破壊\nすれば[a 07]弱点が露出[b]します。\n\nギガンテスを倒すには、まず[a 07]伝甲を破壊し、\n弱点を狙いダメージを与える戦略[b]が重要です。",
+    "Text": "\"Part Destruction\"\n\nLarge enemies and Gigantes have [a 07]weapons and armor that can be destroyed[b] by focused attacks.\n\nDestroy weapons to [a 07]stop attacks[b], or armor to [a 07]expose weak points[b].\n\nAgainst Gigantes, [a 07]break armor first, then attack exposed weak points[b].",
+    "Enabled": true
+  },
+  "780065": {
+    "OriginalText": "『設定とヘルプ』\n\n設定/ヘルプではゲームの設定や\nチュートリアルなどの確認ができます。",
+    "Text": "\"Settings and Help\"\n\nSettings/Help lets you review game settings, tutorials, and other information.",
+    "Enabled": true
+  },
+  "780066": {
+    "OriginalText": "『アドホック通信によるマルチプレイ』\n\nマルチプレイルームでは、[a 07]他のプレイヤーと\nマルチプレイ[b]を開始できます。\n\nストーリーをマルチプレイで\n進めることもできますので\nストーリー進行が同じプレイヤー同土は、\n一緒にストーリーを楽しめます。",
+    "Text": "\"Ad Hoc Multiplayer\"\n\nIn the Multiplayer Room, you can [a 07]start multiplayer with other players[b].\n\nYou can also progress the story together, so players at the same story point can play it as a group.",
+    "Enabled": true
+  },
+  "780067": {
+    "OriginalText": "『マルチプレイカウンターの燥作』\n\n「パーティーを結成」\n自分がリーダー（ホスト）となります。\n参加メンバーが揃ったら「メンバー決定」で\nパーティーを結成します。\nパーティーメンバーは[a 07]最大４人[b]です。\n\n「パーティーに参加」\n他のリーダーが作ったパーティーに参加します。",
+    "Text": "\"Multiplayer Counter Controls\"\n\n\"Form Party\"\nYou become the leader (host). When everyone has joined, choose Confirm Members to form the party. Up to [a 07]4 players[b] can join.\n\n\"Join Party\"\nJoin a party created by another leader.",
+    "Enabled": true
+  },
+  "780068": {
+    "OriginalText": "『ゲストクルー』\n\nマルチプレイで遊んだ他のプレイヤーのキャ\nラクターは「[a 07]ゲストクルー[b]」に登録されます。\n\nゲストクルーは、クエストゲートからクエス\nトに出発する時に[a 07]パーティーメンバーとして\n連れて行くことができます[b]。",
+    "Text": "\"Guest Crew\"\n\nCharacters belonging to players you meet in multiplayer are registered as [a 07]Guest Crew[b].\n\nWhen departing from the Quest Gate, [a 07]you can take Guest Crew as party members[b].",
+    "Enabled": true
+  },
+  "780069": {
+    "OriginalText": "\nメインメニューの\n［プレイヤー］＞［ゲストクルー］で、最近\nマルチプレイで遊んだゲストクルーを\n確認できます。\n\nゲストクルーは[a 07]５０人を越えると古いものか\nら順に消去[b]されます。\n\nゲストリストで [f 03] を押して\nお気に入りに登録すれば、\n５０人を越えても消去されなくなります。",
+    "Text": "\nCheck recent Guest Crew under Main Menu > Player > Guest Crew.\n\nWhen you exceed [a 07]50 Guest Crew, the oldest are deleted first[b].\n\nPress [f 03] in the guest list to mark one as a favorite so it will not be deleted.",
+    "Enabled": true
+  },
+  "780070": {
+    "OriginalText": "『クエストゲート』\n\n拠点から「クエストゲート」に入ると\n惑星地図が表示され、[a 07]クエストを選んで\n出発[b]することができます。\n\n「クエスト」のほかに\n今までの話を確認する「あらすじの確認」\nなどが選択できます。",
+    "Text": "\"Quest Gate\"\n\nEnter the Quest Gate from the base to open the world map and [a 07]choose a quest to depart on[b].\n\nBesides Quests, you can also review the story so far with Story Summary.",
+    "Enabled": true
+  },
+  "780071": {
+    "OriginalText": "『クエストを選択する』\n\n「クエスト」でボタンを押すと\nクエスト一覧が表示されます。\n\n[f 65][a 07] または[b][f 07][f 08][a 07] を押すことで、\n目的地の場所を変更[b]すること\nができます。\n\n[f 7c][f 7d] でクエストを選び、\n[a 07]行きたいクエストを決定[b]します。",
+    "Text": "Selecting a Quest: Open the quest list, change\nthe destination area with the shown controls, then\nchoose the quest you want to enter.\n\n\n[f 65][a 07][b][f 07][f 08][a 07]\n[b]\n\n\n[f 7c][f 7d]\n[a 07][b]",
+    "Enabled": true
+  },
+  "780072": {
+    "OriginalText": "『パーティーメンバーを選択する』\n\n行きたいクエストを決定した後、連れて\nいく[a 07]パーティーメンバーを選びます。[b]\n\n洋語が進行するメインクエストでは\nストーリーに登場する人洋が\nおすすめとして表示されています。\n[f 09] で[a 07]おすすめのメンバーを\n自動選択[b]することもできます。",
+    "Text": "\"Selecting Party Members\"\n\nAfter choosing a quest, [a 07]select the party members to bring.[b]\n\nFor main quests that advance the story, relevant characters are shown as recommended members. Press [f 09] to [a 07]auto-select recommended members[b].",
+    "Enabled": true
+  },
+  "780073": {
+    "OriginalText": "『スキルボード』\n\n習得したスキルをスキルボードにセットして\n自分好みの能力をカスタマイズしましょう。\n\n[a 07]スキルボードにセットしていないスキルは効\n果を発揮しません。[b]\n\nスキルによっては、スキルボードにセットし\nた後、[a 07]サブパレットにスキルをセット[b]する\n必要があります。",
+    "Text": "\"Skill Board\"\n\nSet learned skills on the Skill Board to customize your abilities.\n\n[a 07]Skills not set on the Skill Board have no effect.[b]\n\nSome skills must also be [a 07]set on the Sub-Palette[b] after being placed on the Skill Board.",
+    "Enabled": true
+  },
+  "780074": {
+    "OriginalText": "『コンボスキル』\n\nスキルをスキルボードにセットしたときに、\n[a 07]隣りあうスキルの組み合わせによって\n特別な「コンボスキル」が発生[b]することが\nあります。\n\nスキルの組み合わせを試してみましょう。",
+    "Text": "\"Combo Skills\"\n\nWhen skills are placed on the Skill Board, [a 07]certain adjacent skill combinations can activate special Combo Skills[b].\n\nTry different combinations.",
+    "Enabled": true
+  },
+  "780075": {
+    "OriginalText": "『スキルボードの拡張』\n\nオルクスのプロミスオーダーを達成し、\n[a 07]２剤目のスキルボード[b]にスキルを\nセットできるようになりました。",
+    "Text": "\"Skill Board Expansion\"\n\nComplete Orcus's Promise Order to unlock the [a 07]second Skill Board[b].",
+    "Enabled": true
+  },
+  "780076": {
+    "OriginalText": "\nメインメニューの［武器伝備］で、\n武器スロットごとに使用するスキルボードを\n選択できます。\n\n武器の特性に応じてスキルボードをセット\nしましょう。\n\nゲーム中に [f 7c][f 7d] で武器を切り替えると\n[a 07]セットされたスキルボードに切り替わります[b]。",
+    "Text": "\nUnder Main Menu > Weapon Equipment, choose which Skill Board each weapon slot uses.\n\nMatch Skill Boards to each weapon's strengths.\n\nSwitch weapons with [f 7c][f 7d] during play to [a 07]switch to the assigned Skill Board[b].",
+    "Enabled": true
+  },
+  "780077": {
+    "OriginalText": "『コールドスリープからの解凍』\n\nカプセルで[a 07]コールドスリープしているクルー\nを解凍[b]し、仲間を増やすことができます。\n\n解凍するには[a 07]グランエナジーを消費[b]します。\n\n解凍されたクルーは、[a 07]ラボの「クルー配属」[b]\nでショップや施設に配属できます。",
+    "Text": "\"Waking Cold Sleep Crew\"\n\nYou can [a 07]wake crew members from Cold Sleep capsules[b] to gain new allies.\n\nWaking them [a 07]uses Gran Energy[b].\n\nAssign awakened crew to shops and facilities through [a 07]Lab > Crew Assignment[b].",
+    "Enabled": true
+  },
+  "780078": {
+    "OriginalText": "『パスワード』\n\nキャンペーンなどで入手したパスワードを入\n力することで特別なクルーを解凍することが\nできます。\n\nコールドスリープカウンターにアクセスして\n［パスワードの入力］メニューから入力をお\nこないます。",
+    "Text": "\"Passwords\"\n\nEnter passwords obtained from campaigns to wake special crew members.\n\nAccess the Cold Sleep Counter and choose Enter Password.",
+    "Enabled": true
+  },
+  "780079": {
+    "OriginalText": "『施設の開発』\n\n[a 07]ラボでショップや施設の開発が自由におこな\nえる[b]ようになりました。\n\n開発したショップや施設は、[a 07]ラボの\n［施設の設置と移動］で拠点に配置[b]できます。\n\n施設の[a 07]開発にはグランエナジーを消費[b]します。",
+    "Text": "\"Facility Development\"\n\nYou can now [a 07]freely develop shops and facilities in the Lab[b].\n\nPlace developed shops and facilities at the base through [a 07]Lab > Place/Move Facilities[b].\n\n[a 07]Development uses Gran Energy[b].",
+    "Enabled": true
+  },
+  "780080": {
+    "OriginalText": "『ショップ』\n\n武器やアイテムの作成、各種能力の習得など\n[a 07]キャラクターの強化やカスタマイズに役立つ\nショップ[b]を開発できます。\n\nショップの機能や品ぞろえは、ショップのラ\nンクにより変化します。\n\nまた、[a 07]配属するクルーの「特微」により\nアイテムが作成しやすくなる[b]ことがあります。",
+    "Text": "\"Shops\"\n\nDevelop [a 07]shops that strengthen and customize characters[b], such as weapon/item crafting and ability learning.\n\nShop functions and stock depend on shop rank.\n\nA crew member's [a 07]Trait can make items easier to craft[b].",
+    "Enabled": true
+  },
+  "780081": {
+    "OriginalText": "『施設』\n\nグランブースターやエネミーレーダーなど、\n[a 07]探索を支援する施設[b]を開発可能です。\n\n施設は一部を除き、拠点に配置するだけで\n効果を発揮します。\n\n施設の効果は[a 07]クエストゲートの「インフォ\nメーション」で確認[b]できます。",
+    "Text": "\"Facilities\"\n\nDevelop [a 07]facilities that support exploration[b], such as Gran Boosters and Enemy Radars.\n\nMost facilities work simply by being placed at the base.\n\nCheck [a 07]their effects under Quest Gate > Information[b].",
+    "Enabled": true
+  },
+  "780082": {
+    "OriginalText": "『インテリア・床』\n\n各種インテリアを開発できます。\n\n探索拠点のイメージを変えたい時に活用しま\nしょう。",
+    "Text": "\"Interior / Flooring\"\n\nYou can develop various interior items.\n\nUse them to change the look of your exploration base.",
+    "Enabled": true
+  },
+  "780083": {
+    "OriginalText": "『施設の配置と移動』\n\n開発で作ったショップや施設、インテリアを\n拠点に配置できます。\n\nショップは[a 07]キャラクターの強化カスタマイズ[b]、\n施設は[a 07]クエストでの探索活動を支援[b]する効果\nがあります。\n\nそれぞれ[a 07]配置するためのコスト[b]があり、合計\nコストが制限を越える配置はできません。",
+    "Text": "\"Place and Move Facilities\"\n\nPlace developed shops, facilities, and interior items at the base.\n\nShops [a 07]strengthen/customize characters[b], while facilities [a 07]support quest exploration[b].\n\nEach has a [a 07]placement cost[b]. You cannot exceed the total cost limit.",
+    "Enabled": true
+  },
+  "780084": {
+    "OriginalText": "『クルーの配属』\n\n[a 07]コールドスリープから解凍したクルー[b]を\nショップや一部の施設に配属できます。\n\n配属されたクルーの「[a 07]特微[b]」によって、\n様々な効果があります。\n\nクルーの「特微」に注目し、そのショップに\n向いているクルーを配属していきましょう。",
+    "Text": "\"Crew Assignment\"\n\n[a 07]Crew awakened from Cold Sleep[b] can be assigned to shops and some facilities.\n\nTheir [a 07]Traits[b] provide various effects.\n\nCheck each Trait and assign crew where they fit best.",
+    "Enabled": true
+  },
+  "780085": {
+    "OriginalText": "『クラスカウンター』\n\nクラスカウンターでは、プレイヤーの能力を\nカスタマイズできます。",
+    "Text": "\"Class Counter\"\n\nThe Class Counter lets you customize player abilities.",
+    "Enabled": true
+  },
+  "780086": {
+    "OriginalText": "『クラス変更』\n\nキャラクターの[a 07]クラスを自由に変更[b]できます。\nクラスを変更しても、[a 07]元のクラスのレベルは\n維持[b]されます。\n\nまた、パーティーメンバーのレベルは\n[a 07]プレイヤーの現在のクラスレベルにあわせて\n変化[b]します。",
+    "Text": "\"Change Class\"\n\nYou can [a 07]freely change your character's class[b]. [a 07]The previous class keeps its level[b].\n\nParty member levels [a 07]change to match the player's current class level[b].",
+    "Enabled": true
+  },
+  "780087": {
+    "OriginalText": "『グランアーツ・テクニック習得』\n\nグランアーツは武器にセットする強化攻撃、\nテクニックはフォースの放つ法術です。\n\n[a 07]習得には素村が必要[b]です。\n\nフォース用武器にはグランアーツは\nありません。\n\nハンター、レンジャーがテクニックを使うには\nスキル「テクニック使用可」が必要です。",
+    "Text": "\"Learn Gran Arts / Techniques\"\n\nGran Arts are enhanced attacks set on weapons; Techniques are Force spells.\n\n[a 07]Learning them requires materials[b].\n\nForce weapons have no Gran Arts.\n\nHunters and Rangers need the Technique Use skill to use Techniques.",
+    "Enabled": true
+  },
+  "780088": {
+    "OriginalText": "『食堂』\n\n食堂では食事をすることができます。\n\n食事をすることで、[a 07]次のクエスト中、\nプレイヤーにさままな効果が発生[b]します。\n\nマルチプレイ時には、全員に食事の効果が\n反映されます。\n\nクエストを終了すると食事の効果はなくなり\nます。",
+    "Text": "\"Cafeteria\"\n\nYou can eat meals at the Cafeteria.\n\nMeals give the [a 07]player various effects during the next quest[b].\n\nIn multiplayer, meal effects apply to everyone.\n\nMeal effects end when the quest is completed.",
+    "Enabled": true
+  },
+  "780089": {
+    "OriginalText": "『武器を作る』\n\n武器を作るには[a 07]素村が必要[b]になります。\n\n素村は[a 07]エネミーを倒したり、クエストを\nクリアする[b]と入手できます。",
+    "Text": "Crafting Weapons: Weapons require materials.\nGet materials by defeating enemies\n[a 07]and clearing quests.[b]\n\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780090": {
+    "OriginalText": "『アタッチパーツ』\n\nアタッチパーツは[a 07]武器につけるパーツ[b]です。\nアタッチパーツを作るときに、村料とした\n「コア」の持つ特殊能力を継承します。\n\nアタッチパーツは[a 07]「武器カスタマイズ」\nメニューで武器の好きな場所に伝着[b]できます。",
+    "Text": "Attach Parts: Parts can be attached\nto weapons and inherit abilities from\n[a 07]the Core used to make them.[b]\nPlace them freely through Weapon Customization.\n\n\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780091": {
+    "OriginalText": "『アタッチパーツを作る』\n\n最初にアタッチパーツにしたい[a 07]特殊能力を\n選択[b]します。\n\n次に、[a 07]使用する「コア」を選択[b]します。\n[a 07]同じ名前の「コア」でも能力が異なります[b]ので\n能力を確認して「コア」を選びましょう。\n\n最後に[a 07]パーツの形状を選択[b]します。\n形状により必要素村が異なります。",
+    "Text": "Crafting Attach Parts: Choose the ability, then\nthe Core, then the part shape. Cores\n[a 07]with the same name can have different\n[b]abilities, and shape changes material costs.\n\n[a 07][b]\n[a 07][b]\n\n\n[a 07][b]\n",
+    "Enabled": true
+  },
+  "780092": {
+    "OriginalText": "『武器カスタマイズ』\n\n作成した[a 07]アタッチパーツを武器の好きな場所\nにつける[b]ことができます。\n\nアタッチパーツは[a 07]最大４つ[b]までつけることが\nできます。",
+    "Text": "Weapon Customization: Attach crafted parts anywhere\non a weapon. Up to four\n[a 07]Attach Parts can be equipped.\n[b]\n\n[a 07][b]\n",
+    "Enabled": true
+  },
+  "780093": {
+    "OriginalText": "『防具を作る』\n\n防具(シールドユニット)を作るには\n[a 07]素村が必要[b]になります。\n\n素村は、[a 07]エネミーを倒したり、クエスト\nをクリアする[b]ことで入手できます。",
+    "Text": "Crafting Armor: Shield Units require\nmaterials obtained by defeating enemies\nand clearing quests.\n[a 07][b]\n\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780094": {
+    "OriginalText": "『アイテムショップ』\n\n[a 07]素村からアイテムを作成[b]します。\n\n回復アイテムはグランピースから作ることが\nできます。",
+    "Text": "Item Shop: Craft items from materials. Recovery\nitems can be made from Gran Pieces.\n[a 07][b]\n\n\n",
+    "Enabled": true
+  },
+  "780095": {
+    "OriginalText": "『コスチュームショップ』\n\n[a 07]素村からコスチュームを作成[b]します。\n\nコスチュームは[a 07]エステで着替える[b]ことができ\nます。\n\nコスチュームは防御力に影響しません。",
+    "Text": "Costume Shop: Craft costumes from materials\nand change clothes at the Salon.\n[a 07]Costumes do not affect defense.[b]\n\n[a 07][b]\n\n\n",
+    "Enabled": true
+  },
+  "780096": {
+    "OriginalText": "『エステ』\n\nエステでは、[a 07]外見やコスチュームの変更、\n性格・特微の設定[b]ができます。\n\nエステのレベルを上げ、クルーを配属することで\n編集メニューと選択縫が増え、\nより細かく多彩なカスタマイズが可能となります。",
+    "Text": "At the [a 07]Beauty Salon[b], you can change\nyour appearance, costumes, and personality traits.\n\nUpgrading it unlocks more edit\noptions for deeper customization.",
+    "Enabled": true
+  },
+  "780097": {
+    "OriginalText": "『スタイル』\n\nスタイルは、一緒にマルチプレイを行った\n[a 07]他のプレイヤーがあなたのキャラクターを\n「ゲストクルー」として呼び出す時に\n表示[b]されます。\n\nキャラクターの能力には一切影響しません。\n\n自分のキャラクターにふさわしいスタイルを\n選びましょう。",
+    "Text": "Style: Other players see your Style when\nthey summon your character as Guest Crew.\nIt has no effect on stats, so\n[a 07]choose what suits your character.\n\n[b]\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780098": {
+    "OriginalText": "『特微』\n\n特微は、一緒にマルチプレイを行った\n[a 07]他のプレイヤーがあなたのキャラクターを\n「ゲストクルー」として呼び出した時に\n戦闘中の能力に影響[b]します。\n\n自分のキャラクターにふさわしい特微を\n選びましょう。",
+    "Text": "Trait: Your Trait affects battle performance\nwhen another player summons your character\nas Guest Crew. Choose one that\n[a 07]suits your character.\n\n[b]\n\n\n",
+    "Enabled": true
+  },
+  "780099": {
+    "OriginalText": "『倉庫』\n\n倉庫には[a 07]自由にアイテムを預けられます。[b]\n\nアイテムパック（手持ちのアイテム）の\n[a 07]所持数に上限がある「モノメイト」などの\nアイテムを、上限数似上に獲得すると\n自動的に倉庫に入ります。[b]\n\nまた、[a 07]アイテムパック全体の上限２００個を\n超える場合も、同様に倉庫に入ります。[b]",
+    "Text": "Storage: Store items freely. Items above their\nstack limit or the 200-item inventory limit\n[a 07]are automatically sent to Storage.[b]\n\n\n[a 07]\n\n[b]\n\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780100": {
+    "OriginalText": "『セーブ時の注意』\n\nセーブ中は画面右上にセーブアイコンが\n表示されます。\n\n[a 07]セーブ中にはメモリーカードの抜き差しや、\nPlayStation®Vita本体の電装を\n落とさないようにしてください。[b]\n\nセーブデータが破損する恐れがあります。",
+    "Text": "Saving: A save icon appears at the upper\nright while saving. Do not remove the memory\ncard or power off the PlayStation Vita during\na save, or data may be damaged.\n\n[a 07]\n\n[b]\n\n",
+    "Enabled": true
+  },
+  "780101": {
+    "OriginalText": "『メインメニュー』\n\n[f 09] でメインメニューを開くこと\nができます。\n\nメインメニューでは、[a 07]アイテムの整理や伝備、\n進行状況の確認、セーブなどを行えます。[b]",
+    "Text": "Main Menu: Press the shown button to\nopen it. You can organize and equip\n[f 09]items, check progress, save, and more.\n\n\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780102": {
+    "OriginalText": "『プロミスオーダー』\n\n[a 07]拠点にいる人々と約束[b]することで発生するのが\n「プロミスオーダー」です。\n\n頼み事がある人洋には[a 07]頭上にアイコンが表示[b]\nされます。\n\n彼らの悩みやお願いを聞いてみましょう。",
+    "Text": "Promise Orders: Promises with people at the base\ncreate Promise Orders. People with requests have an\n[a 07]icon above them, so talk to them.[b]\n\n\n[a 07][b]\n\n\n",
+    "Enabled": true
+  },
+  "780103": {
+    "OriginalText": "\n約束の条件を既たしたら、その人洋に話しかけ\n[a 07]約束のリストから報告[b]を行いましょう。\n\n解決により励起したグランエナジーと\n彼らからのお礼を受け取ることができます。\n\n一度解決した約束は、クエストクリアによる\n日数経過で再受託できるようになります。\n[a 03]※１回のみの約束は除く[b]",
+    "Text": "When you meet a Promise condition, talk\nto that person and report it from\n[a 07]the Promise list. You receive Gran Energy[b]\nand a reward. Most completed Promises return\nafter days pass by clearing quests.\n\n\n\n\n[a 03][b]",
+    "Enabled": true
+  },
+  "780104": {
+    "OriginalText": "\nフィルディア艦長とのプロミスオーダーを\n果たすことで、\n施設やショップが増えていきます。\n\n積冷的にフィルディアの依頼を達成して、\n拠点の拡充を目指しましょう。",
+    "Text": "As you complete more Promise Orders\nfrom Captain Fildia, more facilities will unlock.\n\nKeep working on her\nPromise Orders to expand the base!",
+    "Enabled": true
+  },
+  "780105": {
+    "OriginalText": "\nあなたはデルタ・ヴァリアントの艦長となり、\n多くのクルーを導くその指揮を委ねられました。\n\nこの「グランド・アクトⅡ」では\n惑星規物のギガンテスと戦うため、\n惑星の調査や拠点の拡張を行うことができます。\n\n艦長としての手腕を発揮し、ぜひクルーを\n導いてください。",
+    "Text": "You are now captain of the Delta\nValiant. In Grand Act II, explore the\nplanet and expand the base to prepare\nfor planet-scale Gigantes. Lead your crew well.\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780106": {
+    "OriginalText": "『グランブースター』\n\nグランブースターはグランを励起させる伝置\nです。\n\nクエストで入手できる[a 07]グランエナジーの量を\n増やし[b]たり、[a 07]グランアーツの消費量を節約[b]し\nたりすることができます。\n\nグラン予報土の特微を持つクルーが配属され\nると、より効果を発揮できます。",
+    "Text": "Gran Booster: Boosts Gran effects. It can\nincrease Gran Energy earned from quests and\nreduce Gran Art costs. Crew with the\nGran Forecaster trait improve its effect.\n\n[a 07]\n[b][a 07][b]\n\n\n\n",
+    "Enabled": true
+  },
+  "780107": {
+    "OriginalText": "『アイテム探知伝置』\n\nアイテム探知伝置はアイテム発見の補助をす\nる伝置です。\n\n[a 07]通常のアイテムやレアアイテムを入手しやす\nなります。[b]\n\nダウジンガーやラッキライザーの特微を持つ\nクルーが配属されるとより効果を発揮できます。",
+    "Text": "Item Detector: Helps find normal and\nrare items. Crew with Dowsing or\nLucky Riser traits improve its effect.\n\n\n[a 07]\n[b]\n\n\n",
+    "Enabled": true
+  },
+  "780108": {
+    "OriginalText": "『エネミーレーダー』\n\nエネミーレーダーは強力なエネミーを観測す\nる伝置です。\n\n[a 07]ブーストエネミーやレアエネミーを発見しや\nすくなります。[b]\n\n「野生の勘」の特微を持つクルーが配属され\nるとより効果を発揮できます。",
+    "Text": "Enemy Radar: Helps detect Boost and\nRare Enemies. Crew with the Wild\nInstinct trait improve its effect.\n\n\n[a 07]\n[b]\n\n\n",
+    "Enabled": true
+  },
+  "780109": {
+    "OriginalText": "『バースト加速伝置』\n\nバースト加速伝置はグランの活性化(バースト)\nを行う伝置です。\n\n[a 07]クルーを配属することで、チェインによる\nバーストが発生した時の効果を増やす[b]こと\nができます。",
+    "Text": "Burst Accelerator: Amplifies Gran Burst\neffects. Assign crew to increase\nthe effect of chain-triggered Bursts.\n\n\n[a 07]\n[b]\n",
+    "Enabled": true
+  },
+  "780110": {
+    "OriginalText": "『探索隊』\n\n探索隊では[a 07]クルーを探索に派遣[b]できます。\n\n[a 07]クエストに行くことで日が経過し探索隊が\n帰還[b]すれば、探索で発見したものを入手する\nことができます。\n\nプレイヤーが惑星探索を進めていくことで、\n探索隊の行ける場所も増えていきます。",
+    "Text": "Exploration Team: Send crew on expeditions. Days\npass when you clear quests; when the\n[a 07]team returns, you receive what they found.[b]\nMore destinations unlock as exploration progresses.\n[a 07]\n[b]\n\n\n\n",
+    "Enabled": true
+  },
+  "780111": {
+    "OriginalText": "『疲労者』\n\n探索に派遣すると疲労者がでることがあります。\n探索隊を派遣するときには、[a 07]派遣に際して\n必要人数[b]があります。\n\n疲労者が出ると派遣できる人数が滅り、\n必要人数似下のときにはその探索へ\n派遣ができなくなります。\n\n[a 07]クエストに行くことで日が経過し、\n疲労者は回復[b]します。",
+    "Text": "Fatigue: Expedition crew may become fatigued. Each\nexpedition needs a minimum crew count. Fatigued\ncrew reduce available members and recover as\n[a 07]days pass by clearing quests.\n[b]\n\n\n\n\n\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780112": {
+    "OriginalText": "『ギガンテス捕獲所』\n\n捕獲したギガンテスは拠点の下層にいます。\n\n[a 07]下層にあるカウンター[b]から、\nギガンテスの情報を見ることができます。",
+    "Text": "The captured Gigantes are\nlocated in the [a 07]lower-levels\nof the base[b].\n\nYou can view information about\nthe captured Gigantes from\nthe counter there.",
+    "Enabled": true
+  },
+  "780113": {
+    "OriginalText": "『ギガンテスブラスト』\n\n[a 07]ギガンテスブラスト[b]とは、グランリンクで\n[a 07]捕獲したギガンテスを呼び出し、\nその強大な能力を使役する技[b]です。",
+    "Text": "[a 07]Gigantes Blast[b] summons a captured\nGigantes from the Gran Link,\nharnessing its destructive power.",
+    "Enabled": true
+  },
+  "780114": {
+    "OriginalText": "『ギガンテスブラストの発動』\n\n「サブパレット伝備」の「ギガンテス」から\n[a 07]ギガンテスブラストをサブパレットに\nセット[b]します。\n\nクエスト中に[a 07]敵を倒すとアイコン周囲の\nブラストゲージが溜まり、\nゲージがいっぱいの状態で\nアイコンにタッチ[b]すると\nギガンテスブラストが開始します。",
+    "Text": "From the Subpalette,[a 07]set\nGigantes Blast under [Gigantes][b].\n\n[a 07]Defeating enemies fills the blast\ngauge around the icon[b].\nTap it when full to trigger\na Gigantes Blast.",
+    "Enabled": true
+  },
+  "780115": {
+    "OriginalText": "『シアタースコープ』\n\nシアタースコープでは、これまでに体験した\nイベントを再生することができます。",
+    "Text": "Theater Scope: Replay events\nyou have already experienced.\n\n",
+    "Enabled": true
+  },
+  "780116": {
+    "OriginalText": "\nクラスカウンターでは、プレイヤーの能力を\nカスタマイズできます。\n\nレベルアップ時に[a 07]習得したスキルは、\nクラスカウンターで「スキルボード」に\nセットすると効果を発揮します。[b]\n\nスキルを習得したらまずクラスカウンターへ\n行きましょう。",
+    "Text": "Class Counter: Customize your abilities. Skills learned\nby leveling only work when placed on\nthe Skill Board, so visit the Class\nCounter after learning skills.\n[a 07]\n\n[b]\n\n\n",
+    "Enabled": true
+  },
+  "780117": {
+    "OriginalText": "\n艦長を引き継ぎ、惑星探索任務を続行します。\n\n[a 07]ラボで「施設の開発」や「施設の配置と移動」\nができるようになりました。[b]",
+    "Text": "Continue the planetary exploration mission as\ncaptain. The Lab now allows Facility\nDevelopment and Facility Placement/Movement.\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780118": {
+    "OriginalText": "\n[a 07]拠点の上層が開放[b]されました。\n\n上層入口から行くことができます。",
+    "Text": "\nThe [a 07]upper-levels of the gate[b] have been unlocked.\n\nYou can access them from the upper-level enterance.",
+    "Enabled": true
+  },
+  "780119": {
+    "OriginalText": "\n[a 07]拠点の下層が開放[b]されました。\n\n下層入口から行くことができます。",
+    "Text": "The lower level of the base is\n[a 07]now open. Enter through the lower-level entrance.[b]\n\n",
+    "Enabled": true
+  },
+  "780120": {
+    "OriginalText": "\nフィルディアは[a 07]ブリッジ[b]に居ます。\n\nブリッジへはデルタ・ヴァリアントの\n出入り口から移動できます。\n",
+    "Text": "Fildia is at the bridge. You can access the bridge via the entrance/exit of the Delta Valiant.",
+    "Enabled": true
+  },
+  "780121": {
+    "OriginalText": "\n助手のシャロンは、外の[a 07]ラボ[b]に居ます。\nラボに行ってみましょう。\n\n[a 07]赤い吹き出し[b]は、話しかけると\n洋語が進行する人洋の上に表示されます。\n\n迷った時は赤い吹き出しや\n赤いガイドアイコンを\n探してみましょう。",
+    "Text": "Sharon is at the Lab outside. Red\n[a 07]speech bubbles mark people who advance the[b]\nstory. If lost, look for red speech\nbubbles or red guide icons.\n[a 07][b]\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780122": {
+    "OriginalText": "\n[a 07]拠点のはずれにあるクエストゲート[b]から\nクエストを選び、探索の旅へ出ることができ\nます。",
+    "Text": "\nYou can now [a 07]select a quest &\nset off on an exploration[b] via the\nQuest Gate on the outskirts of the base.",
+    "Enabled": true
+  },
+  "780123": {
+    "OriginalText": "\n[a 07]コールドスリープルーム[b]はデルタ・\nヴァリアントの出入り口から向かうことがで\nきます。",
+    "Text": "The Cold Sleep Room can be\n[a 07]reached from the Delta Valiant entrance.[b]\n\n",
+    "Enabled": true
+  },
+  "780124": {
+    "OriginalText": "\n[a 07]マルチプレイルーム[b]はデルタ・\nヴァリアントの出入り口から移動できます。\n\nアドホック通信で[a 07]他のプレイヤーと\nマルチプレイを行う場合[b]は\n[a 07]マルチプレイルーム[b]に行きましょう。",
+    "Text": "\nYou can access the [a 07]Multiplayer Room[b] via the\nDelta Valiant's entrance/exit.\n\nFor [a 07]Ad-Hoc multiplayer[b], visit the\n[a 07]Multiplayer Room[b].",
+    "Enabled": true
+  },
+  "780125": {
+    "OriginalText": "ゲームクリアおめでとうごいます。\n\nデルタ・ヴァリアントの洋語は\n一旦終わりましたが、\n時間を惑星マキア崩壊前に戻し、\n引き続きゲームを楽しむことができます。\n\n新たなイベントやクエストが追加された、\n少しだけパラレルな惑星マキアでの生活を\n引き続きお楽しみください。",
+    "Text": "Congratulations on clearing the game. The Delta Valiant\nstory has ended for now, but time returns\nto before Machia collapses so you can continue\nplaying with new events and quests.\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780126": {
+    "OriginalText": "\nＤＬＣが追加されました。\n\n武器、防具、コスチューム、アイテムは\n[a 07]各ショップで作成可能[b]、[a 07]施設はラボで開発\n可能[b]です。\n\nＤＬＣキャラクターは[a 07]コールドスリープから\n解凍[b]できます。\n\nＤＬＣクエストは[a 07]クエストゲートから\n選ぶ[b]ことができます。",
+    "Text": "DLC added. Craft DLC weapons, armor, costumes and\nitems at their shops, develop facilities at the\nLab, thaw DLC characters from Cold Sleep, and\nselect DLC quests at the Quest Gate.\n[a 07][b][a 07]\n[b]\n\n[a 07]\n[b]\n\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780127": {
+    "OriginalText": "『グラン』\n\n[a 07]グラン[b]の力を糾かり、フォトンの代わりに\n使えるようになりました。\n\nフォトンポイント(PP)\n → [a 07]グランポイント(GP)[b]\nフォトンアーツ(PA)\n → [a 07]グランアーツ(GA)[b]\nと呼称します。\n",
+    "Text": "Now that we've harnessed [a 07]Gran[b],\nwe'll use it instead of Photons.\n\nPhoton Points (PP)\n → [a 07]Gran Points (GP)[b]\nPhoton Arts (PA)\n → [a 07]Gran Arts (GA)[b]\n",
+    "Enabled": true
+  },
+  "780128": {
+    "OriginalText": "\n倉庫の容量上限[a 07]２０００個[b]を超えた\n状態でアイテムを入手した場合、\nアイテムは[a 07]一時倉庫へ自動的に入ります。[b]\n\n一時倉庫にアイテムがある状態ではクエスト\nゲートやショップにアクセスできません。\n[a 07]一時倉庫を空にしてからアクセス[b]してください。",
+    "Text": "If Storage exceeds its 2000-item limit, new items\n[a 07]go to Temporary Storage. You cannot use the[b]\nQuest Gate or shops while Temporary Storage contains\n[a 07]items, so empty it first.[b]\n\n\n\n[a 07][b]",
+    "Enabled": true
+  },
+  "780129": {
+    "OriginalText": "\nメインメニューの[伝備]＞[武器伝備]で\n[a 07]６つの武器スロットに武器を設定[b]できます。\n\nメインパレット、裏パレットへの攻撃の\n割当ては[伝備]＞[武器パレット伝備]\nから行います。\n\nサブパレットへのアイテムやスキルの\n割当ては[伝備]＞[サブパレット伝備]\nから行います。",
+    "Text": "Use Equipment > Weapon Equipment to\nset weapons in six slots. Assign\n[a 07]main/back palette attacks under Weapon Palette[b]\nEquipment, and items/skills under Sub-Palette Equipment.\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780130": {
+    "OriginalText": "\nファンタシースターオンライン２\n(PlayStation®Vita)連動特典\n「[a 07]ＰＳＯ２クルー[b]」の入ったカプセルが\nコールドスリープルームに追加されました。\n\nぜひ解凍して仲間に加えてください。",
+    "Text": "The PSO2 PlayStation Vita link bonus PSO2 Crew\ncapsule was added to the Cold Sleep Room.\nThaw them and add them to your crew.\n[a 07][b]\n\n\n",
+    "Enabled": true
+  },
+  "780131": {
+    "OriginalText": "\nファンタシースターオンライン２\n(PlayStation®Vita)の\nセーブデータがメモリーカード内に\n見つかりました。\n\n連動特典として、コールドスリープルームに\n「[a 07]ＰＳＯ２クルー[b]」が追加されます。\n[a 07]コールドスリープルームは、ゲームを進めると\n使用できるようになります。[b]",
+    "Text": "PSO2 PlayStation Vita save data was found.\nPSO2 Crew will be added to the\nCold Sleep Room as a link bonus.\nThe room becomes available as you progress.\n\n\n\n[a 07][b]\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780132": {
+    "OriginalText": "『レンジャーの回避アクション』\n\n[f 77] の入力で、[a 07]移動方向へ回避[b]を行います。\n\nレンジャーの回避アクション「[a 07]ダイブロール[b]」は\n地面で前転して攻撃を回避します。\n\nクラスによって回避アクションは異なります。",
+    "Text": "Ranger Dodge: Use the shown input to\ndodge in the movement direction. Dive Roll\n[f 77]rolls across the ground to avoid attacks.[a 07][b]\nDodge actions differ by class.\n[a 07][b]\n\n\n",
+    "Enabled": true
+  },
+  "780133": {
+    "OriginalText": "『フォースの回避アクション』\n\n[f 77] の入力で、[a 07]移動方向へ回避[b]を行います。\n\nフォースの回避アクション、\n「[a 07]ミラージュエスケープ[b]」は瞬間的に姿を消し、\n離れた場所へ出現します。\n\n[a 07]姿が消えている間は攻撃を受けません。[b]\n\nクラスによって回避アクションは異なります。",
+    "Text": "Force Dodge: Use the shown input to\ndodge in the movement direction. Mirage Escape\n[f 77]briefly makes you vanish and reappear farther[a 07][b]\naway; you cannot be hit while vanished.\nDodge actions differ by class.\n[a 07][b]\n\n\n[a 07][b]\n\n",
+    "Enabled": true
+  },
+  "780134": {
+    "OriginalText": "\nまた、グランバースト発生中はさままな\n[a 07]バースト効果[b]がランダムで発生します。\n\n【経験値UP】\n 獲得経験値がアップします。\n\n【アイテムドロップUP】\n アイテムドロップ率がアップします。\n\n【レアエネミー出現率UP】\n レアエネミーの出現率がアップします。",
+    "Text": "During Gran Burst, random Burst Effects\ncan occur: EXP Up, Item Drop\n[a 07]Up, and Rare Enemy Rate Up.[b]\n\n\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780135": {
+    "OriginalText": "『素村のコアを選ぶ』\n\n必要な素村に含まれる「コア」には、\nさままな特殊能力がついており、\n作成時に選択した「コア」の能力が\n防具に継承されます。\n\n[a 07]同じ名前の「コア」でも能力が異なる[b]ので、\n能力を確認して「コア」を選びましょう。",
+    "Text": "Choosing a Material Core: Cores used as materials\nhave different abilities. The chosen Core ability is\ninherited by the armor, so check abilities even\non Cores with the same name.\n\n\n\n[a 07][b]\n",
+    "Enabled": true
+  },
+  "780136": {
+    "OriginalText": "『防具の防御力』\n\n防具には３種類の防御力があります。\n\n打撃防御…\n近接攻撃で受けるダメージに影響します。\n\n射撃防御…\n射撃攻撃で受けるダメージに影響します。\n\n法撃防御…\n法撃攻撃で受けるダメージに影響します。",
+    "Text": "Armor Defense: S-DEF reduces melee\ndamage, R-DEF reduces ranged damage,\nand T-DEF reduces technique damage.\n\n\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780137": {
+    "OriginalText": "\nヘイロウは[a 07]武器として伝備[b]します。\n\nメインメニュー［伝備］＞［武器伝備］の\n[a 07]武器選択リストで［ヘイロウ］カテゴリから\n伝備[b]してください。\n",
+    "Text": "You can now [a 07]equip[b] the Halo.\n\nFrom the [a 07]main menu, select [Equip] > [Equip Weapon], then choose [Halo][b].",
+    "Enabled": true
+  },
+  "780138": {
+    "OriginalText": "リングフィールドはギガンテスの攻撃によって\n破壊されることがあります。\n\nアイテム[a 07]「リングジェネレーター」[b]を\n使うことでもリングフィールドを展開できます。\n\n「リングジェネレーター」は\nアイテムショップで作成し、\n[a 07]サブパレットにセットする[b]ことができます。\n",
+    "Text": "Ring Fields can be destroyed by Gigantes\nattacks. You can also deploy one with\na Ring Generator crafted at the Item\n[a 07]Shop and placed on the Sub-Palette.[b]\n\n\n\n\n[a 07][b]\n",
+    "Enabled": true
+  },
+  "780139": {
+    "OriginalText": "『パイルとチェイン』\n\nパイルのグランアーツで撃ち出された杭は、\n敵の身体に突き刺さって残ります。\n\n[a 07]杭の刺さった場所[b]を狙って攻撃をあてれば、\n杭の共振効果によって\n[a 07]1回の攻撃でチェインが2回カウント[b]され、\nさらに[a 07]チェイン中ダメージにもボーナス[b]が\n入ります。",
+    "Text": "Pile and Chain: Pile Gran Arts\nleave stakes in the enemy. Hitting\na staked point counts twice toward\nChain and grants bonus Chain damage.\n\n[a 07][b]\n\n[a 07][b]\n[a 07][b]\n",
+    "Enabled": true
+  },
+  "780140": {
+    "OriginalText": "『バスター』\n\nバスターは対ギガンテス武器である[a 07]パイルや\nヘイロウを使いこなす[b]新しい戦闘タイプです。\n\n[a 07]すべてのクラスの武器種を伝備可能[b]で、\nまた[a 07]テクニックを使うこともできます[b]。\n\n打撃力・射撃力・法撃力のバランスが良く、\nダイブロールによる回避ができます。",
+    "Text": "Buster is a new combat class wielding\nweapons like the [a 07]Pile and Halo[b]\nto counter the Gigantes.\n\nIt can equip [a 07]any class's\nweapons and use Techniques[b].\n\nIt balances Strike, Ranged, &\nTech stats, and evades attacks\nwith Dive Roll.",
+    "Enabled": true
+  },
+  "780141": {
+    "OriginalText": "\n部位破壊をすることで、「怒り」など敵の行\n動が変化することがあります。\n\nまた、破壊した部位に応じてアイテムがドロ\nップします。",
+    "Text": "Breaking parts can change enemy behavior, such\nas causing rage. Items also drop according\nto the parts you destroy.\n\n\n",
+    "Enabled": true
+  },
+  "780142": {
+    "OriginalText": "『クエストへ出発する』\n\n連れていくパーティーメンバーを決めた後、\n[a 07]「クエスト開始」を選択[b]すると\nクエストへ出発します。\n\nマルチプレイでは全員がクエストゲートから\n「クエスト開始」を選ぶことで\n出発できます。",
+    "Text": "Starting a Quest: Choose your party, then\nselect Start Quest. In multiplayer, everyone must\nselect Start Quest at the Quest Gate.\n[a 07][b]\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780143": {
+    "OriginalText": "『メインクエストアイコン』\n\n洋語が進行する[a 07]メインクエストでは\n赤いガイドアイコン[b]がつきます。",
+    "Text": "Main Quest Icon: Main quests that advance the\nstory are marked with a red guide icon.\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780144": {
+    "OriginalText": "『クエストインフォメーション』\n\nクエスト一覧で [f 04] を押すと\nクエスト情報が非表示になります。\n\nさらに [f 04] を押すと\n[a 07]インフォメーションが表示され、\nレアドロップ率アップなどの情報を\n確認できます。[b]\n\n拠点にレーダーなどを設置すると\nインフォメーションの情報が追加されます。",
+    "Text": "Quest Information: Press the shown button on\nthe quest list to hide quest details,\n[f 04]then press again to show Information such\nas rare-drop bonuses. Base facilities like radars\nadd more information.\n[f 04]\n[a 07]\n\n[b]\n\n\n",
+    "Enabled": true
+  },
+  "780145": {
+    "OriginalText": "『素村のコアを選ぶ』\n\n必要な素村に含まれる「コア」には、\nさままな特殊能力がついており、\n作成時に選択した「コア」の能力が武器に\n継承されます。\n\n[a 07]同じ名前の「コア」でも能力が異なる[b]ので、\n能力を確認して「コア」を選びましょう。",
+    "Text": "Choosing a Material Core: Cores used\nas materials have different abilities. The\nselected Core ability is inherited by\nthe weapon, so check abilities even\non Cores with the same name.\n\n\n[a 07][b]\n",
+    "Enabled": true
+  },
+  "780146": {
+    "OriginalText": "『武器の攻撃力』\n\n武器の攻撃力には似下の３種類があります。\n\n打撃力…\n近接攻撃やグランアーツの威力に影響します。\n\n射撃力…\n射撃攻撃やグランアーツの威力に影響します。\n\n法撃力…\n法撃やテクニックの威力に影響します。",
+    "Text": "Weapon Attack: S-ATK affects melee attacks\nand Gran Arts, R-ATK affects ranged\nattacks and Gran Arts, and T-ATK\naffects techniques and technique attacks.\n\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780147": {
+    "OriginalText": "『属性のあるアタッチパーツ』\n\n武器に属性のあるアタッチパーツをつけて\n属性を付与できます。\n\n属性には、炎劇雷風光闇の６種類があり\nエネミーの[a 07]弱点属性[b]の武器で攻撃すると\nより大きなダメージを与えられます。\n\nシールドユニットの属性耐性は\n属性攻撃ダメージを滅らせます。",
+    "Text": "Elemental Attach Parts: Add an elemental\npart to give a weapon an\nelement. Fire, Ice, Lightning, Wind, Light\nand Dark can exploit enemy weaknesses.\nShield Unit resistance reduces elemental damage.\n\n[a 07][b]\n\n\n\n",
+    "Enabled": true
+  },
+  "780148": {
+    "OriginalText": "\nバースト効果には様々な種類があります。\n\n【レアドロップUP】\n レアアイテムのドロップ率アップ\n【ダメージカット】\n エネミーから受けるダメージを滅少\n【ダメージコンバージョン】\n ダメージを受けるとＧＰが回復\n【クリティカルUP】\n クリティカルの発生率アップ",
+    "Text": "Burst Effects include Rare Drop Up,\nDamage Cut, Damage Conversion that restores\nGP when hit, and Critical Up.\n\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780149": {
+    "OriginalText": "\n【ワンモアセット】\n バーストの時間が一回ぶん延長される効果、\n 「ワンモア」の発生率アップ\n【ガッツ】\n ＨＰ１０％似上の時に発動\n ダメージを受けてもＨＰ１で踏みとどまる\n【モータルブロウ】\n 打撃攻撃のダメージが２倍になる",
+    "Text": "More Burst Effects: One More raises the\nchance to extend Burst time; Guts leaves\nyou at 1 HP when hit above\n10% HP; Mortal Blow doubles striking damage.\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780150": {
+    "OriginalText": "\nギガンテスブラストが開始されると\n[a 07]発動までの時間が\n「発動ボタン」に表示[b]されます。\n\n[a 07]マルチプレイでは、発動するまでに\n他のプレイヤーが発動ボタンを押すことで、\nギガンテスブラストを支援[b]できます。\n\n４人で協力すれば、より強力な\nギガンテスブラストが発動します。",
+    "Text": "When Gigantes Blast begins charging, the\nactivation button shows the remaining time.\n[a 07]In multiplayer, other players can press\n[b]it to assist. Four-player support creates\na stronger Blast.\n[a 07]\n\n[b]\n\n\n",
+    "Enabled": true
+  },
+  "780151": {
+    "OriginalText": "『スキルボード』\n\n[a 07]レベルアップ時に習得したスキル[b]をスキル\nボードにセットします。\n\n[a 07]スキルボードにセットしていないスキルは効\n果を発揮しない[b]ので気をつけてください。",
+    "Text": "Skill Board: Set skills learned from leveling\nonto the Skill Board. Skills not placed\n[a 07]on the board have no effect.[b]\n\n\n[a 07]\n[b]",
+    "Enabled": true
+  },
+  "780152": {
+    "OriginalText": "\nマルチプレイ中は[a 07]リーダー（ホスト）の\nストーリー進行に合わせて拠点の施設や\n人洋の居場所が変化[b]します。\n\nリーダー（ホスト）似外のプレイヤーが\nストーリーを進めようとした時に\n施設や人洋にアクセスできない場合は\nいったんパーティーから離脱すれば、\nアクセス可能になります。",
+    "Text": "In multiplayer, base facilities and NPC\n[a 07]locations follow the leader host story\nprogress. If another player cannot access\n[b]something needed for story progress, leave\nthe party temporarily.\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780200": {
+    "OriginalText": "\n・村料とコアを倉庫に一括で預ける機能追加\n・入手した村料とコアを自動的に倉庫に送る\n 機能追加\n （設定/ヘルプ→基本設定から変更）\n・コールドスリープルームにコラボキャラクター\n ニコ生キャラクターを追加\n 秘密のパスワードを探して解凍しよう！\n・その他、不具合修正\n",
+    "Text": "- Added bulk deposit of Materials &\nCores into Storage.\n- Added auto-deposit of Materials &\nCores into Storage.\n(Settings/Help → Basic Settings)\n- Added NicoNico Live collaboration\ncharacters to Cold Sleep.\nFind the passwords to unlock them!\n- Other bug fixes",
+    "Enabled": true
+  },
+  "780201": {
+    "OriginalText": "\n[a 03]【ご注意】\n新しいバージョンでセーブしたデータは\n古いバージョンでロードできなくなります。[b]\n",
+    "Text": "[a 03][Notice]\nData saved in the new versions\ncannot be loaded in older versions.[b]",
+    "Enabled": true
+  },
+  "780202": {
+    "OriginalText": "\n・サイドストーリー開始\n [a 07]拠点上層に新キャラクター「ガーネット」出現[b]\n （※本編シナリオクリア後）\n ガーネットに話しかけると\n 第０話を無料で遊ぶことができます\n\n・武器カスタマイズの燥作性を改良\n 方向キーによるアタッチパーツの移動を\n 細かく調整できるように改良",
+    "Text": "Update: Side Story begins with Garnet\non the upper base after clearing\n[a 07]the main story; Episode 0 is[b]\nfree. Weapon Customization controls were improved\nfor finer Attach Part movement.\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780203": {
+    "OriginalText": "\n・トライアルクエスト追加\n ワールドマップの「追加クエスト」に\n タイムアタック用クエストが出現\n （※グランド・アクトⅡ開始後）\n\n・コールドスリープルームに\n 新コラボキャラクターを追加\n （※パスワードが必要）",
+    "Text": "Update: Trial Quests added under Additional\nQuests after Grand Act II begins.\nNew collaboration characters were added to\nCold Sleep and require passwords.\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780204": {
+    "OriginalText": "\n・「約束」へのアクセスを改良\n\n・その他、不具合修正\n\n[a 03]【ご注意】\n新しいバージョンでセーブしたデータは\n古いバージョンでロードできなくなります。[b]\n",
+    "Text": "Update: Promise access improved and other bugs fixed.\nSave data created with the new version cannot\nbe loaded by an older version.\n\n\n[a 03]\n\n[b]\n",
+    "Enabled": true
+  },
+  "780205": {
+    "OriginalText": "\n・クラスレベル150追加\n  レベルの上限が100→150に上昇\n\n・難易度スーパーハード\n エネミーLv.101似上のクエスト追加\n 新しいエネミー追加\n ※オルクスの約束スーパーハード開放クリア後\n\n・拠点にLv.5のショップ、施設を追加",
+    "Text": "Update: Class level cap raised from 100\nto 150. Super Hard quests with enemies\nLv.101+ and new enemies added after clearing\nOrcus Super Hard unlock Promise. Level 5\nshops and facilities added.\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780206": {
+    "OriginalText": "『アタッチパーツ改造』\n\n作成済みのアタッチパーツの\n特殊能力を入れ替えることができます。\n\n村料となるコアを消費することで、\n特殊能力が入れ替わります。\n（※元の特殊能力は消えます）",
+    "Text": "Attach Part Modification: Replace the special ability on\nan existing Attach Part by consuming a material\nCore. The old ability is lost.\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780207": {
+    "OriginalText": "『コア強化』\n\nコアの持つ特殊能力を\n強化することができます。\n（例：パワーⅠ→パワーⅡ）\n\nコアを強化するには、\n同じ特殊能力を持つコアが復数必要です。\n強化後のコアは、\n必ずスモール・コアになります。",
+    "Text": "Core Enhancement: Upgrade a Core ability, such as\nPower I to Power II. Multiple Cores with\nthe same ability are required. The upgraded Core\nalways becomes a Small Core.\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780208": {
+    "OriginalText": "\n難易度[a 07]スーパーハード[b]のクエストが\n追加されました。\n\nスーパーハードのクエストは、\n上級者向けの難易度です。\n\n状態異常や属性攻撃を行うエネミーが\n多数出現します。\n\n伝備、アタッチパーツ、スキルを駆使して\n挑戦しましょう！",
+    "Text": "Super Hard quests added. This difficulty is\n[a 07]for advanced players and features many enemies[b]\nusing status effects and elemental attacks. Prepare\nequipment, Attach Parts and skills.\n\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780209": {
+    "OriginalText": "\nスーパーハード追加により、\n[a 07]施設Lv.5が追加[b]されました。\n\n拠点にクラスカウンターLv.5を配置すると、\n[a 07]ＧＡ/テクニックのレベル上限が\n25まで追加[b]されます。\n\n武器・防具ショップLv.5を配置すると、\n[a 07]新たな武器・防具・アタッチパーツを\n作成[b]することができます。\n",
+    "Text": "Facility Lv.5 added with Super Hard. Class\nCounter Lv.5 raises the GA/Technique cap to\n[a 07]25. Weapon/Armor Shop Lv.5 enables new weapons,[b]\narmor and Attach Parts.\n\n[a 07]\n[b]\n\n\n[a 07]\n[b]\n",
+    "Enabled": true
+  },
+  "780210": {
+    "OriginalText": "\n・ＧＡ、テクニックのレベル25追加\n レベルの上限が20→25に上昇\n ※クラスカウンターLv.5の設置が必要\n\n・レアリティ★11・12の新伝備アイテム登場\n 武器、防具、アタッチパーツが追加\n ※武器防具ショップLv.5の設置が必要\n ※特定の素村が必要",
+    "Text": "Update: GA and Technique cap raised from\n20 to 25 with Class Counter Lv.5.\nNew rarity 11 and 12 weapons, armor\nand Attach Parts added with Weapon/Armor Shop\nLv.5 and specific materials.\n\n\n\n",
+    "Enabled": true
+  },
+  "780211": {
+    "OriginalText": "\n・新しい施設『コア精錬所』\n アタッチパーツの特殊能力の付け替え、\n 合成によるコア強化が可能\n\n・コールドスリープルームに\n 新キャラクターを追加\n\n・トライアルクエスト追加\n ワールドマップの「追加クエスト」に\n ＰＴアタック用クエストが出現\n ※ベリーハード追加後",
+    "Text": "Update: New Core Refinery facility enables\nAttach Part ability replacement and Core\nenhancement. New Cold Sleep characters and\nPT Attack Trial Quests were added.\n\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780212": {
+    "OriginalText": "\n・その他、不具合修正\n\n\n[a 03]【ご注意】\n新しいバージョンでセーブしたデータは\n古いバージョンでロードできなくなります。[b]",
+    "Text": "Other bugs fixed. Save data created\nwith the new version cannot be\nloaded by an older version.\n\n[a 03]\n\n[b]",
+    "Enabled": true
+  },
+  "780213": {
+    "OriginalText": "\n・クラスレベル200追加\n  レベルの上限が150→200に上昇\n\n・難易度エクストラハード\n エネミーLv.151似上のクエスト追加\n 新しいエネミー追加\n ※オルクスの約束エクストラハード開放クリア後\n",
+    "Text": "Update: Class level cap raised from 150\nto 200. Extra Hard quests with enemies\nLv.151+ and new enemies added after clearing\nthe Orcus Extra Hard unlock Promise.\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780214": {
+    "OriginalText": "\n・ＧＡ、テクニックのレベル30追加\n レベルの上限が25→30に上昇\n ※クラスカウンターLv.5の設置が必要\n\n・レアリティ★13～15の新伝備アイテム登場\n 武器、防具、アタッチパーツが追加\n ※武器防具ショップLv.5の設置が必要\n ※特定の素村が必要\n",
+    "Text": "Update: GA and Technique cap raised from\n25 to 30 with Class Counter Lv.5.\nNew rarity 13 to 15 weapons, armor\nand Attach Parts added with Weapon/Armor Shop\nLv.5 and specific materials.\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780215": {
+    "OriginalText": "\n・『武器エクステンド』\n 武器Ａに武器Ｂを合成して\n 性能を変化させる機能\n ※ヨミの約束武器合成研究クリア後\n\n・『再キャラクタークリエイト』\n 現在の状況を引き継いだ状態で\n 再度キャラクタークリエイトが可能\n ※リーティアの約束コールドスリープ改造\n  クリア後\n",
+    "Text": "Update: Weapon Extend lets you combine\nWeapon B into Weapon A to\nchange its performance after Yomi weapon\nsynthesis research. Re-Character Creation becomes available\nafter Reetia Cold Sleep modification Promise.\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780216": {
+    "OriginalText": "\n・オペレーター交代の拡張\n キサラ、リーティア似外のキャラクターを\n オペレーターに設定可能\n ※約束の達成等が必要\n ※オペレーター交代でゲーム進行の差異なし\n\n・サイドストーリー\n ガーネット編とサンシャウト編の\n 共通エピローグを追加\n ※双方の第３話クリアが必要",
+    "Text": "Update: More characters besides Kisara and Reetia\ncan be operators after meeting requirements. Operator\nchoice does not change progress. A shared\nGarnet/Sunshout Side Story epilogue was added after\nboth Episode 3s.\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780217": {
+    "OriginalText": "\n・アイテム追加\n ＤＬＣ配信済みの伝備アイテム、\n サイドストーリーのクリア報酬の作成が可能\n ※各ストーリーのクリア後\n\n・特殊能力、スキル説明文の修正\n その他、不具合修正\n\n[a 03]【ご注意】\n新しいバージョンでセーブしたデータは\n古いバージョンでロードできなくなります。[b]",
+    "Text": "Update: Previously released DLC equipment and Side\nStory clear rewards can now be crafted\nafter clearing their stories. Ability/skill descriptions and\nother bugs were fixed. New-version saves cannot\nload on older versions.\n\n\n\n\n[a 03]\n\n[b]",
+    "Enabled": true
+  },
+  "780218": {
+    "OriginalText": "\n難易度[a 07]エクストラハード[b]のクエストが\n追加されました。\n\nエクストラハードは、スーパーハードを\nさらに超える難易度です！\n\nエネミーやギガンテスの伝甲が硬く、\n単発の攻撃だけで倒すのは難しいでしょう。\n\nチェインやクロスバーストを継続させて\n大ダメージを与えましょう！",
+    "Text": "Extra Hard quests added. Enemies and\n[a 07]Gigantes have very tough armor, so[b]\nsingle attacks are inefficient. Maintain Chains\nand Cross Bursts for heavy damage.\n\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780219": {
+    "OriginalText": "エクストラハード(仮２)",
+    "Text": "Extra Hard (Temp 2)",
+    "Enabled": true
+  },
+  "780220": {
+    "OriginalText": "『武器エクステンド』\n\n武器Ａに武器Ｂを合成して\n性能を変化させる機能です。\n\n例えば、★3の武器Ａに\n★10の武器Ｂを合成すると、\n武器Ａは★10相当の性能になります。\n\n[a 03]※武器Ａとして選択できるのは\n アイテムパック内の武器のみ[b]",
+    "Text": "Weapon Extend: Combine Weapon B into Weapon A\nto change A performance. For example, combining a\nrarity 10 B into rarity 3 A gives\nA roughly rarity 10 performance. Weapon A must\nbe in your inventory.\n\n\n\n\n[a 03]\n[b]",
+    "Enabled": true
+  },
+  "780221": {
+    "OriginalText": "『再キャラクタークリエイト』\n\n現在の状況を引き継いだ状態で\n再度キャラクタークリエイトが実行できます。\n[a 03]※アイテムパックに３つ似上の空きが必要[b]\n\n性別や種族も変更することが可能です。\n\nこれまで伝備できなかったコスチュームなどに\n着替えてみましょう。",
+    "Text": "Re-Character Creation: Redo character creation while\nkeeping current progress. At least three\nfree inventory slots are required. Sex\nand race can also be changed.\n[a 03][b]\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780222": {
+    "OriginalText": "\n・クラスレベル200追加\n  レベルの上限が100→200に上昇\n\n・難易度スーパーハード＆エクストラハード\n エネミーLv.101似上のクエスト追加\n 新しいエネミー追加\n ※オルクスの約束スーパーハード開放クリア後\n ※オルクスの約束エクストラハード開放クリア後\n",
+    "Text": "Update: Class level cap raised from 100\nto 200. Super Hard and Extra Hard\nquests with enemies Lv.101+ and new enemies\nadded after the corresponding Orcus unlock Promises.\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780223": {
+    "OriginalText": "\n・ＧＡ、テクニックのレベル30追加\n レベルの上限が20→30に上昇\n ※クラスカウンターLv.5の設置が必要\n\n・レアリティ★11～15の新伝備アイテム登場\n 武器、防具、アタッチパーツが追加\n ※武器防具ショップLv.5の設置が必要\n ※特定の素村が必要\n",
+    "Text": "Update: GA and Technique cap raised from\n20 to 30 with Class Counter Lv.5.\nNew rarity 11 to 15 weapons, armor\nand Attach Parts added with Weapon/Armor Shop\nLv.5 and specific materials.\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780224": {
+    "OriginalText": "\n・新しい施設『コア精錬所』\n アタッチパーツの特殊能力の付け替え、\n 合成によるコア強化が可能\n\n・コールドスリープルームに\n 新キャラクターを追加\n\n・トライアルクエスト追加\n ワールドマップの「追加クエスト」に\n ＰＴアタック用クエストが出現\n ※ベリーハード追加後",
+    "Text": "Update: Core Refinery added for Attach Part\nability replacement and Core enhancement. New Cold\nSleep characters and PT Attack Trial Quests\nadded after Very Hard.\n\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780225": {
+    "OriginalText": "\n・『武器エクステンド』\n 武器Ａに武器Ｂを合成して\n 性能を変化させる機能\n ※ヨミの約束武器合成研究クリア後\n\n・『再キャラクタークリエイト』\n レベル等を引き継いだ状態で\n 再度キャラクタークリエイトが可能\n ※リーティアの約束コールドスリープ改造\n  クリア後\n",
+    "Text": "Update: Weapon Extend changes weapon\nperformance by combining Weapon B\ninto A after Yomi research.\nRe-Character Creation becomes available after\nReetia Cold Sleep modification Promise.\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780226": {
+    "OriginalText": "\n・オペレーター交代の拡張\n キサラ、リーティア似外のキャラクターを\n オペレーターに設定可能\n ※約束の達成等が必要\n ※オペレーター交代でゲーム進行の差異なし\n\n・サイドストーリー\n ガーネット編とサンシャウト編の\n 共通エピローグを追加\n ※双方の第３話クリアが必要\n",
+    "Text": "Update: More characters can be operators after\nmeeting requirements; operator choice does not change\nprogress. A shared Garnet/Sunshout epilogue was added\nafter both Episode 3s.\n\n\n\n\n\n\n\n",
+    "Enabled": true
+  },
+  "780227": {
+    "OriginalText": "\n・アイテム追加\n ＤＬＣ配信済みの伝備アイテム、\n サイドストーリーのクリア報酬の作成が可能\n ※各ストーリーのクリア後\n\n・特殊能力、スキル説明文の修正\n その他、不具合修正\n\n[a 03]【ご注意】\n新しいバージョンでセーブしたデータは\n古いバージョンでロードできなくなります。[b]",
+    "Text": "Update: DLC equipment and Side Story\nclear rewards can be crafted after\nclearing each story. Ability/skill descriptions and\nbugs were fixed. New-version saves cannot\nload on older versions.\n\n\n\n\n[a 03]\n\n[b]",
+    "Enabled": true
+  },
+  "780228": {
+    "OriginalText": "\n合成後に武器Ｂは消滅しますが、\nアタッチパーツは手元に残ります。\n\n[a 03]※すでに合成済みの武器、\n 再入手できない貴重な武器は\n 武器Ｂとして合成不可[b]\n\n合成にはホワイトチケットを消費します。\n必要数は合成する武器Ｂのレアリティで\n変化します。",
+    "Text": "After synthesis, Weapon B disappears but\nits Attach Parts remain. Already-synthesized or\nirreplaceable rare weapons cannot be used\nas Weapon B. Synthesis consumes White\n[a 03]Tickets based on Weapon B rarity.\n\n[b]\n\n\n\n",
+    "Enabled": true
+  }
+}

@@ -1,0 +1,3907 @@
+{
+  "150000": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "150001": {
+    "OriginalText": "パワーⅠ",
+    "Text": "Power I",
+    "Enabled": true
+  },
+  "150002": {
+    "OriginalText": "パワーⅡ",
+    "Text": "Power II",
+    "Enabled": true
+  },
+  "150003": {
+    "OriginalText": "パワーⅢ",
+    "Text": "Power III",
+    "Enabled": true
+  },
+  "150004": {
+    "OriginalText": "パワーⅣ",
+    "Text": "Power IV",
+    "Enabled": true
+  },
+  "150005": {
+    "OriginalText": "パワーⅤ",
+    "Text": "Power V",
+    "Enabled": true
+  },
+  "150006": {
+    "OriginalText": "シュートⅠ",
+    "Text": "Shoot I",
+    "Enabled": true
+  },
+  "150007": {
+    "OriginalText": "シュートⅡ",
+    "Text": "Shoot II",
+    "Enabled": true
+  },
+  "150008": {
+    "OriginalText": "シュートⅢ",
+    "Text": "Shoot III",
+    "Enabled": true
+  },
+  "150009": {
+    "OriginalText": "シュートⅣ",
+    "Text": "Shoot IV",
+    "Enabled": true
+  },
+  "150010": {
+    "OriginalText": "シュートⅤ",
+    "Text": "Shoot V",
+    "Enabled": true
+  },
+  "150011": {
+    "OriginalText": "テクニックⅠ",
+    "Text": "Tech I",
+    "Enabled": true
+  },
+  "150012": {
+    "OriginalText": "テクニックⅡ",
+    "Text": "Tech II",
+    "Enabled": true
+  },
+  "150013": {
+    "OriginalText": "テクニックⅢ",
+    "Text": "Tech III",
+    "Enabled": true
+  },
+  "150014": {
+    "OriginalText": "テクニックⅣ",
+    "Text": "Tech IV",
+    "Enabled": true
+  },
+  "150015": {
+    "OriginalText": "テクニックⅤ",
+    "Text": "Tech V",
+    "Enabled": true
+  },
+  "150016": {
+    "OriginalText": "スタミナⅠ",
+    "Text": "Stamina I",
+    "Enabled": true
+  },
+  "150017": {
+    "OriginalText": "スタミナⅡ",
+    "Text": "Stamina II",
+    "Enabled": true
+  },
+  "150018": {
+    "OriginalText": "スタミナⅢ",
+    "Text": "Stamina III",
+    "Enabled": true
+  },
+  "150019": {
+    "OriginalText": "スタミナⅣ",
+    "Text": "Stamina IV",
+    "Enabled": true
+  },
+  "150020": {
+    "OriginalText": "スタミナⅤ",
+    "Text": "Stamina V",
+    "Enabled": true
+  },
+  "150021": {
+    "OriginalText": "スピリタⅠ",
+    "Text": "Spirita I",
+    "Enabled": true
+  },
+  "150022": {
+    "OriginalText": "スピリタⅡ",
+    "Text": "Spirita II",
+    "Enabled": true
+  },
+  "150023": {
+    "OriginalText": "スピリタⅢ",
+    "Text": "Spirita III",
+    "Enabled": true
+  },
+  "150024": {
+    "OriginalText": "スピリタⅣ",
+    "Text": "Spirita IV",
+    "Enabled": true
+  },
+  "150025": {
+    "OriginalText": "スピリタⅤ",
+    "Text": "Spirita V",
+    "Enabled": true
+  },
+  "150026": {
+    "OriginalText": "アームⅠ",
+    "Text": "Arm I",
+    "Enabled": true
+  },
+  "150027": {
+    "OriginalText": "アームⅡ",
+    "Text": "Arm II",
+    "Enabled": true
+  },
+  "150028": {
+    "OriginalText": "アームⅢ",
+    "Text": "Arm III",
+    "Enabled": true
+  },
+  "150029": {
+    "OriginalText": "アームⅣ",
+    "Text": "Arm IV",
+    "Enabled": true
+  },
+  "150030": {
+    "OriginalText": "アームⅤ",
+    "Text": "Arm V",
+    "Enabled": true
+  },
+  "150031": {
+    "OriginalText": "スタミナ・ブースト",
+    "Text": "Stamina Boost",
+    "Enabled": true
+  },
+  "150032": {
+    "OriginalText": "スピリタ・ブースト",
+    "Text": "Spirita Boost",
+    "Enabled": true
+  },
+  "150033": {
+    "OriginalText": "ミューテーションⅠ",
+    "Text": "Mutation I",
+    "Enabled": true
+  },
+  "150034": {
+    "OriginalText": "アビリティⅠ",
+    "Text": "Ability I",
+    "Enabled": true
+  },
+  "150035": {
+    "OriginalText": "アビリティⅡ",
+    "Text": "Ability II",
+    "Enabled": true
+  },
+  "150036": {
+    "OriginalText": "アビリティⅢ",
+    "Text": "Ability III",
+    "Enabled": true
+  },
+  "150037": {
+    "OriginalText": "アビリティⅣ",
+    "Text": "Ability IV",
+    "Enabled": true
+  },
+  "150038": {
+    "OriginalText": "アビリティⅤ",
+    "Text": "Ability V",
+    "Enabled": true
+  },
+  "150039": {
+    "OriginalText": "ボディⅠ",
+    "Text": "Body I",
+    "Enabled": true
+  },
+  "150040": {
+    "OriginalText": "ボディⅡ",
+    "Text": "Body II",
+    "Enabled": true
+  },
+  "150041": {
+    "OriginalText": "ボディⅢ",
+    "Text": "Body III",
+    "Enabled": true
+  },
+  "150042": {
+    "OriginalText": "ボディⅣ",
+    "Text": "Body IV",
+    "Enabled": true
+  },
+  "150043": {
+    "OriginalText": "ボディⅤ",
+    "Text": "Body V",
+    "Enabled": true
+  },
+  "150044": {
+    "OriginalText": "リアクトⅠ",
+    "Text": "React I",
+    "Enabled": true
+  },
+  "150045": {
+    "OriginalText": "リアクトⅡ",
+    "Text": "React II",
+    "Enabled": true
+  },
+  "150046": {
+    "OriginalText": "リアクトⅢ",
+    "Text": "React III",
+    "Enabled": true
+  },
+  "150047": {
+    "OriginalText": "リアクトⅣ",
+    "Text": "React IV",
+    "Enabled": true
+  },
+  "150048": {
+    "OriginalText": "リアクトⅤ",
+    "Text": "React V",
+    "Enabled": true
+  },
+  "150049": {
+    "OriginalText": "マインドⅠ",
+    "Text": "Mind I",
+    "Enabled": true
+  },
+  "150050": {
+    "OriginalText": "マインドⅡ",
+    "Text": "Mind II",
+    "Enabled": true
+  },
+  "150051": {
+    "OriginalText": "マインドⅢ",
+    "Text": "Mind III",
+    "Enabled": true
+  },
+  "150052": {
+    "OriginalText": "マインドⅣ",
+    "Text": "Mind IV",
+    "Enabled": true
+  },
+  "150053": {
+    "OriginalText": "マインドⅤ",
+    "Text": "Mind V",
+    "Enabled": true
+  },
+  "150054": {
+    "OriginalText": "ブロウレジストⅠ",
+    "Text": "Blow Resist I",
+    "Enabled": true
+  },
+  "150055": {
+    "OriginalText": "ブロウレジストⅡ",
+    "Text": "Blow Resist II",
+    "Enabled": true
+  },
+  "150056": {
+    "OriginalText": "ブロウレジストⅢ",
+    "Text": "Blow Resist III",
+    "Enabled": true
+  },
+  "150057": {
+    "OriginalText": "ブロウレジストⅣ",
+    "Text": "Blow Resist IV",
+    "Enabled": true
+  },
+  "150058": {
+    "OriginalText": "ブロウレジストⅤ",
+    "Text": "Blow Resist V",
+    "Enabled": true
+  },
+  "150059": {
+    "OriginalText": "ショットレジストⅠ",
+    "Text": "Shot Resist I",
+    "Enabled": true
+  },
+  "150060": {
+    "OriginalText": "ショットレジストⅡ",
+    "Text": "Shot Resist II",
+    "Enabled": true
+  },
+  "150061": {
+    "OriginalText": "ショットレジストⅢ",
+    "Text": "Shot Resist III",
+    "Enabled": true
+  },
+  "150062": {
+    "OriginalText": "ショットレジストⅣ",
+    "Text": "Shot Resist IV",
+    "Enabled": true
+  },
+  "150063": {
+    "OriginalText": "ショットレジストⅤ",
+    "Text": "Shot Resist V",
+    "Enabled": true
+  },
+  "150064": {
+    "OriginalText": "マインドレジストⅠ",
+    "Text": "Mind Resist I",
+    "Enabled": true
+  },
+  "150065": {
+    "OriginalText": "マインドレジストⅡ",
+    "Text": "Mind Resist II",
+    "Enabled": true
+  },
+  "150066": {
+    "OriginalText": "マインドレジストⅢ",
+    "Text": "Mind Resist III",
+    "Enabled": true
+  },
+  "150067": {
+    "OriginalText": "マインドレジストⅣ",
+    "Text": "Mind Resist IV",
+    "Enabled": true
+  },
+  "150068": {
+    "OriginalText": "マインドレジストⅤ",
+    "Text": "Mind Resist V",
+    "Enabled": true
+  },
+  "150069": {
+    "OriginalText": "フレイムⅠ",
+    "Text": "Flame I",
+    "Enabled": true
+  },
+  "150070": {
+    "OriginalText": "フレイムⅡ",
+    "Text": "Flame II",
+    "Enabled": true
+  },
+  "150071": {
+    "OriginalText": "フレイムⅢ",
+    "Text": "Flame III",
+    "Enabled": true
+  },
+  "150072": {
+    "OriginalText": "フレイムⅣ",
+    "Text": "Flame IV",
+    "Enabled": true
+  },
+  "150073": {
+    "OriginalText": "フレイムⅤ",
+    "Text": "Flame V",
+    "Enabled": true
+  },
+  "150074": {
+    "OriginalText": "アイスⅠ",
+    "Text": "Ice I",
+    "Enabled": true
+  },
+  "150075": {
+    "OriginalText": "アイスⅡ",
+    "Text": "Ice II",
+    "Enabled": true
+  },
+  "150076": {
+    "OriginalText": "アイスⅢ",
+    "Text": "Ice III",
+    "Enabled": true
+  },
+  "150077": {
+    "OriginalText": "アイスⅣ",
+    "Text": "Ice IV",
+    "Enabled": true
+  },
+  "150078": {
+    "OriginalText": "アイスⅤ",
+    "Text": "Ice V",
+    "Enabled": true
+  },
+  "150079": {
+    "OriginalText": "ショックⅠ",
+    "Text": "Shock I",
+    "Enabled": true
+  },
+  "150080": {
+    "OriginalText": "ショックⅡ",
+    "Text": "Shock II",
+    "Enabled": true
+  },
+  "150081": {
+    "OriginalText": "ショックⅢ",
+    "Text": "Shock III",
+    "Enabled": true
+  },
+  "150082": {
+    "OriginalText": "ショックⅣ",
+    "Text": "Shock IV",
+    "Enabled": true
+  },
+  "150083": {
+    "OriginalText": "ショックⅤ",
+    "Text": "Shock V",
+    "Enabled": true
+  },
+  "150084": {
+    "OriginalText": "ウィンドⅠ",
+    "Text": "Wind I",
+    "Enabled": true
+  },
+  "150085": {
+    "OriginalText": "ウィンドⅡ",
+    "Text": "Wind II",
+    "Enabled": true
+  },
+  "150086": {
+    "OriginalText": "ウィンドⅢ",
+    "Text": "Wind III",
+    "Enabled": true
+  },
+  "150087": {
+    "OriginalText": "ウィンドⅣ",
+    "Text": "Wind IV",
+    "Enabled": true
+  },
+  "150088": {
+    "OriginalText": "ウィンドⅤ",
+    "Text": "Wind V",
+    "Enabled": true
+  },
+  "150089": {
+    "OriginalText": "ライトⅠ",
+    "Text": "Light I",
+    "Enabled": true
+  },
+  "150090": {
+    "OriginalText": "ライトⅡ",
+    "Text": "Light II",
+    "Enabled": true
+  },
+  "150091": {
+    "OriginalText": "ライトⅢ",
+    "Text": "Light III",
+    "Enabled": true
+  },
+  "150092": {
+    "OriginalText": "ライトⅣ",
+    "Text": "Light IV",
+    "Enabled": true
+  },
+  "150093": {
+    "OriginalText": "ライトⅤ",
+    "Text": "Light V",
+    "Enabled": true
+  },
+  "150094": {
+    "OriginalText": "グルームⅠ",
+    "Text": "Gloom I",
+    "Enabled": true
+  },
+  "150095": {
+    "OriginalText": "グルームⅡ",
+    "Text": "Gloom II",
+    "Enabled": true
+  },
+  "150096": {
+    "OriginalText": "グルームⅢ",
+    "Text": "Gloom III",
+    "Enabled": true
+  },
+  "150097": {
+    "OriginalText": "グルームⅣ",
+    "Text": "Gloom IV",
+    "Enabled": true
+  },
+  "150098": {
+    "OriginalText": "グルームⅤ",
+    "Text": "Gloom V",
+    "Enabled": true
+  },
+  "150099": {
+    "OriginalText": "フレイムレジストⅠ",
+    "Text": "Flame Resist I",
+    "Enabled": true
+  },
+  "150100": {
+    "OriginalText": "フレイムレジストⅡ",
+    "Text": "Flame Resist II",
+    "Enabled": true
+  },
+  "150101": {
+    "OriginalText": "フレイムレジストⅢ",
+    "Text": "Flame Resist III",
+    "Enabled": true
+  },
+  "150102": {
+    "OriginalText": "フレイムレジストⅣ",
+    "Text": "Flame Resist IV",
+    "Enabled": true
+  },
+  "150103": {
+    "OriginalText": "フレイムレジストⅤ",
+    "Text": "Flame Resist V",
+    "Enabled": true
+  },
+  "150104": {
+    "OriginalText": "アイスレジストⅠ",
+    "Text": "Ice Resist I",
+    "Enabled": true
+  },
+  "150105": {
+    "OriginalText": "アイスレジストⅡ",
+    "Text": "Ice Resist II",
+    "Enabled": true
+  },
+  "150106": {
+    "OriginalText": "アイスレジストⅢ",
+    "Text": "Ice Resist III",
+    "Enabled": true
+  },
+  "150107": {
+    "OriginalText": "アイスレジストⅣ",
+    "Text": "Ice Resist IV",
+    "Enabled": true
+  },
+  "150108": {
+    "OriginalText": "アイスレジストⅤ",
+    "Text": "Ice Resist V",
+    "Enabled": true
+  },
+  "150109": {
+    "OriginalText": "ショックレジストⅠ",
+    "Text": "Shock Resist I",
+    "Enabled": true
+  },
+  "150110": {
+    "OriginalText": "ショックレジストⅡ",
+    "Text": "Shock Resist II",
+    "Enabled": true
+  },
+  "150111": {
+    "OriginalText": "ショックレジストⅢ",
+    "Text": "Shock Resist III",
+    "Enabled": true
+  },
+  "150112": {
+    "OriginalText": "ショックレジストⅣ",
+    "Text": "Shock Resist IV",
+    "Enabled": true
+  },
+  "150113": {
+    "OriginalText": "ショックレジストⅤ",
+    "Text": "Shock Resist V",
+    "Enabled": true
+  },
+  "150114": {
+    "OriginalText": "ウィンドレジストⅠ",
+    "Text": "Wind Resist I",
+    "Enabled": true
+  },
+  "150115": {
+    "OriginalText": "ウィンドレジストⅡ",
+    "Text": "Wind Resist II",
+    "Enabled": true
+  },
+  "150116": {
+    "OriginalText": "ウィンドレジストⅢ",
+    "Text": "Wind Resist III",
+    "Enabled": true
+  },
+  "150117": {
+    "OriginalText": "ウィンドレジストⅣ",
+    "Text": "Wind Resist IV",
+    "Enabled": true
+  },
+  "150118": {
+    "OriginalText": "ウィンドレジストⅤ",
+    "Text": "Wind Resist V",
+    "Enabled": true
+  },
+  "150119": {
+    "OriginalText": "ライトレジストⅠ",
+    "Text": "Light Resist I",
+    "Enabled": true
+  },
+  "150120": {
+    "OriginalText": "ライトレジストⅡ",
+    "Text": "Light Resist II",
+    "Enabled": true
+  },
+  "150121": {
+    "OriginalText": "ライトレジストⅢ",
+    "Text": "Light Resist III",
+    "Enabled": true
+  },
+  "150122": {
+    "OriginalText": "ライトレジストⅣ",
+    "Text": "Light Resist IV",
+    "Enabled": true
+  },
+  "150123": {
+    "OriginalText": "ライトレジストⅤ",
+    "Text": "Light Resist V",
+    "Enabled": true
+  },
+  "150124": {
+    "OriginalText": "グルームレジストⅠ",
+    "Text": "Gloom Resist I",
+    "Enabled": true
+  },
+  "150125": {
+    "OriginalText": "グルームレジストⅡ",
+    "Text": "Gloom Resist II",
+    "Enabled": true
+  },
+  "150126": {
+    "OriginalText": "グルームレジストⅢ",
+    "Text": "Gloom Resist III",
+    "Enabled": true
+  },
+  "150127": {
+    "OriginalText": "グルームレジストⅣ",
+    "Text": "Gloom Resist IV",
+    "Enabled": true
+  },
+  "150128": {
+    "OriginalText": "グルームレジストⅤ",
+    "Text": "Gloom Resist V",
+    "Enabled": true
+  },
+  "150129": {
+    "OriginalText": "オールレジストⅠ",
+    "Text": "All Resist I",
+    "Enabled": true
+  },
+  "150130": {
+    "OriginalText": "オールレジストⅡ",
+    "Text": "All Resist II",
+    "Enabled": true
+  },
+  "150131": {
+    "OriginalText": "オールレジストⅢ",
+    "Text": "All Resist III",
+    "Enabled": true
+  },
+  "150132": {
+    "OriginalText": "オールレジストⅣ",
+    "Text": "All Resist IV",
+    "Enabled": true
+  },
+  "150133": {
+    "OriginalText": "オールレジストⅤ",
+    "Text": "All Resist V",
+    "Enabled": true
+  },
+  "150134": {
+    "OriginalText": "ラッキーライズⅠ",
+    "Text": "Lucky Rise I",
+    "Enabled": true
+  },
+  "150135": {
+    "OriginalText": "テンプテーション",
+    "Text": "Temptation",
+    "Enabled": true
+  },
+  "150136": {
+    "OriginalText": "ＥＸＰブースト",
+    "Text": "EXP Boost",
+    "Enabled": true
+  },
+  "150137": {
+    "OriginalText": "アナザーヒストリー",
+    "Text": "Another History",
+    "Enabled": true
+  },
+  "150138": {
+    "OriginalText": "バインドⅠ",
+    "Text": "Bind I",
+    "Enabled": true
+  },
+  "150139": {
+    "OriginalText": "バインドⅡ",
+    "Text": "Bind II",
+    "Enabled": true
+  },
+  "150140": {
+    "OriginalText": "バインドⅢ",
+    "Text": "Bind III",
+    "Enabled": true
+  },
+  "150141": {
+    "OriginalText": "バインドⅣ",
+    "Text": "Bind IV",
+    "Enabled": true
+  },
+  "150142": {
+    "OriginalText": "バインドⅤ",
+    "Text": "Bind V",
+    "Enabled": true
+  },
+  "150143": {
+    "OriginalText": "インフェクションⅠ",
+    "Text": "Infection I",
+    "Enabled": true
+  },
+  "150144": {
+    "OriginalText": "インフェクションⅡ",
+    "Text": "Infection II",
+    "Enabled": true
+  },
+  "150145": {
+    "OriginalText": "インフェクションⅢ",
+    "Text": "Infection III",
+    "Enabled": true
+  },
+  "150146": {
+    "OriginalText": "インフェクションⅣ",
+    "Text": "Infection IV",
+    "Enabled": true
+  },
+  "150147": {
+    "OriginalText": "インフェクションⅤ",
+    "Text": "Infection V",
+    "Enabled": true
+  },
+  "150148": {
+    "OriginalText": "ブラインドⅠ",
+    "Text": "Blind I",
+    "Enabled": true
+  },
+  "150149": {
+    "OriginalText": "ブラインドⅡ",
+    "Text": "Blind II",
+    "Enabled": true
+  },
+  "150150": {
+    "OriginalText": "ブラインドⅢ",
+    "Text": "Blind III",
+    "Enabled": true
+  },
+  "150151": {
+    "OriginalText": "ブラインドⅣ",
+    "Text": "Blind IV",
+    "Enabled": true
+  },
+  "150152": {
+    "OriginalText": "ブラインドⅤ",
+    "Text": "Blind V",
+    "Enabled": true
+  },
+  "150153": {
+    "OriginalText": "グラン中毒Ⅰ",
+    "Text": "Gran Poisoning I",
+    "Enabled": true
+  },
+  "150154": {
+    "OriginalText": "グラン中毒Ⅱ",
+    "Text": "Gran Poisoning II",
+    "Enabled": true
+  },
+  "150155": {
+    "OriginalText": "グラン中毒Ⅲ",
+    "Text": "Gran Poisoning III",
+    "Enabled": true
+  },
+  "150156": {
+    "OriginalText": "グラン中毒Ⅳ",
+    "Text": "Gran Poisoning IV",
+    "Enabled": true
+  },
+  "150157": {
+    "OriginalText": "グラン中毒Ⅴ",
+    "Text": "Gran Poisoning V",
+    "Enabled": true
+  },
+  "150158": {
+    "OriginalText": "炎属性ダウンⅠ",
+    "Text": "Fire Resist Down I",
+    "Enabled": true
+  },
+  "150159": {
+    "OriginalText": "炎属性ダウンⅡ",
+    "Text": "Fire Resist Down II",
+    "Enabled": true
+  },
+  "150160": {
+    "OriginalText": "炎属性ダウンⅢ",
+    "Text": "Fire Resist Down III",
+    "Enabled": true
+  },
+  "150161": {
+    "OriginalText": "炎属性ダウンⅣ",
+    "Text": "Fire Resist Down IV",
+    "Enabled": true
+  },
+  "150162": {
+    "OriginalText": "炎属性ダウンⅤ",
+    "Text": "Fire Resist Down V",
+    "Enabled": true
+  },
+  "150163": {
+    "OriginalText": "劇属性ダウンⅠ",
+    "Text": "Ice Resist Down I",
+    "Enabled": true
+  },
+  "150164": {
+    "OriginalText": "劇属性ダウンⅡ",
+    "Text": "Ice Resist Down II",
+    "Enabled": true
+  },
+  "150165": {
+    "OriginalText": "劇属性ダウンⅢ",
+    "Text": "Ice Resist Down III",
+    "Enabled": true
+  },
+  "150166": {
+    "OriginalText": "劇属性ダウンⅣ",
+    "Text": "Ice Resist Down IV",
+    "Enabled": true
+  },
+  "150167": {
+    "OriginalText": "劇属性ダウンⅤ",
+    "Text": "Ice Resist Down V",
+    "Enabled": true
+  },
+  "150168": {
+    "OriginalText": "雷属性ダウンⅠ",
+    "Text": "Lightning Resist Down I",
+    "Enabled": true
+  },
+  "150169": {
+    "OriginalText": "雷属性ダウンⅡ",
+    "Text": "Lightning Resist Down II",
+    "Enabled": true
+  },
+  "150170": {
+    "OriginalText": "雷属性ダウンⅢ",
+    "Text": "Lightning Resist Down III",
+    "Enabled": true
+  },
+  "150171": {
+    "OriginalText": "雷属性ダウンⅣ",
+    "Text": "Lightning Resist Down IV",
+    "Enabled": true
+  },
+  "150172": {
+    "OriginalText": "雷属性ダウンⅤ",
+    "Text": "Lightning Resist Down V",
+    "Enabled": true
+  },
+  "150173": {
+    "OriginalText": "風属性ダウンⅠ",
+    "Text": "Wind Resist Down I",
+    "Enabled": true
+  },
+  "150174": {
+    "OriginalText": "風属性ダウンⅡ",
+    "Text": "Wind Resist Down II",
+    "Enabled": true
+  },
+  "150175": {
+    "OriginalText": "風属性ダウンⅢ",
+    "Text": "Wind Resist Down III",
+    "Enabled": true
+  },
+  "150176": {
+    "OriginalText": "風属性ダウンⅣ",
+    "Text": "Wind Resist Down IV",
+    "Enabled": true
+  },
+  "150177": {
+    "OriginalText": "風属性ダウンⅤ",
+    "Text": "Wind Resist Down V",
+    "Enabled": true
+  },
+  "150178": {
+    "OriginalText": "光属性ダウンⅠ",
+    "Text": "Light Resist Down I",
+    "Enabled": true
+  },
+  "150179": {
+    "OriginalText": "光属性ダウンⅡ",
+    "Text": "Light Resist Down II",
+    "Enabled": true
+  },
+  "150180": {
+    "OriginalText": "光属性ダウンⅢ",
+    "Text": "Light Resist Down III",
+    "Enabled": true
+  },
+  "150181": {
+    "OriginalText": "光属性ダウンⅣ",
+    "Text": "Light Resist Down IV",
+    "Enabled": true
+  },
+  "150182": {
+    "OriginalText": "光属性ダウンⅤ",
+    "Text": "Light Resist Down V",
+    "Enabled": true
+  },
+  "150183": {
+    "OriginalText": "闇属性ダウンⅠ",
+    "Text": "Dark Resist Down I",
+    "Enabled": true
+  },
+  "150184": {
+    "OriginalText": "闇属性ダウンⅡ",
+    "Text": "Dark Resist Down II",
+    "Enabled": true
+  },
+  "150185": {
+    "OriginalText": "闇属性ダウンⅢ",
+    "Text": "Dark Resist Down III",
+    "Enabled": true
+  },
+  "150186": {
+    "OriginalText": "闇属性ダウンⅣ",
+    "Text": "Dark Resist Down IV",
+    "Enabled": true
+  },
+  "150187": {
+    "OriginalText": "闇属性ダウンⅤ",
+    "Text": "Dark Resist Down V",
+    "Enabled": true
+  },
+  "150188": {
+    "OriginalText": "全属性ダウンⅠ",
+    "Text": "All Resist Down I",
+    "Enabled": true
+  },
+  "150189": {
+    "OriginalText": "全属性ダウンⅡ",
+    "Text": "All Resist Down II",
+    "Enabled": true
+  },
+  "150190": {
+    "OriginalText": "全属性ダウンⅢ",
+    "Text": "All Resist Down III",
+    "Enabled": true
+  },
+  "150191": {
+    "OriginalText": "全属性ダウンⅣ",
+    "Text": "All Resist Down IV",
+    "Enabled": true
+  },
+  "150192": {
+    "OriginalText": "全属性ダウンⅤ",
+    "Text": "All Resist Down V",
+    "Enabled": true
+  },
+  "150193": {
+    "OriginalText": "刹那の撃鉄",
+    "Text": "Immediate Strike",
+    "Enabled": true
+  },
+  "150194": {
+    "OriginalText": "刹那の崩撃",
+    "Text": "Immediate Destruction",
+    "Enabled": true
+  },
+  "150195": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150196": {
+    "OriginalText": "瞬刻の理",
+    "Text": "Moment of Truth",
+    "Enabled": true
+  },
+  "150197": {
+    "OriginalText": "瞬刻の天理",
+    "Text": "Moment of Absolute",
+    "Enabled": true
+  },
+  "150198": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150199": {
+    "OriginalText": "人導体",
+    "Text": "Conductor",
+    "Enabled": true
+  },
+  "150200": {
+    "OriginalText": "超人導体",
+    "Text": "Strong Conductor",
+    "Enabled": true
+  },
+  "150201": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150202": {
+    "OriginalText": "気配遮断",
+    "Text": "Block Presence",
+    "Enabled": true
+  },
+  "150203": {
+    "OriginalText": "気配消去",
+    "Text": "Erase Presence",
+    "Enabled": true
+  },
+  "150204": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150205": {
+    "OriginalText": "不屈の心",
+    "Text": "Indomitable Heart",
+    "Enabled": true
+  },
+  "150206": {
+    "OriginalText": "不屈の決意",
+    "Text": "Indomitable Will",
+    "Enabled": true
+  },
+  "150207": {
+    "OriginalText": "不屈の闘志",
+    "Text": "Indomitable Spirit",
+    "Enabled": true
+  },
+  "150208": {
+    "OriginalText": "護攻陣",
+    "Text": "Defender Formation",
+    "Enabled": true
+  },
+  "150209": {
+    "OriginalText": "護攻塞",
+    "Text": "Defender Wall",
+    "Enabled": true
+  },
+  "150210": {
+    "OriginalText": "護攻砦",
+    "Text": "Defender Fortress",
+    "Enabled": true
+  },
+  "150211": {
+    "OriginalText": "護法陣",
+    "Text": "Safeguard Technique",
+    "Enabled": true
+  },
+  "150212": {
+    "OriginalText": "護法塞",
+    "Text": "Fortify Technique",
+    "Enabled": true
+  },
+  "150213": {
+    "OriginalText": "護法砦",
+    "Text": "Stronghold Technique",
+    "Enabled": true
+  },
+  "150214": {
+    "OriginalText": "修羅紋",
+    "Text": "Fighting Crest",
+    "Enabled": true
+  },
+  "150215": {
+    "OriginalText": "羅刹紋",
+    "Text": "Devil Crest",
+    "Enabled": true
+  },
+  "150216": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150217": {
+    "OriginalText": "痛打必倒",
+    "Text": "Inevitable Pain",
+    "Enabled": true
+  },
+  "150218": {
+    "OriginalText": "痛打必殺",
+    "Text": "Fatal Pain",
+    "Enabled": true
+  },
+  "150219": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150220": {
+    "OriginalText": "零の手",
+    "Text": "Cipher Hand",
+    "Enabled": true
+  },
+  "150221": {
+    "OriginalText": "零の腕",
+    "Text": "Cipher Arm",
+    "Enabled": true
+  },
+  "150222": {
+    "OriginalText": "零の挙",
+    "Text": "Cipher Fist",
+    "Enabled": true
+  },
+  "150223": {
+    "OriginalText": "飛練撃",
+    "Text": "Rising Strike",
+    "Enabled": true
+  },
+  "150224": {
+    "OriginalText": "飛練暴",
+    "Text": "Rising Force",
+    "Enabled": true
+  },
+  "150225": {
+    "OriginalText": "飛練爆",
+    "Text": "Rising Roar",
+    "Enabled": true
+  },
+  "150226": {
+    "OriginalText": "集気光",
+    "Text": "Gathering Light",
+    "Enabled": true
+  },
+  "150227": {
+    "OriginalText": "煌気光",
+    "Text": "Glittering Light",
+    "Enabled": true
+  },
+  "150228": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150229": {
+    "OriginalText": "紅蓮結晶",
+    "Text": "Crimson Crystal",
+    "Enabled": true
+  },
+  "150230": {
+    "OriginalText": "紅蓮双結晶",
+    "Text": "Crimson Twin Crystal",
+    "Enabled": true
+  },
+  "150231": {
+    "OriginalText": "紅蓮多結晶",
+    "Text": "Crimson Polycrystallite",
+    "Enabled": true
+  },
+  "150232": {
+    "OriginalText": "氷縛結晶",
+    "Text": "Ice Crystal",
+    "Enabled": true
+  },
+  "150233": {
+    "OriginalText": "氷縛双結晶",
+    "Text": "Ice Twin Crystal",
+    "Enabled": true
+  },
+  "150234": {
+    "OriginalText": "氷縛多結晶",
+    "Text": "Ice Polycrystalline",
+    "Enabled": true
+  },
+  "150235": {
+    "OriginalText": "雷鳴結晶",
+    "Text": "Thunder Crystal",
+    "Enabled": true
+  },
+  "150236": {
+    "OriginalText": "雷鳴双結晶",
+    "Text": "Thunder Twin Crystal",
+    "Enabled": true
+  },
+  "150237": {
+    "OriginalText": "雷鳴多結晶",
+    "Text": "Thunder Polycrystalline",
+    "Enabled": true
+  },
+  "150238": {
+    "OriginalText": "光輝の癒し",
+    "Text": "Healing Splendor",
+    "Enabled": true
+  },
+  "150239": {
+    "OriginalText": "光輝の快癒",
+    "Text": "Recovery Splendor",
+    "Enabled": true
+  },
+  "150240": {
+    "OriginalText": "光輝の神癒",
+    "Text": "Divine Splendor",
+    "Enabled": true
+  },
+  "150241": {
+    "OriginalText": "観理眼",
+    "Text": "Ocular Sharpness",
+    "Enabled": true
+  },
+  "150242": {
+    "OriginalText": "観理識",
+    "Text": "Ocular Awareness",
+    "Enabled": true
+  },
+  "150243": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150244": {
+    "OriginalText": "古の誓い",
+    "Text": "Old Vow",
+    "Enabled": true
+  },
+  "150245": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150246": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150247": {
+    "OriginalText": "奪命剣",
+    "Text": "Deprived Sword",
+    "Enabled": true
+  },
+  "150248": {
+    "OriginalText": "奪命刃",
+    "Text": "Deprived Blade",
+    "Enabled": true
+  },
+  "150249": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150250": {
+    "OriginalText": "光戦形態",
+    "Text": "Battle Form",
+    "Enabled": true
+  },
+  "150251": {
+    "OriginalText": "光争形態",
+    "Text": "Warfare Form",
+    "Enabled": true
+  },
+  "150252": {
+    "OriginalText": "究極の加護",
+    "Text": "Ultimate Protection",
+    "Enabled": true
+  },
+  "150253": {
+    "OriginalText": "幸運の羽根",
+    "Text": "Feathers of Fortune",
+    "Enabled": true
+  },
+  "150254": {
+    "OriginalText": "幸運の翼",
+    "Text": "Wings of Fortune",
+    "Enabled": true
+  },
+  "150255": {
+    "OriginalText": "幸運の輝翼",
+    "Text": "Shining Wings of Fortune",
+    "Enabled": true
+  },
+  "150256": {
+    "OriginalText": "不動の手盾",
+    "Text": "Immovable Buckler",
+    "Enabled": true
+  },
+  "150257": {
+    "OriginalText": "不動の盾",
+    "Text": "Immovable Shield",
+    "Enabled": true
+  },
+  "150258": {
+    "OriginalText": "不動の大盾",
+    "Text": "Immovable Aegis",
+    "Enabled": true
+  },
+  "150259": {
+    "OriginalText": "薬の心得",
+    "Text": "Medical Knowledge",
+    "Enabled": true
+  },
+  "150260": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150261": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150262": {
+    "OriginalText": "審判の時",
+    "Text": "Hour of Judgement",
+    "Enabled": true
+  },
+  "150263": {
+    "OriginalText": "運命の時",
+    "Text": "Hour of Destiny",
+    "Enabled": true
+  },
+  "150264": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150265": {
+    "OriginalText": "慎怒の構え",
+    "Text": "Angry Style",
+    "Enabled": true
+  },
+  "150266": {
+    "OriginalText": "慎怒の型",
+    "Text": "Angry Stance",
+    "Enabled": true
+  },
+  "150267": {
+    "OriginalText": "慎怒の業",
+    "Text": "Angry Act",
+    "Enabled": true
+  },
+  "150268": {
+    "OriginalText": "捨身の証",
+    "Text": "Sacrifical Proof",
+    "Enabled": true
+  },
+  "150269": {
+    "OriginalText": "捨身の印",
+    "Text": "Sacrifical Mark",
+    "Enabled": true
+  },
+  "150270": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150271": {
+    "OriginalText": "守勢練陣",
+    "Text": "Guardian Formation",
+    "Enabled": true
+  },
+  "150272": {
+    "OriginalText": "守勢練塞",
+    "Text": "Guardian Blockade",
+    "Enabled": true
+  },
+  "150273": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150274": {
+    "OriginalText": "正対の構え",
+    "Text": "Confronting Stance",
+    "Enabled": true
+  },
+  "150275": {
+    "OriginalText": "正対の型",
+    "Text": "Confronting Pattern",
+    "Enabled": true
+  },
+  "150276": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150277": {
+    "OriginalText": "炎獄",
+    "Text": "Flaming Prison",
+    "Enabled": true
+  },
+  "150278": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150279": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150280": {
+    "OriginalText": "正対の必撃",
+    "Text": "Confronting Strike",
+    "Enabled": true
+  },
+  "150281": {
+    "OriginalText": "正対の必墜",
+    "Text": "Confronting Crash",
+    "Enabled": true
+  },
+  "150282": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150283": {
+    "OriginalText": "背撃の証",
+    "Text": "Proof of Rebellion",
+    "Enabled": true
+  },
+  "150284": {
+    "OriginalText": "背撃の印",
+    "Text": "Mark of Rebellion",
+    "Enabled": true
+  },
+  "150285": {
+    "OriginalText": "背撃の誓",
+    "Text": "Vow of Rebellion",
+    "Enabled": true
+  },
+  "150286": {
+    "OriginalText": "不動の死使",
+    "Text": "Immovable Ghoul",
+    "Enabled": true
+  },
+  "150287": {
+    "OriginalText": "不動の死神",
+    "Text": "Immovable Reaper",
+    "Enabled": true
+  },
+  "150288": {
+    "OriginalText": "不動の死姫",
+    "Text": "Immovable Styx",
+    "Enabled": true
+  },
+  "150289": {
+    "OriginalText": "原生滅牙",
+    "Text": "Native Destroyer",
+    "Enabled": true
+  },
+  "150290": {
+    "OriginalText": "原生王滅牙",
+    "Text": "Primeval Destroyer",
+    "Enabled": true
+  },
+  "150291": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150292": {
+    "OriginalText": "龍滅牙",
+    "Text": "Dragon Destroyer",
+    "Enabled": true
+  },
+  "150293": {
+    "OriginalText": "龍王滅牙",
+    "Text": "Dragon King Destroyer",
+    "Enabled": true
+  },
+  "150294": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150295": {
+    "OriginalText": "絶龍印",
+    "Text": "Undefeated Mark",
+    "Enabled": true
+  },
+  "150296": {
+    "OriginalText": "絶龍誓",
+    "Text": "Undefeated Oath",
+    "Enabled": true
+  },
+  "150297": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150298": {
+    "OriginalText": "機甲滅牙",
+    "Text": "Armor Destroyer",
+    "Enabled": true
+  },
+  "150299": {
+    "OriginalText": "機甲王滅牙",
+    "Text": "Tank Destroyer",
+    "Enabled": true
+  },
+  "150300": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150301": {
+    "OriginalText": "負滅牙",
+    "Text": "Indestructible Fang",
+    "Enabled": true
+  },
+  "150302": {
+    "OriginalText": "負王滅牙",
+    "Text": "Immortal Fang",
+    "Enabled": true
+  },
+  "150303": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150304": {
+    "OriginalText": "アクセルアタック",
+    "Text": "Accel Attack",
+    "Enabled": true
+  },
+  "150305": {
+    "OriginalText": "リーチブースト",
+    "Text": "Reach Boost",
+    "Enabled": true
+  },
+  "150308": {
+    "OriginalText": "護攻法陣",
+    "Text": "Vanguard Form",
+    "Enabled": true
+  },
+  "150309": {
+    "OriginalText": "護攻法塞",
+    "Text": "Vanguard Fort",
+    "Enabled": true
+  },
+  "150310": {
+    "OriginalText": "星天弾",
+    "Text": "Stardust Bullet",
+    "Enabled": true
+  },
+  "150311": {
+    "OriginalText": "星天玉",
+    "Text": "Stardust Jewel",
+    "Enabled": true
+  },
+  "150312": {
+    "OriginalText": "狐月蝕",
+    "Text": "Brown Eclipse",
+    "Enabled": true
+  },
+  "150313": {
+    "OriginalText": "双月蝕",
+    "Text": "Twin Eclipse",
+    "Enabled": true
+  },
+  "150314": {
+    "OriginalText": "朧月蝕",
+    "Text": "Hazy Eclipse",
+    "Enabled": true
+  },
+  "150315": {
+    "OriginalText": "西風の恵み",
+    "Text": "Wind's Grace",
+    "Enabled": true
+  },
+  "150316": {
+    "OriginalText": "西風の加護",
+    "Text": "Wind's Protection",
+    "Enabled": true
+  },
+  "150317": {
+    "OriginalText": "西風の天恵",
+    "Text": "Wind's Blessing",
+    "Enabled": true
+  },
+  "150318": {
+    "OriginalText": "月夜の尊",
+    "Text": "Noble Moonlight",
+    "Enabled": true
+  },
+  "150319": {
+    "OriginalText": "天照の尊",
+    "Text": "Noble Amaterasu",
+    "Enabled": true
+  },
+  "150320": {
+    "OriginalText": "月夜天照の尊",
+    "Text": "Noble Divine",
+    "Enabled": true
+  },
+  "150321": {
+    "OriginalText": "悪魔の微笑",
+    "Text": "Devil's Smile",
+    "Enabled": true
+  },
+  "150322": {
+    "OriginalText": "悪魔のささやき",
+    "Text": "Devil's Whisper",
+    "Enabled": true
+  },
+  "150323": {
+    "OriginalText": "悪魔の涙",
+    "Text": "Devil's Tears",
+    "Enabled": true
+  },
+  "150324": {
+    "OriginalText": "会心一項",
+    "Text": "Critical Blow",
+    "Enabled": true
+  },
+  "150325": {
+    "OriginalText": "会心御手",
+    "Text": "Critical Control",
+    "Enabled": true
+  },
+  "150326": {
+    "OriginalText": "暗心舞踏",
+    "Text": "Bitter Dance",
+    "Enabled": true
+  },
+  "150327": {
+    "OriginalText": "虚心舞踏",
+    "Text": "Hollow Dance",
+    "Enabled": true
+  },
+  "150328": {
+    "OriginalText": "明擲止水",
+    "Text": "Clear Stillness",
+    "Enabled": true
+  },
+  "150329": {
+    "OriginalText": "一意専心",
+    "Text": "Unique Devotion",
+    "Enabled": true
+  },
+  "150330": {
+    "OriginalText": "虚心鏡懐",
+    "Text": "Ambient Mirror",
+    "Enabled": true
+  },
+  "150331": {
+    "OriginalText": "光風晴月",
+    "Text": "Zephyr Springtide",
+    "Enabled": true
+  },
+  "150332": {
+    "OriginalText": "坦吸気",
+    "Text": "Life Collection",
+    "Enabled": true
+  },
+  "150333": {
+    "OriginalText": "坦吸命",
+    "Text": "Life Absorption",
+    "Enabled": true
+  },
+  "150334": {
+    "OriginalText": "回贄解放",
+    "Text": "Circuit Release",
+    "Enabled": true
+  },
+  "150335": {
+    "OriginalText": "力の預言",
+    "Text": "Prophecy of Power",
+    "Enabled": true
+  },
+  "150336": {
+    "OriginalText": "祈願の形",
+    "Text": "Hope's Form",
+    "Enabled": true
+  },
+  "150337": {
+    "OriginalText": "祈念の形",
+    "Text": "Prayer's Form",
+    "Enabled": true
+  },
+  "150338": {
+    "OriginalText": "心願の形",
+    "Text": "Wish's Form",
+    "Enabled": true
+  },
+  "150339": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150340": {
+    "OriginalText": "- 予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "150351": {
+    "OriginalText": "パワー",
+    "Text": "Power",
+    "Enabled": true
+  },
+  "150361": {
+    "OriginalText": "シュート",
+    "Text": "Shot",
+    "Enabled": true
+  },
+  "150371": {
+    "OriginalText": "テクニック",
+    "Text": "Technique",
+    "Enabled": true
+  },
+  "150381": {
+    "OriginalText": "スタミナ",
+    "Text": "Stamina",
+    "Enabled": true
+  },
+  "150391": {
+    "OriginalText": "スピリタ",
+    "Text": "Spirita",
+    "Enabled": true
+  },
+  "150401": {
+    "OriginalText": "アーム",
+    "Text": "Arm",
+    "Enabled": true
+  },
+  "150411": {
+    "OriginalText": "アビリティ",
+    "Text": "Ability",
+    "Enabled": true
+  },
+  "150421": {
+    "OriginalText": "ボディ",
+    "Text": "Body",
+    "Enabled": true
+  },
+  "150431": {
+    "OriginalText": "リアクト",
+    "Text": "React",
+    "Enabled": true
+  },
+  "150441": {
+    "OriginalText": "マインド",
+    "Text": "Mind",
+    "Enabled": true
+  },
+  "150501": {
+    "OriginalText": "ブロウレジスト",
+    "Text": "Blow Resist",
+    "Enabled": true
+  },
+  "150511": {
+    "OriginalText": "ショットレジスト",
+    "Text": "Shot Resist",
+    "Enabled": true
+  },
+  "150521": {
+    "OriginalText": "マインドレジスト",
+    "Text": "Mind Resist",
+    "Enabled": true
+  },
+  "150531": {
+    "OriginalText": "フレイムレジスト",
+    "Text": "Flame Resist",
+    "Enabled": true
+  },
+  "150541": {
+    "OriginalText": "アイスレジスト",
+    "Text": "Ice Resist",
+    "Enabled": true
+  },
+  "150551": {
+    "OriginalText": "ショックレジスト",
+    "Text": "Shock Resist",
+    "Enabled": true
+  },
+  "150561": {
+    "OriginalText": "ウィンドレジスト",
+    "Text": "Wind Resist",
+    "Enabled": true
+  },
+  "150571": {
+    "OriginalText": "ライトレジスト",
+    "Text": "Light Resist",
+    "Enabled": true
+  },
+  "150581": {
+    "OriginalText": "グルームレジスト",
+    "Text": "Gloom Resist",
+    "Enabled": true
+  },
+  "150601": {
+    "OriginalText": "フレイムブースト",
+    "Text": "Flame Boost",
+    "Enabled": true
+  },
+  "150611": {
+    "OriginalText": "アイスブースト",
+    "Text": "Ice Boost",
+    "Enabled": true
+  },
+  "150621": {
+    "OriginalText": "ショックブースト",
+    "Text": "Shock Boost",
+    "Enabled": true
+  },
+  "150631": {
+    "OriginalText": "ウィンドブースト",
+    "Text": "Wind Boost",
+    "Enabled": true
+  },
+  "150641": {
+    "OriginalText": "ライトブースト",
+    "Text": "Light Boost",
+    "Enabled": true
+  },
+  "150651": {
+    "OriginalText": "グルームブースト",
+    "Text": "Gloom Boost",
+    "Enabled": true
+  },
+  "150701": {
+    "OriginalText": "空連乱舞",
+    "Text": "Fierce Dance",
+    "Enabled": true
+  },
+  "150711": {
+    "OriginalText": "零の壁",
+    "Text": "Cipher Wall",
+    "Enabled": true
+  },
+  "150721": {
+    "OriginalText": "回贄掟進",
+    "Text": "Circuit Charge",
+    "Enabled": true
+  },
+  "150731": {
+    "OriginalText": "最後の防壁",
+    "Text": "Final Barrier",
+    "Enabled": true
+  },
+  "150741": {
+    "OriginalText": "天運の一撃",
+    "Text": "Divine Blow",
+    "Enabled": true
+  },
+  "150742": {
+    "OriginalText": "天運の剛撃",
+    "Text": "Divine Strike",
+    "Enabled": true
+  },
+  "150751": {
+    "OriginalText": "無謀の型",
+    "Text": "Reckless Stance",
+    "Enabled": true
+  },
+  "150761": {
+    "OriginalText": "グランセンサー",
+    "Text": "Gran Sensor",
+    "Enabled": true
+  },
+  "150771": {
+    "OriginalText": "復合連牙",
+    "Text": "Composite Chain Fang",
+    "Enabled": true
+  },
+  "150811": {
+    "OriginalText": "対バインド",
+    "Text": "Against Bind",
+    "Enabled": true
+  },
+  "150812": {
+    "OriginalText": "対インフェクション",
+    "Text": "Against Infection",
+    "Enabled": true
+  },
+  "150813": {
+    "OriginalText": "対ブラインド",
+    "Text": "Against Blind",
+    "Enabled": true
+  },
+  "150814": {
+    "OriginalText": "対グラン中毒",
+    "Text": "Against G. Poison",
+    "Enabled": true
+  },
+  "150821": {
+    "OriginalText": "ハンターバースト",
+    "Text": "Hunter BURST",
+    "Enabled": true
+  },
+  "150822": {
+    "OriginalText": "レンジャーバースト",
+    "Text": "Ranger BURST",
+    "Enabled": true
+  },
+  "150823": {
+    "OriginalText": "フォースバースト",
+    "Text": "Force BURST",
+    "Enabled": true
+  },
+  "150831": {
+    "OriginalText": "ハイパーバースト",
+    "Text": "Hyper BURST",
+    "Enabled": true
+  },
+  "152100": {
+    "OriginalText": "エクステンド★1",
+    "Text": "1★ Extension",
+    "Enabled": true
+  },
+  "152101": {
+    "OriginalText": "エクステンド★2",
+    "Text": "2★ Extension",
+    "Enabled": true
+  },
+  "152102": {
+    "OriginalText": "エクステンド★3",
+    "Text": "3★ Extension",
+    "Enabled": true
+  },
+  "152103": {
+    "OriginalText": "エクステンド★4",
+    "Text": "4★ Extension",
+    "Enabled": true
+  },
+  "152104": {
+    "OriginalText": "エクステンド★5",
+    "Text": "5★ Extension",
+    "Enabled": true
+  },
+  "152105": {
+    "OriginalText": "エクステンド★6",
+    "Text": "6★ Extension",
+    "Enabled": true
+  },
+  "152106": {
+    "OriginalText": "エクステンド★7",
+    "Text": "7★ Extension",
+    "Enabled": true
+  },
+  "152107": {
+    "OriginalText": "エクステンド★8",
+    "Text": "8★ Extension",
+    "Enabled": true
+  },
+  "152108": {
+    "OriginalText": "エクステンド★9",
+    "Text": "9★ Extension",
+    "Enabled": true
+  },
+  "152109": {
+    "OriginalText": "エクステンド★10",
+    "Text": "10★ Extension",
+    "Enabled": true
+  },
+  "152110": {
+    "OriginalText": "エクステンド★11",
+    "Text": "11★ Extension",
+    "Enabled": true
+  },
+  "152111": {
+    "OriginalText": "エクステンド★12",
+    "Text": "12★ Extension",
+    "Enabled": true
+  },
+  "152112": {
+    "OriginalText": "エクステンド★13",
+    "Text": "13★ Extension",
+    "Enabled": true
+  },
+  "152113": {
+    "OriginalText": "エクステンド★14",
+    "Text": "14★ Extension",
+    "Enabled": true
+  },
+  "152114": {
+    "OriginalText": "エクステンド★15",
+    "Text": "15★ Extension",
+    "Enabled": true
+  },
+  "152115": {
+    "OriginalText": "エクステンド★EX",
+    "Text": "EX★ Extension",
+    "Enabled": true
+  },
+  "820000": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "820001": {
+    "OriginalText": "打撃力が２５上昇する。",
+    "Text": "Boosts S-ATK by 25.",
+    "Enabled": true
+  },
+  "820002": {
+    "OriginalText": "打撃力が５０上昇する。",
+    "Text": "Boosts S-ATK by 50.",
+    "Enabled": true
+  },
+  "820003": {
+    "OriginalText": "打撃力が１００上昇する。",
+    "Text": "Boosts S-ATK by 100.",
+    "Enabled": true
+  },
+  "820004": {
+    "OriginalText": "打撃力が１５０上昇する。",
+    "Text": "Boosts S-ATK by 150.",
+    "Enabled": true
+  },
+  "820005": {
+    "OriginalText": "打撃力が３００上昇する。",
+    "Text": "Boosts S-ATK by 300.",
+    "Enabled": true
+  },
+  "820006": {
+    "OriginalText": "射撃力が２５上昇する。",
+    "Text": "Boosts R-ATK by 25.",
+    "Enabled": true
+  },
+  "820007": {
+    "OriginalText": "射撃力が５０上昇する。",
+    "Text": "Boosts R-ATK by 50.",
+    "Enabled": true
+  },
+  "820008": {
+    "OriginalText": "射撃力が１００上昇する。",
+    "Text": "Boosts R-ATK by 100.",
+    "Enabled": true
+  },
+  "820009": {
+    "OriginalText": "射撃力が１５０上昇する。",
+    "Text": "Boosts R-ATK by 150.",
+    "Enabled": true
+  },
+  "820010": {
+    "OriginalText": "射撃力が３００上昇する。",
+    "Text": "Boosts R-ATK by 300.",
+    "Enabled": true
+  },
+  "820011": {
+    "OriginalText": "法撃力が２５上昇する。",
+    "Text": "Boosts T-ATK by 25.",
+    "Enabled": true
+  },
+  "820012": {
+    "OriginalText": "法撃力が５０上昇する。",
+    "Text": "Boosts T-ATK by 50.",
+    "Enabled": true
+  },
+  "820013": {
+    "OriginalText": "法撃力が１００上昇する。",
+    "Text": "Boosts T-ATK by 100.",
+    "Enabled": true
+  },
+  "820014": {
+    "OriginalText": "法撃力が１５０上昇する。",
+    "Text": "Boosts T-ATK by 150.",
+    "Enabled": true
+  },
+  "820015": {
+    "OriginalText": "法撃力が３００上昇する。",
+    "Text": "Boosts T-ATK by 300.",
+    "Enabled": true
+  },
+  "820016": {
+    "OriginalText": "ＨＰの上限値が１００上昇する。",
+    "Text": "Boosts base HP by 100.",
+    "Enabled": true
+  },
+  "820017": {
+    "OriginalText": "ＨＰの上限値が２００上昇する。",
+    "Text": "Boosts base HP by 200.",
+    "Enabled": true
+  },
+  "820018": {
+    "OriginalText": "ＨＰの上限値が３００上昇する。",
+    "Text": "Boosts base HP by 300.",
+    "Enabled": true
+  },
+  "820019": {
+    "OriginalText": "ＨＰの上限値が４００上昇する。",
+    "Text": "Boosts base HP by 400.",
+    "Enabled": true
+  },
+  "820020": {
+    "OriginalText": "ＨＰの上限値が５００上昇する。",
+    "Text": "Boosts base HP by 500.",
+    "Enabled": true
+  },
+  "820021": {
+    "OriginalText": "ＧＰの上限値が３上昇する。",
+    "Text": "Boosts base GP by 3.",
+    "Enabled": true
+  },
+  "820022": {
+    "OriginalText": "ＧＰの上限値が６上昇する。",
+    "Text": "Boosts base GP by 6.",
+    "Enabled": true
+  },
+  "820023": {
+    "OriginalText": "ＧＰの上限値が１０上昇する。",
+    "Text": "Boosts base GP by 10.",
+    "Enabled": true
+  },
+  "820024": {
+    "OriginalText": "ＧＰの上限値が１５上昇する。",
+    "Text": "Boosts base GP by 15.",
+    "Enabled": true
+  },
+  "820025": {
+    "OriginalText": "ＧＰの上限値が３０上昇する。",
+    "Text": "Boosts base GP by 30.",
+    "Enabled": true
+  },
+  "820026": {
+    "OriginalText": "技量が１０上昇する。",
+    "Text": "Boosts DEX by 10.",
+    "Enabled": true
+  },
+  "820027": {
+    "OriginalText": "技量が２０上昇する。",
+    "Text": "Boosts DEX by 20.",
+    "Enabled": true
+  },
+  "820028": {
+    "OriginalText": "技量が３０上昇する。",
+    "Text": "Boosts DEX by 30.",
+    "Enabled": true
+  },
+  "820029": {
+    "OriginalText": "技量が４０上昇する。",
+    "Text": "Boosts DEX by 40.",
+    "Enabled": true
+  },
+  "820030": {
+    "OriginalText": "技量が８０上昇する。",
+    "Text": "Boosts DEX by 80.",
+    "Enabled": true
+  },
+  "820031": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820032": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820033": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820034": {
+    "OriginalText": "打撃力、射撃力、法撃力、\n打撃防御力、射撃防御力、法撃防御力が\n１０上昇し、技量が５上昇する。",
+    "Text": "Boosts all Attack and Defense stats by\n10 and DEX by 5.",
+    "Enabled": true
+  },
+  "820035": {
+    "OriginalText": "打撃力、射撃力、法撃力、\n打撃防御力、射撃防御力、法撃防御力が\n２５上昇し、技量が１０上昇する。",
+    "Text": "Boosts all Attack and Defense stats by\n25 and DEX by 10.",
+    "Enabled": true
+  },
+  "820036": {
+    "OriginalText": "打撃力、射撃力、法撃力、\n打撃防御力、射撃防御力、法撃防御力が\n３５上昇し、技量が１５上昇する。",
+    "Text": "Boosts all Attack and Defense stats by\n35 and DEX by 15.",
+    "Enabled": true
+  },
+  "820037": {
+    "OriginalText": "打撃力、射撃力、法撃力、\n打撃防御力、射撃防御力、法撃防御力が\n５０上昇し、技量が２０上昇する。",
+    "Text": "Boosts all Attack and Defense stats by\n50 and DEX by 20.",
+    "Enabled": true
+  },
+  "820038": {
+    "OriginalText": "打撃力、射撃力、法撃力、\n打撃防御力、射撃防御力、法撃防御力が\n１００上昇し、技量が３０上昇する。",
+    "Text": "Boosts all Attack and Defense stats by\n100 and DEX by 30.",
+    "Enabled": true
+  },
+  "820039": {
+    "OriginalText": "打撃防御力が２５上昇する。",
+    "Text": "Boosts S-DEF by 25.",
+    "Enabled": true
+  },
+  "820040": {
+    "OriginalText": "打撃防御力が５０上昇する。",
+    "Text": "Boosts S-DEF by 50.",
+    "Enabled": true
+  },
+  "820041": {
+    "OriginalText": "打撃防御力が１００上昇する。",
+    "Text": "Boosts S-DEF by 100.",
+    "Enabled": true
+  },
+  "820042": {
+    "OriginalText": "打撃防御力が１５０上昇する。",
+    "Text": "Boosts S-DEF by 150.",
+    "Enabled": true
+  },
+  "820043": {
+    "OriginalText": "打撃防御力が３００上昇する。",
+    "Text": "Boosts S-DEF by 300.",
+    "Enabled": true
+  },
+  "820044": {
+    "OriginalText": "射撃防御力が２５上昇する。",
+    "Text": "Boosts R-DEF by 25.",
+    "Enabled": true
+  },
+  "820045": {
+    "OriginalText": "射撃防御力が５０上昇する。",
+    "Text": "Boosts R-DEF by 50.",
+    "Enabled": true
+  },
+  "820046": {
+    "OriginalText": "射撃防御力が１００上昇する。",
+    "Text": "Boosts R-DEF by 100.",
+    "Enabled": true
+  },
+  "820047": {
+    "OriginalText": "射撃防御力が１５０上昇する。",
+    "Text": "Boosts R-DEF by 150.",
+    "Enabled": true
+  },
+  "820048": {
+    "OriginalText": "射撃防御力が３００上昇する。",
+    "Text": "Boosts R-DEF by 300.",
+    "Enabled": true
+  },
+  "820049": {
+    "OriginalText": "法撃防御力が２５上昇する。",
+    "Text": "Boosts T-DEF by 25.",
+    "Enabled": true
+  },
+  "820050": {
+    "OriginalText": "法撃防御力が５０上昇する。",
+    "Text": "Boosts T-DEF by 50.",
+    "Enabled": true
+  },
+  "820051": {
+    "OriginalText": "法撃防御力が１００上昇する。",
+    "Text": "Boosts T-DEF by 100.",
+    "Enabled": true
+  },
+  "820052": {
+    "OriginalText": "法撃防御力が１５０上昇する。",
+    "Text": "Boosts T-DEF by 150.",
+    "Enabled": true
+  },
+  "820053": {
+    "OriginalText": "法撃防御力が３００上昇する。",
+    "Text": "Boosts T-DEF by 300.",
+    "Enabled": true
+  },
+  "820054": {
+    "OriginalText": "打撃によるダメージを３％軽滅する。",
+    "Text": "Reduces Striking Attack damage by 3%.",
+    "Enabled": true
+  },
+  "820055": {
+    "OriginalText": "打撃によるダメージを４％軽滅する。",
+    "Text": "Reduces Striking Attack damage by 4%.",
+    "Enabled": true
+  },
+  "820056": {
+    "OriginalText": "打撃によるダメージを５％軽滅する。",
+    "Text": "Reduces Striking Attack damage by 5%.",
+    "Enabled": true
+  },
+  "820057": {
+    "OriginalText": "打撃によるダメージを６％軽滅する。",
+    "Text": "Reduces Striking Attack damage by 6%.",
+    "Enabled": true
+  },
+  "820058": {
+    "OriginalText": "打撃によるダメージを７％軽滅する。",
+    "Text": "Reduces Striking Attack damage by 7%.",
+    "Enabled": true
+  },
+  "820059": {
+    "OriginalText": "射撃によるダメージを３％軽滅する。",
+    "Text": "Reduces Ranged Attack damage by 3%.",
+    "Enabled": true
+  },
+  "820060": {
+    "OriginalText": "射撃によるダメージを４％軽滅する。",
+    "Text": "Reduces Ranged Attack damage by 4%.",
+    "Enabled": true
+  },
+  "820061": {
+    "OriginalText": "射撃によるダメージを５％軽滅する。",
+    "Text": "Reduces Ranged Attack damage by 5%.",
+    "Enabled": true
+  },
+  "820062": {
+    "OriginalText": "射撃によるダメージを６％軽滅する。",
+    "Text": "Reduces Ranged Attack damage by 6%.",
+    "Enabled": true
+  },
+  "820063": {
+    "OriginalText": "射撃によるダメージを７％軽滅する。",
+    "Text": "Reduces Ranged Attack damage by 7%.",
+    "Enabled": true
+  },
+  "820064": {
+    "OriginalText": "法撃によるダメージを３％軽滅する。",
+    "Text": "Reduces Technique Attack damage by 3%.",
+    "Enabled": true
+  },
+  "820065": {
+    "OriginalText": "法撃によるダメージを４％軽滅する。",
+    "Text": "Reduces Technique Attack damage by 4%.",
+    "Enabled": true
+  },
+  "820066": {
+    "OriginalText": "法撃によるダメージを５％軽滅する。",
+    "Text": "Reduces Technique Attack damage by 5%.",
+    "Enabled": true
+  },
+  "820067": {
+    "OriginalText": "法撃によるダメージを６％軽滅する。",
+    "Text": "Reduces Technique Attack damage by 6%.",
+    "Enabled": true
+  },
+  "820068": {
+    "OriginalText": "法撃によるダメージを７％軽滅する。",
+    "Text": "Reduces Technique Attack damage by 7%.",
+    "Enabled": true
+  },
+  "820069": {
+    "OriginalText": "炎属性の攻撃力が１０上昇する。",
+    "Text": "Boosts Fire-attributed attack power by\n10.",
+    "Enabled": true
+  },
+  "820070": {
+    "OriginalText": "炎属性の攻撃力が２０上昇する。",
+    "Text": "Boosts Fire-attributed attack power by\n20.",
+    "Enabled": true
+  },
+  "820071": {
+    "OriginalText": "炎属性の攻撃力が３０上昇する。",
+    "Text": "Boosts Fire-attributed attack power by\n30.",
+    "Enabled": true
+  },
+  "820072": {
+    "OriginalText": "炎属性の攻撃力が４０上昇する。",
+    "Text": "Boosts Fire-attributed attack power by\n40.",
+    "Enabled": true
+  },
+  "820073": {
+    "OriginalText": "炎属性の攻撃力が５０上昇する。",
+    "Text": "Boosts Fire-attributed attack power by\n50.",
+    "Enabled": true
+  },
+  "820074": {
+    "OriginalText": "劇属性の攻撃力が１０上昇する。",
+    "Text": "Boosts Ice-attributed attack power by\n10.",
+    "Enabled": true
+  },
+  "820075": {
+    "OriginalText": "劇属性の攻撃力が２０上昇する。",
+    "Text": "Boosts Ice-attributed attack power by\n20.",
+    "Enabled": true
+  },
+  "820076": {
+    "OriginalText": "劇属性の攻撃力が３０上昇する。",
+    "Text": "Boosts Ice-attributed attack power by\n30.",
+    "Enabled": true
+  },
+  "820077": {
+    "OriginalText": "劇属性の攻撃力が４０上昇する。",
+    "Text": "Boosts Ice-attributed attack power by\n40.",
+    "Enabled": true
+  },
+  "820078": {
+    "OriginalText": "劇属性の攻撃力が５０上昇する。",
+    "Text": "Boosts Ice-attributed attack power by\n50.",
+    "Enabled": true
+  },
+  "820079": {
+    "OriginalText": "雷属性の攻撃力が１０上昇する。",
+    "Text": "Boosts Lightning-attributed attack power\nby 10.",
+    "Enabled": true
+  },
+  "820080": {
+    "OriginalText": "雷属性の攻撃力が２０上昇する。",
+    "Text": "Boosts Lightning-attributed attack power\nby 20.",
+    "Enabled": true
+  },
+  "820081": {
+    "OriginalText": "雷属性の攻撃力が３０上昇する。",
+    "Text": "Boosts Lightning-attributed attack power\nby 30.",
+    "Enabled": true
+  },
+  "820082": {
+    "OriginalText": "雷属性の攻撃力が４０上昇する。",
+    "Text": "Boosts Lightning-attributed attack power\nby 40.",
+    "Enabled": true
+  },
+  "820083": {
+    "OriginalText": "雷属性の攻撃力が５０上昇する。",
+    "Text": "Boosts Lightning-attributed attack power\nby 50.",
+    "Enabled": true
+  },
+  "820084": {
+    "OriginalText": "風属性の攻撃力が１０上昇する。",
+    "Text": "Boosts Wind-attributed attack power by\n10.",
+    "Enabled": true
+  },
+  "820085": {
+    "OriginalText": "風属性の攻撃力が２０上昇する。",
+    "Text": "Boosts Wind-attributed attack power by\n20.",
+    "Enabled": true
+  },
+  "820086": {
+    "OriginalText": "風属性の攻撃力が３０上昇する。",
+    "Text": "Boosts Wind-attributed attack power by\n30.",
+    "Enabled": true
+  },
+  "820087": {
+    "OriginalText": "風属性の攻撃力が４０上昇する。",
+    "Text": "Boosts Wind-attributed attack power by\n40.",
+    "Enabled": true
+  },
+  "820088": {
+    "OriginalText": "風属性の攻撃力が５０上昇する。",
+    "Text": "Boosts Wind-attributed attack power by\n50.",
+    "Enabled": true
+  },
+  "820089": {
+    "OriginalText": "光属性の攻撃力が１０上昇する。",
+    "Text": "Boosts Light-attributed attack power by\n10.",
+    "Enabled": true
+  },
+  "820090": {
+    "OriginalText": "光属性の攻撃力が２０上昇する。",
+    "Text": "Boosts Light-attributed attack power by\n20.",
+    "Enabled": true
+  },
+  "820091": {
+    "OriginalText": "光属性の攻撃力が３０上昇する。",
+    "Text": "Boosts Light-attributed attack power by\n30.",
+    "Enabled": true
+  },
+  "820092": {
+    "OriginalText": "光属性の攻撃力が４０上昇する。",
+    "Text": "Boosts Light-attributed attack power by\n40.",
+    "Enabled": true
+  },
+  "820093": {
+    "OriginalText": "光属性の攻撃力が５０上昇する。",
+    "Text": "Boosts Light-attributed attack power by\n50.",
+    "Enabled": true
+  },
+  "820094": {
+    "OriginalText": "闇属性の攻撃力が１０上昇する。",
+    "Text": "Boosts Dark-attributed attack power by\n10.",
+    "Enabled": true
+  },
+  "820095": {
+    "OriginalText": "闇属性の攻撃力が２０上昇する。",
+    "Text": "Boosts Dark-attributed attack power by\n20.",
+    "Enabled": true
+  },
+  "820096": {
+    "OriginalText": "闇属性の攻撃力が３０上昇する。",
+    "Text": "Boosts Dark-attributed attack power by\n30.",
+    "Enabled": true
+  },
+  "820097": {
+    "OriginalText": "闇属性の攻撃力が４０上昇する。",
+    "Text": "Boosts Dark-attributed attack power by\n40.",
+    "Enabled": true
+  },
+  "820098": {
+    "OriginalText": "闇属性の攻撃力が５０上昇する。",
+    "Text": "Boosts Dark-attributed attack power by\n50.",
+    "Enabled": true
+  },
+  "820099": {
+    "OriginalText": "炎属性の攻撃によるダメージが\n２０％軽滅される。",
+    "Text": "Reduces Fire-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820100": {
+    "OriginalText": "炎属性の攻撃によるダメージが\n３０％軽滅される。",
+    "Text": "Reduces Fire-attributed damage by 30%.",
+    "Enabled": true
+  },
+  "820101": {
+    "OriginalText": "炎属性の攻撃によるダメージが\n４０％軽滅される。",
+    "Text": "Reduces Fire-attributed damage by 40%.",
+    "Enabled": true
+  },
+  "820102": {
+    "OriginalText": "炎属性の攻撃によるダメージが\n５０％軽滅される。",
+    "Text": "Reduces Fire-attributed damage by 50%.",
+    "Enabled": true
+  },
+  "820103": {
+    "OriginalText": "炎属性の攻撃によるダメージが\n６０％軽滅される。",
+    "Text": "Reduces Fire-attributed damage by 60%.",
+    "Enabled": true
+  },
+  "820104": {
+    "OriginalText": "劇属性の攻撃によるダメージが\n２０％軽滅される。",
+    "Text": "Reduces Ice-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820105": {
+    "OriginalText": "劇属性の攻撃によるダメージが\n３０％軽滅される。",
+    "Text": "Reduces Ice-attributed damage by 30%.",
+    "Enabled": true
+  },
+  "820106": {
+    "OriginalText": "劇属性の攻撃によるダメージが\n４０％軽滅される。",
+    "Text": "Reduces Ice-attributed damage by 40%.",
+    "Enabled": true
+  },
+  "820107": {
+    "OriginalText": "劇属性の攻撃によるダメージが\n５０％軽滅される。",
+    "Text": "Reduces Ice-attributed damage by 50%.",
+    "Enabled": true
+  },
+  "820108": {
+    "OriginalText": "劇属性の攻撃によるダメージが\n６０％軽滅される。",
+    "Text": "Reduces Ice-attributed damage by 60%.",
+    "Enabled": true
+  },
+  "820109": {
+    "OriginalText": "雷属性の攻撃によるダメージが\n２０％軽滅される。",
+    "Text": "Reduces Lightning-attributed damage by\n20%.",
+    "Enabled": true
+  },
+  "820110": {
+    "OriginalText": "雷属性の攻撃によるダメージが\n３０％軽滅される。",
+    "Text": "Reduces Lightning-attributed damage by\n30%.",
+    "Enabled": true
+  },
+  "820111": {
+    "OriginalText": "雷属性の攻撃によるダメージが\n４０％軽滅される。",
+    "Text": "Reduces Lightning-attributed damage by\n40%.",
+    "Enabled": true
+  },
+  "820112": {
+    "OriginalText": "雷属性の攻撃によるダメージが\n５０％軽滅される。",
+    "Text": "Reduces Lightning-attributed damage by\n50%.",
+    "Enabled": true
+  },
+  "820113": {
+    "OriginalText": "雷属性の攻撃によるダメージが\n６０％軽滅される。",
+    "Text": "Reduces Lightning-attributed damage by\n60%.",
+    "Enabled": true
+  },
+  "820114": {
+    "OriginalText": "風属性の攻撃によるダメージが\n２０％軽滅される。",
+    "Text": "Reduces Wind-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820115": {
+    "OriginalText": "風属性の攻撃によるダメージが\n３０％軽滅される。",
+    "Text": "Reduces Wind-attributed damage by 30%.",
+    "Enabled": true
+  },
+  "820116": {
+    "OriginalText": "風属性の攻撃によるダメージが\n４０％軽滅される。",
+    "Text": "Reduces Wind-attributed damage by 40%.",
+    "Enabled": true
+  },
+  "820117": {
+    "OriginalText": "風属性の攻撃によるダメージが\n５０％軽滅される。",
+    "Text": "Reduces Wind-attributed damage by 50%.",
+    "Enabled": true
+  },
+  "820118": {
+    "OriginalText": "風属性の攻撃によるダメージが\n６０％軽滅される。",
+    "Text": "Reduces Wind-attributed damage by 60%.",
+    "Enabled": true
+  },
+  "820119": {
+    "OriginalText": "光属性の攻撃によるダメージが\n２０％軽滅される。",
+    "Text": "Reduces Light-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820120": {
+    "OriginalText": "光属性の攻撃によるダメージが\n３０％軽滅される。",
+    "Text": "Reduces Light-attributed damage by 30%.",
+    "Enabled": true
+  },
+  "820121": {
+    "OriginalText": "光属性の攻撃によるダメージが\n４０％軽滅される。",
+    "Text": "Reduces Light-attributed damage by 40%.",
+    "Enabled": true
+  },
+  "820122": {
+    "OriginalText": "光属性の攻撃によるダメージが\n５０％軽滅される。",
+    "Text": "Reduces Light-attributed damage by 50%.",
+    "Enabled": true
+  },
+  "820123": {
+    "OriginalText": "光属性の攻撃によるダメージが\n６０％軽滅される。",
+    "Text": "Reduces Light-attributed damage by 60%.",
+    "Enabled": true
+  },
+  "820124": {
+    "OriginalText": "闇属性の攻撃によるダメージが\n２０％軽滅される。",
+    "Text": "Reduces Dark-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820125": {
+    "OriginalText": "闇属性の攻撃によるダメージが\n３０％軽滅される。",
+    "Text": "Reduces Dark-attributed damage by 30%.",
+    "Enabled": true
+  },
+  "820126": {
+    "OriginalText": "闇属性の攻撃によるダメージが\n４０％軽滅される。",
+    "Text": "Reduces Dark-attributed damage by 40%.",
+    "Enabled": true
+  },
+  "820127": {
+    "OriginalText": "闇属性の攻撃によるダメージが\n５０％軽滅される。",
+    "Text": "Reduces Dark-attributed damage by 50%.",
+    "Enabled": true
+  },
+  "820128": {
+    "OriginalText": "闇属性の攻撃によるダメージが\n６０％軽滅される。",
+    "Text": "Reduces Dark-attributed damage by 60%.",
+    "Enabled": true
+  },
+  "820129": {
+    "OriginalText": "全属性の攻撃によるダメージが\n３％軽滅される。",
+    "Text": "Reduces All elemental damage by 3%.",
+    "Enabled": true
+  },
+  "820130": {
+    "OriginalText": "全属性の攻撃によるダメージが\n５％軽滅される。",
+    "Text": "Reduces All elemental damage by 5%.",
+    "Enabled": true
+  },
+  "820131": {
+    "OriginalText": "全属性の攻撃によるダメージが\n６％軽滅される。",
+    "Text": "Reduces All elemental damage by 6%.",
+    "Enabled": true
+  },
+  "820132": {
+    "OriginalText": "全属性の攻撃によるダメージが\n７％軽滅される。",
+    "Text": "Reduces All elemental damage by 7%.",
+    "Enabled": true
+  },
+  "820133": {
+    "OriginalText": "全属性の攻撃によるダメージが\n８％軽滅される。",
+    "Text": "Reduces All elemental damage by 8%.",
+    "Enabled": true
+  },
+  "820134": {
+    "OriginalText": "アイテムドロップ率が５％上昇する。",
+    "Text": "Boosts Item Drop Rate by 5%.",
+    "Enabled": true
+  },
+  "820135": {
+    "OriginalText": "アイテムドロップ率が１０％上昇する。",
+    "Text": "Boosts Item Drop Rate by 10%.",
+    "Enabled": true
+  },
+  "820136": {
+    "OriginalText": "取得する経験値が５％上昇する。",
+    "Text": "Boosts gained EXP by 5%.",
+    "Enabled": true
+  },
+  "820137": {
+    "OriginalText": "取得する経験値が１０％上昇する。",
+    "Text": "Boosts gained EXP by 10%.",
+    "Enabled": true
+  },
+  "820138": {
+    "OriginalText": "敵をバインド状態にする確率が\n３％上昇する。",
+    "Text": "Increases chance of Bind infliction on\nenemies by 3%.",
+    "Enabled": true
+  },
+  "820139": {
+    "OriginalText": "敵をバインド状態にする確率が\n４％上昇する。",
+    "Text": "Increases chance of Bind infliction on\nenemies by 4%.",
+    "Enabled": true
+  },
+  "820140": {
+    "OriginalText": "敵をバインド状態にする確率が\n５％上昇する。",
+    "Text": "Increases chance of Bind infliction on\nenemies by 5%.",
+    "Enabled": true
+  },
+  "820141": {
+    "OriginalText": "敵をバインド状態にする確率が\n６％上昇する。",
+    "Text": "Increases chance of Bind infliction on\nenemies by 6%.",
+    "Enabled": true
+  },
+  "820142": {
+    "OriginalText": "敵をバインド状態にする確率が\n７％上昇する。",
+    "Text": "Increases chance of Bind infliction on\nenemies by 7%.",
+    "Enabled": true
+  },
+  "820143": {
+    "OriginalText": "敵をインフェクション状態にする確率が\n３％上昇する。",
+    "Text": "Increases chance of Infection infliction\non enemies by 3%.",
+    "Enabled": true
+  },
+  "820144": {
+    "OriginalText": "敵をインフェクション状態にする確率が\n４％上昇する。",
+    "Text": "Increases chance of Infection infliction\non enemies by 4%.",
+    "Enabled": true
+  },
+  "820145": {
+    "OriginalText": "敵をインフェクション状態にする確率が\n５％上昇する。",
+    "Text": "Increases chance of Infection infliction\non enemies by 5%.",
+    "Enabled": true
+  },
+  "820146": {
+    "OriginalText": "敵をインフェクション状態にする確率が\n６％上昇する。",
+    "Text": "Increases chance of Infection infliction\non enemies by 6%.",
+    "Enabled": true
+  },
+  "820147": {
+    "OriginalText": "敵をインフェクション状態にする確率が\n７％上昇する。",
+    "Text": "Increases chance of Infection infliction\non enemies by 7%.",
+    "Enabled": true
+  },
+  "820148": {
+    "OriginalText": "敵をブラインド状態にする確率が\n１％上昇する。",
+    "Text": "Increases chance of Blind infliction on\nenemies by 1%.",
+    "Enabled": true
+  },
+  "820149": {
+    "OriginalText": "敵をブラインド状態にする確率が\n２％上昇する。",
+    "Text": "Increases chance of Blind infliction on\nenemies by 2%.",
+    "Enabled": true
+  },
+  "820150": {
+    "OriginalText": "敵をブラインド状態にする確率が\n３％上昇する。",
+    "Text": "Increases chance of Blind infliction on\nenemies by 3%.",
+    "Enabled": true
+  },
+  "820151": {
+    "OriginalText": "敵をブラインド状態にする確率が\n４％上昇する。",
+    "Text": "Increases chance of Blind infliction on\nenemies by 4%.",
+    "Enabled": true
+  },
+  "820152": {
+    "OriginalText": "敵をブラインド状態にする確率が\n５％上昇する。",
+    "Text": "Increases chance of Blind infliction on\nenemies by 5%.",
+    "Enabled": true
+  },
+  "820153": {
+    "OriginalText": "敵をグラン中毒状態にする確率が\n１％上昇する。",
+    "Text": "Increases chance of Gran Poisoning\ninfliction on enemies by 1%.",
+    "Enabled": true
+  },
+  "820154": {
+    "OriginalText": "敵をグラン中毒状態にする確率が\n２％上昇する。",
+    "Text": "Increases chance of Gran Poisoning\ninfliction on enemies by 2%.",
+    "Enabled": true
+  },
+  "820155": {
+    "OriginalText": "敵をグラン中毒状態にする確率が\n３％上昇する。",
+    "Text": "Increases chance of Gran Poisoning\ninfliction on enemies by 3%.",
+    "Enabled": true
+  },
+  "820156": {
+    "OriginalText": "敵をグラン中毒状態にする確率が\n４％上昇する。",
+    "Text": "Increases chance of Gran Poisoning\ninfliction on enemies by 4%.",
+    "Enabled": true
+  },
+  "820157": {
+    "OriginalText": "敵をグラン中毒状態にする確率が\n５％上昇する。",
+    "Text": "Increases chance of Gran Poisoning\ninfliction on enemies by 5%.",
+    "Enabled": true
+  },
+  "820158": {
+    "OriginalText": "敵の炎耐性を下げる確率が\n１０％上昇する。",
+    "Text": "Chance to lower the enemy's fire\nresistance increases by 10%.",
+    "Enabled": true
+  },
+  "820159": {
+    "OriginalText": "敵の炎耐性を下げる確率が\n１２％上昇する。",
+    "Text": "Chance to lower the enemy's fire\nresistance increases by 12%.",
+    "Enabled": true
+  },
+  "820160": {
+    "OriginalText": "敵の炎耐性を下げる確率が\n１５％上昇する。",
+    "Text": "Chance to lower the enemy's fire\nresistance increases by 15%.",
+    "Enabled": true
+  },
+  "820161": {
+    "OriginalText": "敵の炎耐性を下げる確率が\n１８％上昇する。",
+    "Text": "Chance to lower the enemy's fire\nresistance increases by 18%.",
+    "Enabled": true
+  },
+  "820162": {
+    "OriginalText": "敵の炎耐性を下げる確率が\n２０％上昇する。",
+    "Text": "Chance to lower the enemy's fire\nresistance increases by 20%.",
+    "Enabled": true
+  },
+  "820163": {
+    "OriginalText": "敵の劇耐性を下げる確率が\n１０％上昇する。",
+    "Text": "Chance to lower the enemy's ice\nresistance increases by 10%.",
+    "Enabled": true
+  },
+  "820164": {
+    "OriginalText": "敵の劇耐性を下げる確率が\n１２％上昇する。",
+    "Text": "Chance to lower the enemy's ice\nresistance increases by 12%.",
+    "Enabled": true
+  },
+  "820165": {
+    "OriginalText": "敵の劇耐性を下げる確率が\n１５％上昇する。",
+    "Text": "Chance to lower the enemy's ice\nresistance increases by 15%.",
+    "Enabled": true
+  },
+  "820166": {
+    "OriginalText": "敵の劇耐性を下げる確率が\n１８％上昇する。",
+    "Text": "Chance to lower the enemy's ice\nresistance increases by 18%.",
+    "Enabled": true
+  },
+  "820167": {
+    "OriginalText": "敵の劇耐性を下げる確率が\n２０％上昇する。",
+    "Text": "Chance to lower the enemy's ice\nresistance increases by 20%.",
+    "Enabled": true
+  },
+  "820168": {
+    "OriginalText": "敵の雷耐性を下げる確率が\n１０％上昇する。",
+    "Text": "Chance to lower the enemy's lightning\nresistance increases by 10%.",
+    "Enabled": true
+  },
+  "820169": {
+    "OriginalText": "敵の雷耐性を下げる確率が\n１２％上昇する。",
+    "Text": "Chance to lower the enemy's lightning\nresistance increases by 12%.",
+    "Enabled": true
+  },
+  "820170": {
+    "OriginalText": "敵の雷耐性を下げる確率が\n１５％上昇する。",
+    "Text": "Chance to lower the enemy's lightning\nresistance increases by 15%.",
+    "Enabled": true
+  },
+  "820171": {
+    "OriginalText": "敵の雷耐性を下げる確率が\n１８％上昇する。",
+    "Text": "Chance to lower the enemy's lightning\nresistance increases by 18%.",
+    "Enabled": true
+  },
+  "820172": {
+    "OriginalText": "敵の雷耐性を下げる確率が\n２０％上昇する。",
+    "Text": "Chance to lower the enemy's lightning\nresistance increases by 20%.",
+    "Enabled": true
+  },
+  "820173": {
+    "OriginalText": "敵の風耐性を下げる確率が\n１０％上昇する。",
+    "Text": "Chance to lower the enemy's wind\nresistance increases by 10%.",
+    "Enabled": true
+  },
+  "820174": {
+    "OriginalText": "敵の風耐性を下げる確率が\n１２％上昇する。",
+    "Text": "Chance to lower the enemy's wind\nresistance increases by 12%.",
+    "Enabled": true
+  },
+  "820175": {
+    "OriginalText": "敵の風耐性を下げる確率が\n１５％上昇する。",
+    "Text": "Chance to lower the enemy's wind\nresistance increases by 15%.",
+    "Enabled": true
+  },
+  "820176": {
+    "OriginalText": "敵の風耐性を下げる確率が\n１８％上昇する。",
+    "Text": "Chance to lower the enemy's wind\nresistance increases by 18%.",
+    "Enabled": true
+  },
+  "820177": {
+    "OriginalText": "敵の風耐性を下げる確率が\n２０％上昇する。",
+    "Text": "Chance to lower the enemy's wind\nresistance increases by 20%.",
+    "Enabled": true
+  },
+  "820178": {
+    "OriginalText": "敵の光耐性を下げる確率が\n１０％上昇する。",
+    "Text": "Chance to lower the enemy's light\nresistance increases by 10%.",
+    "Enabled": true
+  },
+  "820179": {
+    "OriginalText": "敵の光耐性を下げる確率が\n１２％上昇する。",
+    "Text": "Chance to lower the enemy's light\nresistance increases by 12%.",
+    "Enabled": true
+  },
+  "820180": {
+    "OriginalText": "敵の光耐性を下げる確率が\n１５％上昇する。",
+    "Text": "Chance to lower the enemy's light\nresistance increases by 15%.",
+    "Enabled": true
+  },
+  "820181": {
+    "OriginalText": "敵の光耐性を下げる確率が\n１８％上昇する。",
+    "Text": "Chance to lower the enemy's light\nresistance increases by 18%.",
+    "Enabled": true
+  },
+  "820182": {
+    "OriginalText": "敵の光耐性を下げる確率が\n２０％上昇する。",
+    "Text": "Chance to lower the enemy's light\nresistance increases by 20%.",
+    "Enabled": true
+  },
+  "820183": {
+    "OriginalText": "敵の闇耐性を下げる確率が\n１０％上昇する。",
+    "Text": "Chance to lower the enemy's dark\nresistance increases by 10%.",
+    "Enabled": true
+  },
+  "820184": {
+    "OriginalText": "敵の闇耐性を下げる確率が\n１２％上昇する。",
+    "Text": "Chance to lower the enemy's dark\nresistance increases by 12%.",
+    "Enabled": true
+  },
+  "820185": {
+    "OriginalText": "敵の闇耐性を下げる確率が\n１５％上昇する。",
+    "Text": "Chance to lower the enemy's dark\nresistance increases by 15%.",
+    "Enabled": true
+  },
+  "820186": {
+    "OriginalText": "敵の闇耐性を下げる確率が\n１８％上昇する。",
+    "Text": "Chance to lower the enemy's dark\nresistance increases by 18%.",
+    "Enabled": true
+  },
+  "820187": {
+    "OriginalText": "敵の闇耐性を下げる確率が\n２０％上昇する。",
+    "Text": "Chance to lower the enemy's dark\nresistance increases by 20%.",
+    "Enabled": true
+  },
+  "820188": {
+    "OriginalText": "敵の全耐性を下げる確率が\n５％上昇する。",
+    "Text": "Chance to lower all the enemy's\nresistances increases by 5%.",
+    "Enabled": true
+  },
+  "820189": {
+    "OriginalText": "敵の全耐性を下げる確率が\n６％上昇する。",
+    "Text": "Chance to lower all the enemy's\nresistances increases by 6%.",
+    "Enabled": true
+  },
+  "820190": {
+    "OriginalText": "敵の全耐性を下げる確率が\n８％上昇する。",
+    "Text": "Chance to lower all the enemy's\nresistances increases by 8%.",
+    "Enabled": true
+  },
+  "820191": {
+    "OriginalText": "敵の全耐性を下げる確率が\n１０％上昇する。",
+    "Text": "Chance to lower all the enemy's\nresistances increases by 10%.",
+    "Enabled": true
+  },
+  "820192": {
+    "OriginalText": "敵の全耐性を下げる確率が\n１２％上昇する。",
+    "Text": "Chance to lower all the enemy's\nresistances increases by 12%.",
+    "Enabled": true
+  },
+  "820193": {
+    "OriginalText": "ジャストアタックしたときの\nダメージが４％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Increases Just Attacks damage by 4%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820194": {
+    "OriginalText": "ジャストアタックしたときの\nダメージが２０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Increases Just Attacks damage by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820195": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820196": {
+    "OriginalText": "テクニックでジャストアタックしたときの\nダメージが４％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "A Technique's Just Attack damage\nincreases by 4%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820197": {
+    "OriginalText": "テクニックでジャストアタックしたときの\nダメージが２５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "A Technique's Just Attack damage\nincreases by 25%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820198": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820199": {
+    "OriginalText": "エネミーに対するヘイト上昇率が５０％増加し、\n更に、受けるダメージを５％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Increases enemy hate accumulation by 50%\nand reduces damage received by 5%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820200": {
+    "OriginalText": "エネミーに対するヘイト上昇率が８０％増加し、\n更に、受けるダメージを１０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Increases enemy hate accumulation by 80%\nand reduces damage received by 10%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820201": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820202": {
+    "OriginalText": "エネミーに対するヘイト上昇率を\n１２％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Decreases enemy hate accumulation by\n12%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820203": {
+    "OriginalText": "エネミーに対するヘイト上昇率を\n２０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Decreases enemy hate accumulation by\n20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820204": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820205": {
+    "OriginalText": "ＨＰが１０％似上で、戦闘不能となるダメージを\n受けたとき、１０％の確率でＨＰが１残る。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When HP is below 10% and you receive a\nfatal hit, 10% chance to survive with\n1 HP remaining.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820206": {
+    "OriginalText": "ＨＰが１０％似上で、戦闘不能となるダメージを\n受けたとき、１４％の確率でＨＰが１残る。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When HP is below 10% and you receive a\nfatal hit, 14% chance to survive with\n1 HP remaining.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820207": {
+    "OriginalText": "ＨＰが１０％似上で、戦闘不能となるダメージを\n受けたとき、１８％の確率でＨＰが１残る。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When HP is below 10% and you receive a\nfatal hit, 18% chance to survive with\n1 HP remaining.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820208": {
+    "OriginalText": "打撃と射撃によるダメージを\n２０％の確率で２０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "20% chance of reducing Striking and\nRanged damage by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820209": {
+    "OriginalText": "打撃と射撃によるダメージを\n３０％の確率で２０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "30% chance of reducing Striking and\nRanged damage by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820210": {
+    "OriginalText": "打撃と射撃によるダメージを\n４０％の確率で２０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "40% chance of reducing Striking and\nRanged damage by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820211": {
+    "OriginalText": "法撃によるダメージを\n２０％の確率で２０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "20% chance of reducing Technique damage\nby 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820212": {
+    "OriginalText": "法撃によるダメージを\n３０％の確率で２０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "30% chance of reducing Technique damage\nby 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820213": {
+    "OriginalText": "法撃によるダメージを\n４０％の確率で２０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "40% chance of reducing Technique damage\nby 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820214": {
+    "OriginalText": "ＨＰが５０％のとき、\n打撃力と射撃力が１８０上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When HP reaches half or lower, S-ATK\nand R-ATK increases by 180.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820215": {
+    "OriginalText": "ＨＰが半分似下のとき、\n打撃力と射撃力が３００上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When HP reaches half or lower,\nS-ATK\nand R-ATK increases by 300.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820216": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820217": {
+    "OriginalText": "射撃で弱点部位を攻撃したときの\nダメージが５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage done to weak points using Ranged\nattacks is increased by 5%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820218": {
+    "OriginalText": "射撃で弱点部位を攻撃したときの\nダメージが９％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage done to weak points using Ranged\nattacks is increased by 9%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820219": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820220": {
+    "OriginalText": "至近距離での射撃攻撃の\nダメージが１０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage done at close range from Ranged\nattacks is increased by 10%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820221": {
+    "OriginalText": "至近距離での射撃攻撃の\nダメージが１４％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage done at close range from Ranged\nattacks is increased by 14%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820222": {
+    "OriginalText": "至近距離での射撃攻撃の\nダメージが６０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage done at close range from Ranged\nattacks is increased by 60%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820223": {
+    "OriginalText": "空中にいるエネミーへの\n射撃攻撃によるダメージが６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When hitting aerial enemies, Ranged\nattack damage is increases by 6%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820224": {
+    "OriginalText": "空中にいるエネミーへの\n射撃攻撃によるダメージが１０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When hitting aerial enemies, Ranged\nattack damage is increases by 10%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820225": {
+    "OriginalText": "空中にいるエネミーへの\n射撃攻撃によるダメージが４０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When hitting aerial enemies, Ranged\nattack damage is increases by 40%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820226": {
+    "OriginalText": "通常攻撃のＧＰ回復量が\n２０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "A standard attack's GP recovery\nincreases by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820227": {
+    "OriginalText": "通常攻撃のＧＰ回復量が\n４０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "A standard attack's GP recovery\nincreases by 40%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820228": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820229": {
+    "OriginalText": "炎属性テクニックのダメージが\n１２％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Fire Technique damage increases by 12%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820230": {
+    "OriginalText": "炎属性テクニックのダメージが\n１６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Fire Technique damage increases by 16%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820231": {
+    "OriginalText": "炎属性テクニックのダメージが\n２０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Fire Technique damage increases by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820232": {
+    "OriginalText": "劇属性テクニックのダメージが\n１２％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Ice Technique damage increases by 12%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820233": {
+    "OriginalText": "劇属性テクニックのダメージが\n１６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Ice Technique damage increases by 16%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820234": {
+    "OriginalText": "劇属性テクニックのダメージが\n２０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Ice Technique damage increases by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820235": {
+    "OriginalText": "雷属性テクニックのダメージが\n１２％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Lightning Technique damage increases by\n12%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820236": {
+    "OriginalText": "雷属性テクニックのダメージが\n１６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Lightning Technique damage increases by\n16%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820237": {
+    "OriginalText": "雷属性テクニックのダメージが\n２０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Lightning Technique damage increases by\n20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820238": {
+    "OriginalText": "ＧＰ自動回復速度が８％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "GP Auto-recovery rate increases by 8%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820239": {
+    "OriginalText": "ＧＰ自動回復速度が１２％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "GP Auto-recovery rate increases by 12%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820240": {
+    "OriginalText": "ＧＰ自動回復速度が１６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "GP Auto-recovery rate increases by 16%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820241": {
+    "OriginalText": "弱点属性で攻撃したとき\nダメージが６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Elemental weakness damage increased by\n6%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820242": {
+    "OriginalText": "弱点属性で攻撃したとき\nダメージが８％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Elemental weakness damage increased by\n8%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820243": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820244": {
+    "OriginalText": "弱点属性で攻撃したとき\nダメージが１４％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Elemental weakness damage increased by\n14%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820245": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820246": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820247": {
+    "OriginalText": "打撃で与えたダメージの２％を\nＨＰとして吸収する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Recover 2% of your Striking damage back\nas HP.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820248": {
+    "OriginalText": "打撃で与えたダメージの３％を\nＨＰとして吸収する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Recover 3% of your Striking damage back\nas HP.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820249": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820250": {
+    "OriginalText": "ＧＰの消費量が６％滅少する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "GP consumption reduced by 6%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820251": {
+    "OriginalText": "ＧＰの消費量が１０％滅少する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "GP consumption reduced by 10%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820252": {
+    "OriginalText": "ＧＰの消費量が１５％滅少する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "GP consumption reduced by 15%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820253": {
+    "OriginalText": "８％の確率でダメージを無効化する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "8% chance of Damage Nullification.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820254": {
+    "OriginalText": "１０％の確率でダメージを無効化する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "10% chance of Damage Nullification.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820255": {
+    "OriginalText": "１２％の確率でダメージを無効化する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "12% chance of Damage Nullification.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820256": {
+    "OriginalText": "ダメージを受けたとき\n１５％の確率で玄け反らなくなる。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When receiving damage, there is a 15% \nchance nullifying hate accumulation.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820257": {
+    "OriginalText": "ダメージを受けたとき\n２０％の確率で玄け反らなくなる。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When receiving damage, there is a 20% \nchance nullifying hate accumulation.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820258": {
+    "OriginalText": "ダメージを受けたとき\n２５％の確率で玄け反らなくなる。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When receiving damage, there is a 25% \nchance nullifying hate accumulation.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820259": {
+    "OriginalText": "回復アイテムの効果が３０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Healing item's effects are boosted by\n30%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820260": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820261": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820262": {
+    "OriginalText": "アベレージスタンス中に、\nダメージが４％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Average Stance, damage increases\nby 4%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820263": {
+    "OriginalText": "アベレージスタンス中に、\nダメージが３５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Average Stance, damage increases\nby 35%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820264": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820265": {
+    "OriginalText": "フューリースタンス中に、\nダメージが１％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Fury Stance, damage increases by\n1%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820266": {
+    "OriginalText": "フューリースタンス中に、\nダメージが３％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Fury Stance, damage increases by\n3%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820267": {
+    "OriginalText": "フューリースタンス中に\nダメージが４０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Fury Stance, damage increases by\n40%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820268": {
+    "OriginalText": "フューリースタンス中に、\nクリティカル率が１０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Fury Stance, Critical hit ratio\nboosts by 10%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820269": {
+    "OriginalText": "フューリースタンス中に、\nクリティカル率が１５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Fury Stance, Critical hit ratio\nboosts by 15%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820270": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820271": {
+    "OriginalText": "ガードスタンス中に、受けるダメージを１％軽滅し\n打撃力と射撃力が１５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Guard Stance, damage received\nreduced by 1% and S-ATK and R-ATK\nincreased by 15%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820272": {
+    "OriginalText": "ガードスタンス中に、受けるダメージを３％軽滅し\n打撃力と射撃力が２５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Guard Stance, damage received\nreduced by 3% and S-ATK and R-ATK\nincreased by 25%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820273": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820274": {
+    "OriginalText": "ブレイブスタンス中に、正面から与えるダメージが\n４％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Brave Stance, damage from the\nfront increases by 4%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820275": {
+    "OriginalText": "ブレイブスタンス中に、正面から与えるダメージが\n６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Brave Stance, damage from the\nfront increases by 6%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820276": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820277": {
+    "OriginalText": "ブレイブスタンス中に、正面から与えるダメージが\n５０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Brave Stance, damage from the\nfront increases by 50%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820278": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820279": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820280": {
+    "OriginalText": "ブレイブスタンス中に、正面からの攻撃の\nクリティカル率が５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Brave Stance, critical hit rate\nfrom the front increases by 5%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820281": {
+    "OriginalText": "ブレイブスタンス中に、正面からの攻撃の\nクリティカル率が８％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Brave Stance, critical hit rate\nfrom the front increases by 8%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820282": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820283": {
+    "OriginalText": "ワイズスタンス中に、背後から与えるダメージが\n８％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Wise Stance, damage from behind\nincreases by 8%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820284": {
+    "OriginalText": "ワイズスタンス中に、背後から与えるダメージが\n１２％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Wise Stance, damage from behind\nincreases by 12%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820285": {
+    "OriginalText": "ワイズスタンス中に、背後から与えるダメージを\n８０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Wise Stance, damage from behind\nincreases by 80%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820286": {
+    "OriginalText": "スタンディングスナイプの効果が\n７％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "The effect of Standing Snipe is\nincreased by 7%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820287": {
+    "OriginalText": "スタンディングスナイプの効果が\n１１％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "The effect of Standing Snipe is\nincreased by 11%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820288": {
+    "OriginalText": "スタンディングスナイプの効果が\n３０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "The effect of Standing Snipe is\nincreased by 30%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820289": {
+    "OriginalText": "原生種に与えるダメージが\n７％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage against Natives increased by 7%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820290": {
+    "OriginalText": "原生種に与えるダメージが\n１３％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage against Natives increased by 13%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820291": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820292": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820293": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820294": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820295": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820296": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820297": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820298": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820299": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820300": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820301": {
+    "OriginalText": "ダーカーに与えるダメージが\n７％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage against Darkers increased by 7%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820302": {
+    "OriginalText": "ダーカーに与えるダメージが\n１３％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage against Darkers increased by 13%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820303": {
+    "OriginalText": "削除",
+    "Text": "Delete",
+    "Enabled": true
+  },
+  "820304": {
+    "OriginalText": "攻撃のアクション速度が１０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "The action speed of attack increases \nby 10%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820305": {
+    "OriginalText": "打撃攻撃の効果範囲が１０％上昇する\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Effective range of the striking attack\nincreases by 10%\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820308": {
+    "OriginalText": "あらゆるダメージを３０％の確率で\n１０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "30% chance that 10% of all damage will \nbe reduced.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820309": {
+    "OriginalText": "あらゆるダメージを４０％の確率で\n１０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "40% chance that 10% of all damage will \nbe reduced.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820310": {
+    "OriginalText": "射撃で与えたダメージの２％を\nＨＰとして吸収する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Recover 2% of your Ranged damage back as\nHP.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820311": {
+    "OriginalText": "射撃で与えたダメージの３％を\nＨＰとして吸収する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Recover 3% of your Ranged damage back as\nHP.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820312": {
+    "OriginalText": "打撃で与えたダメージの１５％を\n１５％の確率でＨＰとして吸収する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "15% chance to absorb 15% striking\ndamage as HP.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820313": {
+    "OriginalText": "打撃で与えたダメージの１５％を\n２５％の確率でＨＰとして吸収する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "25% chance to absorb 15% striking\ndamage as HP.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820314": {
+    "OriginalText": "打撃で与えたダメージの１５％を\n３５％の確率でＨＰとして吸収する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "35% chance to absorb 15% striking\ndamage as HP.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820315": {
+    "OriginalText": "風属性テクニックのダメージが\n１２％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Wind Technique damage increases by 12%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820316": {
+    "OriginalText": "風属性テクニックのダメージが\n１６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Wind Technique damage increases by 16%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820317": {
+    "OriginalText": "風属性テクニックのダメージが\n２０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Wind Technique damage increases by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820318": {
+    "OriginalText": "光属性テクニックのダメージが\n１２％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Light Technique damage increases by 12%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820319": {
+    "OriginalText": "光属性テクニックのダメージが\n１６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Light Technique damage increases by 16%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820320": {
+    "OriginalText": "光属性テクニックのダメージが\n２０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Light Technique damage increases by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820321": {
+    "OriginalText": "闇属性テクニックのダメージが\n１２％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Dark Technique damage increases by 12%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820322": {
+    "OriginalText": "闇属性テクニックのダメージが\n１６％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Dark Technique damage increases by 16%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820323": {
+    "OriginalText": "闇属性テクニックのダメージが\n２０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Dark Technique damage increases by 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820324": {
+    "OriginalText": "射撃攻撃時\nクリティカル率が５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During shooting attacks, critical hit \nrate increases by 5%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820325": {
+    "OriginalText": "テクニック攻撃時\nクリティカル率が５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During technique attacks, critical hit \nrate increases by 5%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820326": {
+    "OriginalText": "ＧＰが５０％似下の時\n打撃力と射撃力が３００上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When GP is 50% or lower, S-ATK and R-ATK\nincrease by 300.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820327": {
+    "OriginalText": "ＧＰが５０％似下の時\n打撃力と射撃力が５００上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When GP is 50% or lower, S-ATK and R-ATK\nincrease by 500.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820328": {
+    "OriginalText": "-",
+    "Text": "-",
+    "Enabled": true
+  },
+  "820329": {
+    "OriginalText": "-",
+    "Text": "-",
+    "Enabled": true
+  },
+  "820330": {
+    "OriginalText": "-",
+    "Text": "-",
+    "Enabled": true
+  },
+  "820331": {
+    "OriginalText": "-",
+    "Text": "-",
+    "Enabled": true
+  },
+  "820332": {
+    "OriginalText": "ガードスタンスの発動中、一定範囲内で\nエネミー死亡時ＨＰが微回復する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Guard Stance, enemies killed\nwithin range slightly recovers your HP.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820333": {
+    "OriginalText": "ガードスタンスの発動中、一定範囲内で\nエネミー死亡時ＨＰが少回復する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Guard Stance, enemies killed\nwithin range recovers some of your HP.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820334": {
+    "OriginalText": "グランフレア中に、\n法撃力が６００上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Gran Flare, T-ATK is increased by\n600.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820335": {
+    "OriginalText": "グランフレア中に、\n法撃力が３０００上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "During Gran Flare, T-ATK is increased by\n3000.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820336": {
+    "OriginalText": "テクニックのダメージ量が２％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage done by Techniques are increased\nby 2%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820337": {
+    "OriginalText": "テクニックのダメージ量が５％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage done by Techniques are increased\nby 5%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820338": {
+    "OriginalText": "テクニックのダメージ量が８％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage done by Techniques are increased\nby 8%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820339": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "820340": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "820341": {
+    "OriginalText": "ＨＰが２５％似下のとき、\n打撃力・射撃力・法撃力が３０００上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When HP is 25% or lower, all ATK stats\nare boosted by 3000.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820342": {
+    "OriginalText": "ＧＰが２５％似下のとき、\n打撃力・射撃力・法撃力が２０００上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When GP is 25% or lower, all ATK stats\nare boosted by 2000.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820343": {
+    "OriginalText": "テクニックのダメージ量が２０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage done by Techniques are increased\nby 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820351": {
+    "OriginalText": "打撃力が６００上昇する。",
+    "Text": "Boosts S-ATK by 600.",
+    "Enabled": true
+  },
+  "820361": {
+    "OriginalText": "射撃力が６００上昇する。",
+    "Text": "Boosts R-ATK by 600.",
+    "Enabled": true
+  },
+  "820371": {
+    "OriginalText": "法撃力が６００上昇する。",
+    "Text": "Boosts T-ATK by 600.",
+    "Enabled": true
+  },
+  "820381": {
+    "OriginalText": "ＨＰの上限値が６００上昇する。",
+    "Text": "Boosts base HP by 600.",
+    "Enabled": true
+  },
+  "820391": {
+    "OriginalText": "ＧＰの上限値が５０上昇する。",
+    "Text": "Boosts base GP by 50.",
+    "Enabled": true
+  },
+  "820401": {
+    "OriginalText": "技量が１６０上昇する。",
+    "Text": "Boosts DEX by 60.",
+    "Enabled": true
+  },
+  "820411": {
+    "OriginalText": "打撃力、射撃力、法撃力、\n打撃防御力、射撃防御力、法撃防御力が\n２００上昇し、技量が６０上昇する。",
+    "Text": "Boosts all Attack and Defense stats by\n200 and DEX by 60.",
+    "Enabled": true
+  },
+  "820421": {
+    "OriginalText": "打撃防御力が６００上昇する。",
+    "Text": "Boosts S-DEF by 600.",
+    "Enabled": true
+  },
+  "820431": {
+    "OriginalText": "射撃防御力が６００上昇する。",
+    "Text": "Boosts R-DEF by 600.",
+    "Enabled": true
+  },
+  "820441": {
+    "OriginalText": "法撃防御力が６００上昇する。",
+    "Text": "Boosts T-DEF by 600.",
+    "Enabled": true
+  },
+  "820501": {
+    "OriginalText": "打撃によるダメージを８％軽滅する。",
+    "Text": "Reduces Striking Attack damage by 8%.",
+    "Enabled": true
+  },
+  "820511": {
+    "OriginalText": "射撃によるダメージを８％軽滅する。",
+    "Text": "Reduces Ranged Attack damage by 8%.",
+    "Enabled": true
+  },
+  "820521": {
+    "OriginalText": "法撃によるダメージを８％軽滅する。",
+    "Text": "Reduces Technique damage by 8%.",
+    "Enabled": true
+  },
+  "820531": {
+    "OriginalText": "炎属性の攻撃によるダメージを\n８０％軽滅する。",
+    "Text": "Reduces Fire-attributed damage by 80%.",
+    "Enabled": true
+  },
+  "820541": {
+    "OriginalText": "劇属性の攻撃によるダメージを\n８０％軽滅する。",
+    "Text": "Reduces Ice-attributed damage by 80%.",
+    "Enabled": true
+  },
+  "820551": {
+    "OriginalText": "雷属性の攻撃によるダメージを\n８０％軽滅する。",
+    "Text": "Reduces Lightning-attributed damage by\n80%.",
+    "Enabled": true
+  },
+  "820561": {
+    "OriginalText": "風属性の攻撃によるダメージを\n８０％軽滅する。",
+    "Text": "Reduces Wind-attributed damage by 80%.",
+    "Enabled": true
+  },
+  "820571": {
+    "OriginalText": "光属性の攻撃によるダメージを\n８０％軽滅する。",
+    "Text": "Reduces Light-attributed damage by 80%.",
+    "Enabled": true
+  },
+  "820581": {
+    "OriginalText": "闇属性の攻撃によるダメージを\n８０％軽滅する。",
+    "Text": "Reduces Dark-attributed damage by 80%.",
+    "Enabled": true
+  },
+  "820601": {
+    "OriginalText": "炎属性攻撃のダメージが\n２０％上昇する。",
+    "Text": "Boosts Fire-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820611": {
+    "OriginalText": "劇属性攻撃のダメージが\n２０％上昇する。",
+    "Text": "Boosts Ice-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820621": {
+    "OriginalText": "雷属性攻撃のダメージが\n２０％上昇する。",
+    "Text": "Boosts Lightning-attributed damage by\n20%.",
+    "Enabled": true
+  },
+  "820631": {
+    "OriginalText": "風属性攻撃のダメージが\n２０％上昇する。",
+    "Text": "Boosts Wind-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820641": {
+    "OriginalText": "光属性攻撃のダメージが\n２０％上昇する。",
+    "Text": "Boosts Light-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820651": {
+    "OriginalText": "闇属性攻撃のダメージが\n２０％上昇する。",
+    "Text": "Boosts Dark-attributed damage by 20%.",
+    "Enabled": true
+  },
+  "820701": {
+    "OriginalText": "空中にいるエネミーへの\n打撃攻撃によるダメージが１００％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When hitting aerial enemies, Striking\nattack damage is increases by 100%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820711": {
+    "OriginalText": "近距離でのエネミーから受けるダメージを\n３０％軽滅する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage received from enemies at close\nrange is reduced by 30%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820721": {
+    "OriginalText": "グランフレア中に\nテクニックのチャージ時間を短温する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Reduces the charge time of Techniques\nwhen using Gran Flare.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820731": {
+    "OriginalText": "ＨＰが１０％似下になったとき、\n９０％の確率で受けるダメージを１にする。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "When HP is 10% or lower, 90% chance of\ntaking only 1 damage when hit.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820741": {
+    "OriginalText": "１％の確率で非常に強力な一撃を\n繰り出すことがある。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "1% chance of unleashing a very powerful blow.\n[a 03]※Abilities of the same name can't be\nstacked[b]",
+    "Enabled": true
+  },
+  "820742": {
+    "OriginalText": "１％の確率で非常に凶悪な一撃を\n繰り出すことがある。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "1% chance of unleashing a very vicious blow.\n[a 03]※Abilities of the same name can't be\nstacked[b]",
+    "Enabled": true
+  },
+  "820751": {
+    "OriginalText": "ダメージが１００％上昇する。\n代わりに最大ＨＰが２０％になる。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage increased by 100%, but max HP\nreduced to 20%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820761": {
+    "OriginalText": "入手グラン量が１００％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Received Gran increases by 100%.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820771": {
+    "OriginalText": "別のＧＡやテクニックをジャストアタックすると\nダメージが５０％上昇する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage increases by 50% when Just\nAttacking with another GA or Technique.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820811": {
+    "OriginalText": "バインドを完全に無効化する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Gives immunity to Bind status.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820812": {
+    "OriginalText": "インフェクションを完全に無効化する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Gives immunity to Infection status.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820813": {
+    "OriginalText": "ブラインドを完全に無効化する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Gives immunity to Blind status.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820814": {
+    "OriginalText": "グラン中毒を完全に無効化する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Gives immunity to Gran Poisoning status.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  },
+  "820821": {
+    "OriginalText": "バースト発動中に打撃力が大幅に上昇し\nさらに防御力が上昇する。",
+    "Text": "Upon activating a Burst, Striking damage\nis boosted significantly and defensive\npower is increased.",
+    "Enabled": true
+  },
+  "820822": {
+    "OriginalText": "バースト発動中に射撃力が大幅に上昇し\nさらにバーストゲージの上昇率がアップする。",
+    "Text": "Upon activating a Burst, Ranged damage\nis boosted significantly and Burst gauge\naccumulation rate is increased.",
+    "Enabled": true
+  },
+  "820823": {
+    "OriginalText": "バースト発動中に法撃力が大幅に上昇し\nさらに最大ＧＰが上昇する。",
+    "Text": "Upon activating a Burst, Technique\ndamage is boosted significantly and max\nGP is increased.",
+    "Enabled": true
+  },
+  "820831": {
+    "OriginalText": "バースト中にダメージが１００％上昇する。\n更に、ＧＰの消費量が１５％滅少する。\n[a 03]※同名の特殊能力は重復しない[b]",
+    "Text": "Damage is increased by 100% and GP\nconsumption is reduced by 15% during\nbursts.\n[a 03]＊Abilities of the same name cannot be\nstacked.[b]",
+    "Enabled": true
+  }
+}

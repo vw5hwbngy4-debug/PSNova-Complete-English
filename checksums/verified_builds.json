@@ -1,0 +1,23 @@
+{
+  "clean_app_cpk": {
+    "size": 2834095024,
+    "sha256": "ad85c330c3258b0f18f57dcf77736f9fbea89c40b66dfef3fbb5c4daeff77e7a"
+  },
+  "public_partial_patch_cpk": {
+    "sha256": "50c733ec4ab5ccc57c6d7e1e0f30d6b8dca2f0ad8104a00f31ca33294bd0466a"
+  },
+  "complete_overlay_expected": {
+    "size": 606683059,
+    "sha256": "887a32c15927c227e989366f28f1624c95d7dbef9d8b781c4a6266040a160d17"
+  },
+  "full_english_vita3k_expected": {
+    "size": 3252228483,
+    "sha256": "ebf2cea4c8158f32557d52c58b111101c1818157d862cd7b1c570b096730e4ba"
+  },
+  "translation_db": {
+    "sha256": "3bddc5e284fa616259ec2502d98e1a5c5f785f87743917f9bb6e74b9c8390e4e"
+  },
+  "glyphs_json": {
+    "sha256": "f478608ee70a5579252fbcffdae8268e49396be8925dd0183d3383d3b909758a"
+  }
+}

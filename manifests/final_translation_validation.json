@@ -1,0 +1,12 @@
+{
+  "repository_records": 25318,
+  "enabled_nonempty": 24850,
+  "translation_queue": 0,
+  "empty_enabled": 0,
+  "raw_japanese_in_enabled": 219,
+  "user_visible_japanese": 0,
+  "translation_status": "COMPLETE",
+  "compile_text_normalizations": 7,
+  "placeholder_pattern_hits_reviewed": 32,
+  "fake_placeholder_suspects": 0
+}

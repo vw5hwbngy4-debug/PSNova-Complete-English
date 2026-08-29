@@ -1,0 +1,4992 @@
+{
+  "330000": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "330001": {
+    "OriginalText": "防具名ダミー1",
+    "Text": "Armor Name Dummy 1",
+    "Enabled": true
+  },
+  "330002": {
+    "OriginalText": "アンダーウェア",
+    "Text": "Underwear",
+    "Enabled": true
+  },
+  "330003": {
+    "OriginalText": "ヘヴィスクードＢ",
+    "Text": "Heavy Scudo B",
+    "Enabled": true
+  },
+  "330004": {
+    "OriginalText": "ヘヴィスクードＯ",
+    "Text": "Heavy Scudo O",
+    "Enabled": true
+  },
+  "330005": {
+    "OriginalText": "ヘヴィスクードＲ",
+    "Text": "Heavy Scudo R",
+    "Enabled": true
+  },
+  "330006": {
+    "OriginalText": "ヘヴィスクードＧ",
+    "Text": "Heavy Scudo G",
+    "Enabled": true
+  },
+  "330007": {
+    "OriginalText": "アドヴェントス破Ｙ",
+    "Text": "Adventos Y (Damaged)",
+    "Enabled": true
+  },
+  "330008": {
+    "OriginalText": "アドヴェントス破Ｏ",
+    "Text": "Adventos O (Damaged)",
+    "Enabled": true
+  },
+  "330009": {
+    "OriginalText": "アドヴェントス破Ｂ",
+    "Text": "Adventos B (Damaged)",
+    "Enabled": true
+  },
+  "330010": {
+    "OriginalText": "アドヴェントス破Ｗ",
+    "Text": "Adventos W (Damaged)",
+    "Enabled": true
+  },
+  "330011": {
+    "OriginalText": "ヘイズソーサラーＫ",
+    "Text": "Haze Sorcerer K",
+    "Enabled": true
+  },
+  "330012": {
+    "OriginalText": "ヘイズソーサラーＹ",
+    "Text": "Haze Sorcerer Y",
+    "Enabled": true
+  },
+  "330013": {
+    "OriginalText": "ヘイズソーサラーＢ",
+    "Text": "Haze Sorcerer B",
+    "Enabled": true
+  },
+  "330014": {
+    "OriginalText": "ヘイズソーサラーＲ",
+    "Text": "Haze Sorcerer R",
+    "Enabled": true
+  },
+  "330015": {
+    "OriginalText": "クローズクォーター破Ｏ",
+    "Text": "Close Quarter O (Damaged)",
+    "Enabled": true
+  },
+  "330016": {
+    "OriginalText": "クローズクォーター破Ｂ",
+    "Text": "Close Quarter B (Damaged)",
+    "Enabled": true
+  },
+  "330017": {
+    "OriginalText": "クローズクォーター破Ｖ",
+    "Text": "Close Quarter V (Damaged)",
+    "Enabled": true
+  },
+  "330018": {
+    "OriginalText": "クローズクォーター破Ｇ",
+    "Text": "Close Quarter G (Damaged)",
+    "Enabled": true
+  },
+  "330019": {
+    "OriginalText": "シャープオーダー破Ｖ",
+    "Text": "Sharp Order V (Damaged)",
+    "Enabled": true
+  },
+  "330020": {
+    "OriginalText": "シャープオーダー破Ｋ",
+    "Text": "Sharp Order K (Damaged)",
+    "Enabled": true
+  },
+  "330021": {
+    "OriginalText": "シャープオーダー破Ｇ",
+    "Text": "Sharp Order G (Damaged)",
+    "Enabled": true
+  },
+  "330022": {
+    "OriginalText": "シャープオーダー破Ｏ",
+    "Text": "Sharp Order O (Damaged)",
+    "Enabled": true
+  },
+  "330023": {
+    "OriginalText": "ブリッツエース破Ｇ",
+    "Text": "Blitz Ace G (Damaged)",
+    "Enabled": true
+  },
+  "330024": {
+    "OriginalText": "ブリッツエース破Ｖ",
+    "Text": "Blitz Ace V (Damaged)",
+    "Enabled": true
+  },
+  "330025": {
+    "OriginalText": "ブリッツエース破Ｒ",
+    "Text": "Blitz Ace R (Damaged)",
+    "Enabled": true
+  },
+  "330026": {
+    "OriginalText": "ブリッツエース破Ｂ",
+    "Text": "Blitz Ace B (Damaged)",
+    "Enabled": true
+  },
+  "330027": {
+    "OriginalText": "センシアスコート破Ｋ",
+    "Text": "Sensuous Coat K (Damaged)",
+    "Enabled": true
+  },
+  "330028": {
+    "OriginalText": "センシアスコート破Ｏ",
+    "Text": "Sensuous Coat O (Damaged)",
+    "Enabled": true
+  },
+  "330029": {
+    "OriginalText": "センシアスコート破Ｒ",
+    "Text": "Sensuous Coat R (Damaged)",
+    "Enabled": true
+  },
+  "330030": {
+    "OriginalText": "センシアスコート破Ｇ",
+    "Text": "Sensuous Coat G (Damaged)",
+    "Enabled": true
+  },
+  "330031": {
+    "OriginalText": "レーベンシルト破Ｂ",
+    "Text": "Raven Schild B (Damaged)",
+    "Enabled": true
+  },
+  "330032": {
+    "OriginalText": "レーベンシルト破Ｋ",
+    "Text": "Raven Schild K (Damaged)",
+    "Enabled": true
+  },
+  "330033": {
+    "OriginalText": "レーベンシルト破Ｗ",
+    "Text": "Raven Schild W (Damaged)",
+    "Enabled": true
+  },
+  "330034": {
+    "OriginalText": "レーベンシルト破Ｒ",
+    "Text": "Raven Schild R (Damaged)",
+    "Enabled": true
+  },
+  "330035": {
+    "OriginalText": "ヴァイゼクルーン破Ｗ",
+    "Text": "Weiss Croon W (Damaged)",
+    "Enabled": true
+  },
+  "330036": {
+    "OriginalText": "ヴァイゼクルーン破Ｋ",
+    "Text": "Weiss Croon K (Damaged)",
+    "Enabled": true
+  },
+  "330037": {
+    "OriginalText": "ヴァイゼクルーン破Ｒ",
+    "Text": "Weiss Croon R (Damaged)",
+    "Enabled": true
+  },
+  "330038": {
+    "OriginalText": "ヴァイゼクルーン破Ｂ",
+    "Text": "Weiss Croon B (Damaged)",
+    "Enabled": true
+  },
+  "330039": {
+    "OriginalText": "ジャン・ドゥＢ",
+    "Text": "Jan Du B",
+    "Enabled": true
+  },
+  "330040": {
+    "OriginalText": "ジャン・ドゥＫ",
+    "Text": "Jan Du K",
+    "Enabled": true
+  },
+  "330041": {
+    "OriginalText": "ジャン・ドゥＯ",
+    "Text": "Jan Du O",
+    "Enabled": true
+  },
+  "330042": {
+    "OriginalText": "ジャン・ドゥＷ",
+    "Text": "Jan Du W",
+    "Enabled": true
+  },
+  "330043": {
+    "OriginalText": "スライトスーツＲ",
+    "Text": "Slight Suit R",
+    "Enabled": true
+  },
+  "330044": {
+    "OriginalText": "スライトスーツＯ",
+    "Text": "Slight Suit O",
+    "Enabled": true
+  },
+  "330045": {
+    "OriginalText": "スライトスーツＷ",
+    "Text": "Slight Suit W",
+    "Enabled": true
+  },
+  "330046": {
+    "OriginalText": "スライトスーツＫ",
+    "Text": "Slight Suit K",
+    "Enabled": true
+  },
+  "330047": {
+    "OriginalText": "シークイェーガー破Ｂ",
+    "Text": "Chic Jaeger B (Damaged)",
+    "Enabled": true
+  },
+  "330048": {
+    "OriginalText": "シークイェーガー破Ｙ",
+    "Text": "Chic Jaeger Y (Damaged)",
+    "Enabled": true
+  },
+  "330049": {
+    "OriginalText": "シークイェーガー破Ｖ",
+    "Text": "Chic Jaeger V (Damaged)",
+    "Enabled": true
+  },
+  "330050": {
+    "OriginalText": "シークイェーガー破Ｋ",
+    "Text": "Chic Jaeger K (Damaged)",
+    "Enabled": true
+  },
+  "330051": {
+    "OriginalText": "ナビゲータースーツＧ",
+    "Text": "Navigator Suit G",
+    "Enabled": true
+  },
+  "330052": {
+    "OriginalText": "ナビゲータースーツＯ",
+    "Text": "Navigator Suit O",
+    "Enabled": true
+  },
+  "330053": {
+    "OriginalText": "ナビゲータースーツＢ",
+    "Text": "Navigator Suit B",
+    "Enabled": true
+  },
+  "330054": {
+    "OriginalText": "ナビゲータースーツＲ",
+    "Text": "Navigator Suit R",
+    "Enabled": true
+  },
+  "330055": {
+    "OriginalText": "アークス研修生男制服Ｗ",
+    "Text": "ARKS Trainee Uniform M/W",
+    "Enabled": true
+  },
+  "330056": {
+    "OriginalText": "アークス研修生男制服Ｋ",
+    "Text": "ARKS Trainee Uniform M/K",
+    "Enabled": true
+  },
+  "330057": {
+    "OriginalText": "アークス研修生男制服Ｏ",
+    "Text": "ARKS Trainee Uniform M/O",
+    "Enabled": true
+  },
+  "330058": {
+    "OriginalText": "アークス研修生男制服Ｂ",
+    "Text": "ARKS Trainee Uniform M/B",
+    "Enabled": true
+  },
+  "330059": {
+    "OriginalText": "ヘレティックロードＢ",
+    "Text": "Heretic Lord B",
+    "Enabled": true
+  },
+  "330060": {
+    "OriginalText": "ヘレティックロードＫ",
+    "Text": "Heretic Lord K",
+    "Enabled": true
+  },
+  "330061": {
+    "OriginalText": "ヘレティックロードＲ",
+    "Text": "Heretic Lord R",
+    "Enabled": true
+  },
+  "330062": {
+    "OriginalText": "ヘレティックロードＧ",
+    "Text": "Heretic Lord G",
+    "Enabled": true
+  },
+  "330063": {
+    "OriginalText": "アインザーム破Ｂ",
+    "Text": "Einzam B (Damaged)",
+    "Enabled": true
+  },
+  "330064": {
+    "OriginalText": "アインザーム破Ｏ",
+    "Text": "Einzam O (Damaged)",
+    "Enabled": true
+  },
+  "330065": {
+    "OriginalText": "アインザーム破Ｖ",
+    "Text": "Einzam V (Damaged)",
+    "Enabled": true
+  },
+  "330066": {
+    "OriginalText": "アインザーム破Ｒ",
+    "Text": "Einzam R (Damaged)",
+    "Enabled": true
+  },
+  "330067": {
+    "OriginalText": "フリューネージュＢ",
+    "Text": "Furieux Neige B",
+    "Enabled": true
+  },
+  "330068": {
+    "OriginalText": "フリューネージュＲ",
+    "Text": "Furieux Neige R",
+    "Enabled": true
+  },
+  "330069": {
+    "OriginalText": "フリューネージュＹ",
+    "Text": "Furieux Neige Y",
+    "Enabled": true
+  },
+  "330070": {
+    "OriginalText": "フリューネージュＧ",
+    "Text": "Furieux Neige G",
+    "Enabled": true
+  },
+  "330071": {
+    "OriginalText": "フラメガッシュＯ",
+    "Text": "Flamegash O",
+    "Enabled": true
+  },
+  "330072": {
+    "OriginalText": "フラメガッシュＢ",
+    "Text": "Flamegash B",
+    "Enabled": true
+  },
+  "330073": {
+    "OriginalText": "フラメガッシュＹ",
+    "Text": "Flamegash Y",
+    "Enabled": true
+  },
+  "330074": {
+    "OriginalText": "フラメガッシュＲ",
+    "Text": "Flamegash R",
+    "Enabled": true
+  },
+  "330075": {
+    "OriginalText": "ヴォルカノパッカー破Ｒ",
+    "Text": "Volcano Packer R (Damaged)",
+    "Enabled": true
+  },
+  "330076": {
+    "OriginalText": "ヴォルカノパッカー破Ｂ",
+    "Text": "Volcano Packer B (Damaged)",
+    "Enabled": true
+  },
+  "330077": {
+    "OriginalText": "ヴォルカノパッカー破Ｋ",
+    "Text": "Volcano Packer K (Damaged)",
+    "Enabled": true
+  },
+  "330078": {
+    "OriginalText": "ヴォルカノパッカー破Ｏ",
+    "Text": "Volcano Packer O (Damaged)",
+    "Enabled": true
+  },
+  "330079": {
+    "OriginalText": "ウォフマナフＷ",
+    "Text": "Vohu Manah W",
+    "Enabled": true
+  },
+  "330080": {
+    "OriginalText": "ウォフマナフＲ",
+    "Text": "Vohu Manah R",
+    "Enabled": true
+  },
+  "330081": {
+    "OriginalText": "ウォフマナフＧ",
+    "Text": "Vohu Manah G",
+    "Enabled": true
+  },
+  "330082": {
+    "OriginalText": "ウォフマナフＢ",
+    "Text": "Vohu Manah B",
+    "Enabled": true
+  },
+  "330083": {
+    "OriginalText": "ガラテピオニエＷ",
+    "Text": "Garatepionie W",
+    "Enabled": true
+  },
+  "330084": {
+    "OriginalText": "ガラテピオニエＢ",
+    "Text": "Garatepione B",
+    "Enabled": true
+  },
+  "330085": {
+    "OriginalText": "ガラテピオニエＫ",
+    "Text": "Garatepionie K",
+    "Enabled": true
+  },
+  "330086": {
+    "OriginalText": "ガラテピオニエＲ",
+    "Text": "Garatepionie R",
+    "Enabled": true
+  },
+  "330087": {
+    "OriginalText": "ガラテピオニエＧ",
+    "Text": "Garatepionie G",
+    "Enabled": true
+  },
+  "330088": {
+    "OriginalText": "アグリシェルシェールＷ",
+    "Text": "Agrishell Cher W",
+    "Enabled": true
+  },
+  "330089": {
+    "OriginalText": "アグリシェルシェールＲ",
+    "Text": "Agrishell Cher R",
+    "Enabled": true
+  },
+  "330090": {
+    "OriginalText": "アグリシェルシェールＫ",
+    "Text": "Agrishell Cher K",
+    "Enabled": true
+  },
+  "330091": {
+    "OriginalText": "アグリシェルシェールＢ",
+    "Text": "Agrishell Cher B",
+    "Enabled": true
+  },
+  "330092": {
+    "OriginalText": "アグリシェルシェールＧ",
+    "Text": "Agrishell Cher G",
+    "Enabled": true
+  },
+  "330093": {
+    "OriginalText": "アルキファナティックＷ",
+    "Text": "Alki Fanatic W",
+    "Enabled": true
+  },
+  "330094": {
+    "OriginalText": "アルキファナティックＫ",
+    "Text": "Alki Fanatic K",
+    "Enabled": true
+  },
+  "330095": {
+    "OriginalText": "アルキファナティックＲ",
+    "Text": "Alki Fanatic R",
+    "Enabled": true
+  },
+  "330096": {
+    "OriginalText": "アルキファナティックＢ",
+    "Text": "Alki Fanatic B",
+    "Enabled": true
+  },
+  "330097": {
+    "OriginalText": "アルキファナティックＧ",
+    "Text": "Alki Fanatic G",
+    "Enabled": true
+  },
+  "330098": {
+    "OriginalText": "ノヴァソヴァールＷ",
+    "Text": "Nova Sauveur W",
+    "Enabled": true
+  },
+  "330099": {
+    "OriginalText": "ノヴァソヴァールＲ",
+    "Text": "Nova Sauveur R",
+    "Enabled": true
+  },
+  "330100": {
+    "OriginalText": "ノヴァソヴァールＢ",
+    "Text": "Nova Sauveur B",
+    "Enabled": true
+  },
+  "330101": {
+    "OriginalText": "ノヴァソヴァールＧ",
+    "Text": "Nova Sauveur G",
+    "Enabled": true
+  },
+  "330102": {
+    "OriginalText": "ノヴァソヴァールＹ",
+    "Text": "Nova Sauveur Y",
+    "Enabled": true
+  },
+  "330103": {
+    "OriginalText": "エイゲトグリーフＢ",
+    "Text": "Eigeto Grief B",
+    "Enabled": true
+  },
+  "330104": {
+    "OriginalText": "エイゲトグリーフＧ",
+    "Text": "Eigeto Grief G",
+    "Enabled": true
+  },
+  "330105": {
+    "OriginalText": "エイゲトグリーフＰ",
+    "Text": "Eigeto Grief P",
+    "Enabled": true
+  },
+  "330106": {
+    "OriginalText": "エイゲトグリーフＶ",
+    "Text": "Eigeto Grief V",
+    "Enabled": true
+  },
+  "330107": {
+    "OriginalText": "エイゲトグリーフＫ",
+    "Text": "Eigeto Grief K",
+    "Enabled": true
+  },
+  "330108": {
+    "OriginalText": "フリードアウトローＯ",
+    "Text": "Freed Outlaw O",
+    "Enabled": true
+  },
+  "330109": {
+    "OriginalText": "フリードアウトローＫ",
+    "Text": "Freed Outlaw K",
+    "Enabled": true
+  },
+  "330110": {
+    "OriginalText": "フリードアウトローＲ",
+    "Text": "Freed Outlaw R",
+    "Enabled": true
+  },
+  "330111": {
+    "OriginalText": "フリードアウトローＧ",
+    "Text": "Freed Outlaw G",
+    "Enabled": true
+  },
+  "330112": {
+    "OriginalText": "フリードアウトローＢ",
+    "Text": "Freed Outlaw B",
+    "Enabled": true
+  },
+  "330113": {
+    "OriginalText": "リンデンローブＧ",
+    "Text": "Rinden Robe G",
+    "Enabled": true
+  },
+  "330114": {
+    "OriginalText": "リンデンローブＢ",
+    "Text": "Rinden Robe B",
+    "Enabled": true
+  },
+  "330115": {
+    "OriginalText": "リンデンローブＲ",
+    "Text": "Rinden Robe R",
+    "Enabled": true
+  },
+  "330116": {
+    "OriginalText": "リンデンローブＯ",
+    "Text": "Rinden Robe O",
+    "Enabled": true
+  },
+  "330117": {
+    "OriginalText": "リンデンローブＷ",
+    "Text": "Rinden Robe W",
+    "Enabled": true
+  },
+  "330118": {
+    "OriginalText": "ジュラキュイラスＧ",
+    "Text": "Jurakiu Ilas G",
+    "Enabled": true
+  },
+  "330119": {
+    "OriginalText": "ジュラキュイラスＶ",
+    "Text": "Jurakiu Ilas V",
+    "Enabled": true
+  },
+  "330120": {
+    "OriginalText": "ジュラキュイラスＯ",
+    "Text": "Jurakiu Ilas O",
+    "Enabled": true
+  },
+  "330121": {
+    "OriginalText": "ジュラキュイラスＲ",
+    "Text": "Jurakiu Ilas R",
+    "Enabled": true
+  },
+  "330122": {
+    "OriginalText": "ジュラキュイラスＷ",
+    "Text": "Jurakiu Ilas W",
+    "Enabled": true
+  },
+  "330123": {
+    "OriginalText": "ワイルドスタイルＫ",
+    "Text": "Wild Style K",
+    "Enabled": true
+  },
+  "330124": {
+    "OriginalText": "ワイルドスタイルＲ",
+    "Text": "Wild Style R",
+    "Enabled": true
+  },
+  "330125": {
+    "OriginalText": "ワイルドスタイルＯ",
+    "Text": "Wild Style O",
+    "Enabled": true
+  },
+  "330126": {
+    "OriginalText": "ワイルドスタイルＢ",
+    "Text": "Wild Style B",
+    "Enabled": true
+  },
+  "330127": {
+    "OriginalText": "ワイルドスタイルＧ",
+    "Text": "Wild Style G",
+    "Enabled": true
+  },
+  "330128": {
+    "OriginalText": "ラッピーミミクリＹ",
+    "Text": "Rappy Mimicry Y",
+    "Enabled": true
+  },
+  "330129": {
+    "OriginalText": "ラッピーミミクリＢ",
+    "Text": "Rappy Mimicry B",
+    "Enabled": true
+  },
+  "330130": {
+    "OriginalText": "ラッピーミミクリＲ",
+    "Text": "Rappy Mimicry R",
+    "Enabled": true
+  },
+  "330131": {
+    "OriginalText": "ラッピーミミクリＷ",
+    "Text": "Rappy Mimicry W",
+    "Enabled": true
+  },
+  "330132": {
+    "OriginalText": "ラッピーミミクリＫ",
+    "Text": "Rappy Mimicry K",
+    "Enabled": true
+  },
+  "330133": {
+    "OriginalText": "ヴィテスシュタルクＫ",
+    "Text": "Vitesse Stark K",
+    "Enabled": true
+  },
+  "330134": {
+    "OriginalText": "ヴィテスシュタルクＲ",
+    "Text": "Vitesse Stark R",
+    "Enabled": true
+  },
+  "330135": {
+    "OriginalText": "ヴィテスシュタルクＹ",
+    "Text": "Vitesse Stark Y",
+    "Enabled": true
+  },
+  "330136": {
+    "OriginalText": "ヴィテスシュタルクＢ",
+    "Text": "Vitesse Stark B",
+    "Enabled": true
+  },
+  "330137": {
+    "OriginalText": "ヴィテスシュタルクＧ",
+    "Text": "Vitesse Stark G",
+    "Enabled": true
+  },
+  "330138": {
+    "OriginalText": "ヴィグールズイッヒャーＷ",
+    "Text": "Vigours Icher W",
+    "Enabled": true
+  },
+  "330139": {
+    "OriginalText": "ヴィグールズイッヒャーＫ",
+    "Text": "Vigours Icher K",
+    "Enabled": true
+  },
+  "330140": {
+    "OriginalText": "ヴィグールズイッヒャーＧ",
+    "Text": "Vigours Icher G",
+    "Enabled": true
+  },
+  "330141": {
+    "OriginalText": "ヴィグールズイッヒャーＢ",
+    "Text": "Vigours Icher B",
+    "Enabled": true
+  },
+  "330142": {
+    "OriginalText": "ヴィグールズイッヒャーＲ",
+    "Text": "Vigours Icher R",
+    "Enabled": true
+  },
+  "330143": {
+    "OriginalText": "シャンプースタイル",
+    "Text": "Shampoo Style",
+    "Enabled": true
+  },
+  "330144": {
+    "OriginalText": "ヴァシュロンコート",
+    "Text": "Vashyron Coat",
+    "Enabled": true
+  },
+  "330145": {
+    "OriginalText": "ゼファージャケット",
+    "Text": "Zefa Jacket",
+    "Enabled": true
+  },
+  "330146": {
+    "OriginalText": "ヘヴィスクード破Ｂ",
+    "Text": "Heavy Scudo B (Damaged)",
+    "Enabled": true
+  },
+  "330147": {
+    "OriginalText": "ヘヴィスクード破Ｏ",
+    "Text": "Heavy Scudo O (Damaged)",
+    "Enabled": true
+  },
+  "330148": {
+    "OriginalText": "ヘヴィスクード破Ｒ",
+    "Text": "Heavy Scudo R (Damaged)",
+    "Enabled": true
+  },
+  "330149": {
+    "OriginalText": "ヘヴィスクード破Ｇ",
+    "Text": "Heavy Scudo G (Damaged)",
+    "Enabled": true
+  },
+  "330150": {
+    "OriginalText": "ジャン・ドゥ破Ｂ",
+    "Text": "Jan Du B (Damaged)",
+    "Enabled": true
+  },
+  "330151": {
+    "OriginalText": "ジャン・ドゥ破Ｋ",
+    "Text": "Jan Du K (Damaged)",
+    "Enabled": true
+  },
+  "330152": {
+    "OriginalText": "ジャン・ドゥ破Ｏ",
+    "Text": "Jan Du O (Damaged)",
+    "Enabled": true
+  },
+  "330153": {
+    "OriginalText": "ジャン・ドゥ破Ｗ",
+    "Text": "Jan Du W (Damaged)",
+    "Enabled": true
+  },
+  "330154": {
+    "OriginalText": "フラメガッシュ破Ｏ",
+    "Text": "Flamegash O (Damaged)",
+    "Enabled": true
+  },
+  "330155": {
+    "OriginalText": "フラメガッシュ破Ｂ",
+    "Text": "Flamegash B (Damaged)",
+    "Enabled": true
+  },
+  "330156": {
+    "OriginalText": "フラメガッシュ破Ｙ",
+    "Text": "Flamegash Y (Damaged)",
+    "Enabled": true
+  },
+  "330157": {
+    "OriginalText": "フラメガッシュ破Ｒ",
+    "Text": "Flamegash R (Damaged)",
+    "Enabled": true
+  },
+  "330158": {
+    "OriginalText": "アンダーウェア",
+    "Text": "Underwear",
+    "Enabled": true
+  },
+  "330159": {
+    "OriginalText": "ハニージャケット破Ｙ",
+    "Text": "Honey Jacket Y (Damaged)",
+    "Enabled": true
+  },
+  "330160": {
+    "OriginalText": "ハニージャケット破Ｒ",
+    "Text": "Honey Jacket R (Damaged)",
+    "Enabled": true
+  },
+  "330161": {
+    "OriginalText": "ハニージャケット破Ｗ",
+    "Text": "Honey Jacket W (Damaged)",
+    "Enabled": true
+  },
+  "330162": {
+    "OriginalText": "ハニージャケット破Ｂ",
+    "Text": "Honey Jacket B (Damaged)",
+    "Enabled": true
+  },
+  "330163": {
+    "OriginalText": "バリスティックコートＢ",
+    "Text": "Ballistic Coat B",
+    "Enabled": true
+  },
+  "330164": {
+    "OriginalText": "バリスティックコートＹ",
+    "Text": "Ballistic Coat Y",
+    "Enabled": true
+  },
+  "330165": {
+    "OriginalText": "バリスティックコートＲ",
+    "Text": "Ballistic Coat R",
+    "Enabled": true
+  },
+  "330166": {
+    "OriginalText": "バリスティックコートＫ",
+    "Text": "Ballistic Coat K",
+    "Enabled": true
+  },
+  "330167": {
+    "OriginalText": "タイガーピアスＷ",
+    "Text": "Tiger Pierce W",
+    "Enabled": true
+  },
+  "330168": {
+    "OriginalText": "タイガーピアスＲ",
+    "Text": "Tiger Pierce R",
+    "Enabled": true
+  },
+  "330169": {
+    "OriginalText": "タイガーピアスＹ",
+    "Text": "Tiger Pierce Y",
+    "Enabled": true
+  },
+  "330170": {
+    "OriginalText": "タイガーピアスＢ",
+    "Text": "Tiger Pierce B",
+    "Enabled": true
+  },
+  "330171": {
+    "OriginalText": "リトルプリムＧ",
+    "Text": "Little Prim G",
+    "Enabled": true
+  },
+  "330172": {
+    "OriginalText": "リトルプリムＢ",
+    "Text": "Little Prim B",
+    "Enabled": true
+  },
+  "330173": {
+    "OriginalText": "リトルプリムＰ",
+    "Text": "Little Prim P",
+    "Enabled": true
+  },
+  "330174": {
+    "OriginalText": "リトルプリムＫ",
+    "Text": "Little Prim K",
+    "Enabled": true
+  },
+  "330175": {
+    "OriginalText": "キャンディークラウンＢ",
+    "Text": "Candy Crown B",
+    "Enabled": true
+  },
+  "330176": {
+    "OriginalText": "キャンディークラウンＫ",
+    "Text": "Candy Crown K",
+    "Enabled": true
+  },
+  "330177": {
+    "OriginalText": "キャンディークラウンＧ",
+    "Text": "Candy Crown G",
+    "Enabled": true
+  },
+  "330178": {
+    "OriginalText": "キャンディークラウンＰ",
+    "Text": "Candy Crown P",
+    "Enabled": true
+  },
+  "330179": {
+    "OriginalText": "エクエスティオー破Ｙ",
+    "Text": "Equestio Y (Damaged)",
+    "Enabled": true
+  },
+  "330180": {
+    "OriginalText": "エクエスティオー破Ｒ",
+    "Text": "Equestio R (Damaged)",
+    "Enabled": true
+  },
+  "330181": {
+    "OriginalText": "エクエスティオー破Ｂ",
+    "Text": "Equestio B (Damaged)",
+    "Enabled": true
+  },
+  "330182": {
+    "OriginalText": "エクエスティオー破Ｇ",
+    "Text": "Equestio G (Damaged)",
+    "Enabled": true
+  },
+  "330183": {
+    "OriginalText": "フィーリングローブ破Ｇ",
+    "Text": "Feeling Robe G (Damaged)",
+    "Enabled": true
+  },
+  "330184": {
+    "OriginalText": "フィーリングローブ破Ｂ",
+    "Text": "Feeling Robe B (Damaged)",
+    "Enabled": true
+  },
+  "330185": {
+    "OriginalText": "フィーリングローブ破Ｏ",
+    "Text": "Feeling Robe O (Damaged)",
+    "Enabled": true
+  },
+  "330186": {
+    "OriginalText": "フィーリングローブ破Ｒ",
+    "Text": "Feeling Robe R (Damaged)",
+    "Enabled": true
+  },
+  "330187": {
+    "OriginalText": "ネイバークォーツ破Ｇ",
+    "Text": "Neighbor Quartz G (Damaged)",
+    "Enabled": true
+  },
+  "330188": {
+    "OriginalText": "ネイバークォーツ破Ｒ",
+    "Text": "Neighbor Quartz R (Damaged)",
+    "Enabled": true
+  },
+  "330189": {
+    "OriginalText": "ネイバークォーツ破Ｐ",
+    "Text": "Neighbor Quartz P (Damaged)",
+    "Enabled": true
+  },
+  "330190": {
+    "OriginalText": "ネイバークォーツ破Ｂ",
+    "Text": "Neighbor Quartz B (Damaged)",
+    "Enabled": true
+  },
+  "330191": {
+    "OriginalText": "ガードウイング破Ｖ",
+    "Text": "Guard Wing V (Damaged)",
+    "Enabled": true
+  },
+  "330192": {
+    "OriginalText": "ガードウイング破Ｏ",
+    "Text": "Guard Wing O (Damaged)",
+    "Enabled": true
+  },
+  "330193": {
+    "OriginalText": "ガードウイング破Ｋ",
+    "Text": "Guard Wing K (Damaged)",
+    "Enabled": true
+  },
+  "330194": {
+    "OriginalText": "ガードウイング破Ｒ",
+    "Text": "Guard Wing R (Damaged)",
+    "Enabled": true
+  },
+  "330195": {
+    "OriginalText": "スライトクロスＧ",
+    "Text": "Slight Cross G",
+    "Enabled": true
+  },
+  "330196": {
+    "OriginalText": "スライトクロスＲ",
+    "Text": "Slight Cross R",
+    "Enabled": true
+  },
+  "330197": {
+    "OriginalText": "スライトクロスＢ",
+    "Text": "Slight Cross B",
+    "Enabled": true
+  },
+  "330198": {
+    "OriginalText": "スライトクロスＯ",
+    "Text": "Slight Cross O",
+    "Enabled": true
+  },
+  "330199": {
+    "OriginalText": "サウザンドリム破Ｒ",
+    "Text": "Thousand Rim R (Damaged)",
+    "Enabled": true
+  },
+  "330200": {
+    "OriginalText": "サウザンドリム破Ｂ",
+    "Text": "Thousand Rim B (Damaged)",
+    "Enabled": true
+  },
+  "330201": {
+    "OriginalText": "サウザンドリム破Ｗ",
+    "Text": "Thousand Rim W (Damaged)",
+    "Enabled": true
+  },
+  "330202": {
+    "OriginalText": "サウザンドリム破Ｇ",
+    "Text": "Thousand Rim G (Damaged)",
+    "Enabled": true
+  },
+  "330203": {
+    "OriginalText": "ナビゲータードレスＶ",
+    "Text": "Navigator Dress V",
+    "Enabled": true
+  },
+  "330204": {
+    "OriginalText": "ナビゲータードレスＷ",
+    "Text": "Navigator Dress W",
+    "Enabled": true
+  },
+  "330205": {
+    "OriginalText": "ナビゲータードレスＢ",
+    "Text": "Navigator Dress B",
+    "Enabled": true
+  },
+  "330206": {
+    "OriginalText": "ナビゲータードレスＲ",
+    "Text": "Navigator Dress R",
+    "Enabled": true
+  },
+  "330207": {
+    "OriginalText": "ナースドレスＹ",
+    "Text": "Nurse Dress Y",
+    "Enabled": true
+  },
+  "330208": {
+    "OriginalText": "ナースドレスＢ",
+    "Text": "Nurse Dress B",
+    "Enabled": true
+  },
+  "330209": {
+    "OriginalText": "ナースドレスＧ",
+    "Text": "Nurse Dress G",
+    "Enabled": true
+  },
+  "330210": {
+    "OriginalText": "ナースドレスＰ",
+    "Text": "Nurse Dress P",
+    "Enabled": true
+  },
+  "330211": {
+    "OriginalText": "アークス研修生女制服Ｋ",
+    "Text": "ARKS Trainee Uniform F/K",
+    "Enabled": true
+  },
+  "330212": {
+    "OriginalText": "アークス研修生女制服Ｂ",
+    "Text": "ARKS Trainee Uniform F/B",
+    "Enabled": true
+  },
+  "330213": {
+    "OriginalText": "アークス研修生女制服Ｒ",
+    "Text": "ARKS Trainee Uniform F/R",
+    "Enabled": true
+  },
+  "330214": {
+    "OriginalText": "アークス研修生女制服Ｇ",
+    "Text": "ARKS Trainee Uniform F/G",
+    "Enabled": true
+  },
+  "330215": {
+    "OriginalText": "エレティックレーヌ破Ｗ",
+    "Text": "Eretique Reine W (Damaged)",
+    "Enabled": true
+  },
+  "330216": {
+    "OriginalText": "エレティックレーヌ破Ｏ",
+    "Text": "Eretique Reine O (Damaged)",
+    "Enabled": true
+  },
+  "330217": {
+    "OriginalText": "エレティックレーヌ破Ｐ",
+    "Text": "Eretique Reine P (Damaged)",
+    "Enabled": true
+  },
+  "330218": {
+    "OriginalText": "エレティックレーヌ破Ｇ",
+    "Text": "Eretique Reine G (Damaged)",
+    "Enabled": true
+  },
+  "330219": {
+    "OriginalText": "イーリスカッツェＯ",
+    "Text": "Iris Katze O",
+    "Enabled": true
+  },
+  "330220": {
+    "OriginalText": "イーリスカッツェＧ",
+    "Text": "Iris Katze G",
+    "Enabled": true
+  },
+  "330221": {
+    "OriginalText": "イーリスカッツェＢ",
+    "Text": "Iris Katze B",
+    "Enabled": true
+  },
+  "330222": {
+    "OriginalText": "イーリスカッツェＲ",
+    "Text": "Iris Katze R",
+    "Enabled": true
+  },
+  "330223": {
+    "OriginalText": "ファニートレイターＢ",
+    "Text": "Funny Traitor B",
+    "Enabled": true
+  },
+  "330224": {
+    "OriginalText": "ファニートレイターＯ",
+    "Text": "Funny Traitor O",
+    "Enabled": true
+  },
+  "330225": {
+    "OriginalText": "ファニートレイターＲ",
+    "Text": "Funny Traitor R",
+    "Enabled": true
+  },
+  "330226": {
+    "OriginalText": "ファニートレイターＧ",
+    "Text": "Funny Traitor G",
+    "Enabled": true
+  },
+  "330227": {
+    "OriginalText": "ハートブレイカーＲ",
+    "Text": "Heart Breaker R",
+    "Enabled": true
+  },
+  "330228": {
+    "OriginalText": "ハートブレイカーＧ",
+    "Text": "Heart Breaker G",
+    "Enabled": true
+  },
+  "330229": {
+    "OriginalText": "ハートブレイカーＷ",
+    "Text": "Heart Breaker W",
+    "Enabled": true
+  },
+  "330230": {
+    "OriginalText": "ハートブレイカーＢ",
+    "Text": "Heart Breaker B",
+    "Enabled": true
+  },
+  "330231": {
+    "OriginalText": "クラテルファドルＫ",
+    "Text": "Crater Faddle K",
+    "Enabled": true
+  },
+  "330232": {
+    "OriginalText": "クラテルファドルＹ",
+    "Text": "Crater Faddle Y",
+    "Enabled": true
+  },
+  "330233": {
+    "OriginalText": "クラテルファドルＲ",
+    "Text": "Crater Faddle R",
+    "Enabled": true
+  },
+  "330234": {
+    "OriginalText": "クラテルファドルＢ",
+    "Text": "Crater Faddle B",
+    "Enabled": true
+  },
+  "330235": {
+    "OriginalText": "アルフライラＰ",
+    "Text": "Alph Lyla P",
+    "Enabled": true
+  },
+  "330236": {
+    "OriginalText": "アルフライラＹ",
+    "Text": "Alph Lyla Y",
+    "Enabled": true
+  },
+  "330237": {
+    "OriginalText": "アルフライラＲ",
+    "Text": "Alph Lyla R",
+    "Enabled": true
+  },
+  "330238": {
+    "OriginalText": "アルフライラＢ",
+    "Text": "Alph Lyla B",
+    "Enabled": true
+  },
+  "330239": {
+    "OriginalText": "ガラテサジェスＫ",
+    "Text": "Garate Sages K",
+    "Enabled": true
+  },
+  "330240": {
+    "OriginalText": "ガラテサジェスＢ",
+    "Text": "Garate Sages B",
+    "Enabled": true
+  },
+  "330241": {
+    "OriginalText": "ガラテサジェスＷ",
+    "Text": "Garate Sages W",
+    "Enabled": true
+  },
+  "330242": {
+    "OriginalText": "ガラテサジェスＲ",
+    "Text": "Garate Sages R",
+    "Enabled": true
+  },
+  "330243": {
+    "OriginalText": "ガラテサジェスＧ",
+    "Text": "Garate Sages G",
+    "Enabled": true
+  },
+  "330244": {
+    "OriginalText": "アグリフォルスＷ",
+    "Text": "Agri Fors W",
+    "Enabled": true
+  },
+  "330245": {
+    "OriginalText": "アグリフォルスＲ",
+    "Text": "Agri Fors R",
+    "Enabled": true
+  },
+  "330246": {
+    "OriginalText": "アグリフォルスＫ",
+    "Text": "Agri Fors K",
+    "Enabled": true
+  },
+  "330247": {
+    "OriginalText": "アグリフォルスＢ",
+    "Text": "Agri Fors B",
+    "Enabled": true
+  },
+  "330248": {
+    "OriginalText": "アグリフォルスＧ",
+    "Text": "Agri Fors G",
+    "Enabled": true
+  },
+  "330249": {
+    "OriginalText": "アルキピュールＢ",
+    "Text": "Alki Pule B",
+    "Enabled": true
+  },
+  "330250": {
+    "OriginalText": "アルキピュールＶ",
+    "Text": "Alki Pule V",
+    "Enabled": true
+  },
+  "330251": {
+    "OriginalText": "アルキピュールＹ",
+    "Text": "Alki Pule Y",
+    "Enabled": true
+  },
+  "330252": {
+    "OriginalText": "アルキピュールＧ",
+    "Text": "Alki Pule G",
+    "Enabled": true
+  },
+  "330253": {
+    "OriginalText": "アルキピュールＯ",
+    "Text": "Alki Pule O",
+    "Enabled": true
+  },
+  "330254": {
+    "OriginalText": "ノヴァトレートルＷ",
+    "Text": "Nova Traitor W",
+    "Enabled": true
+  },
+  "330255": {
+    "OriginalText": "ノヴァトレートルＲ",
+    "Text": "Nova Traitor R",
+    "Enabled": true
+  },
+  "330256": {
+    "OriginalText": "ノヴァトレートルＢ",
+    "Text": "Nova Traitor B",
+    "Enabled": true
+  },
+  "330257": {
+    "OriginalText": "ノヴァトレートルＫ",
+    "Text": "Nova Traitor K",
+    "Enabled": true
+  },
+  "330258": {
+    "OriginalText": "ノヴァトレートルＹ",
+    "Text": "Nova Traitor Y",
+    "Enabled": true
+  },
+  "330259": {
+    "OriginalText": "エイゲトリュゼＢ",
+    "Text": "Eigeto Ryuze B",
+    "Enabled": true
+  },
+  "330260": {
+    "OriginalText": "エイゲトリュゼＧ",
+    "Text": "Eigeto Ryuze G",
+    "Enabled": true
+  },
+  "330261": {
+    "OriginalText": "エイゲトリュゼＰ",
+    "Text": "Eigeto Ryuze P",
+    "Enabled": true
+  },
+  "330262": {
+    "OriginalText": "エイゲトリュゼＫ",
+    "Text": "Eigeto Ryuze K",
+    "Enabled": true
+  },
+  "330263": {
+    "OriginalText": "エイゲトリュゼＷ",
+    "Text": "Eigeto Ryuze W",
+    "Enabled": true
+  },
+  "330264": {
+    "OriginalText": "レクレスアウトローＲ",
+    "Text": "Reckless Outlaw R",
+    "Enabled": true
+  },
+  "330265": {
+    "OriginalText": "レクレスアウトローＧ",
+    "Text": "Reckless Outlaw G",
+    "Enabled": true
+  },
+  "330266": {
+    "OriginalText": "レクレスアウトローＯ",
+    "Text": "Reckless Outlaw O",
+    "Enabled": true
+  },
+  "330267": {
+    "OriginalText": "レクレスアウトローＢ",
+    "Text": "Reckless Outlaw B",
+    "Enabled": true
+  },
+  "330268": {
+    "OriginalText": "レクレスアウトローＫ",
+    "Text": "Reckless Outlaw K",
+    "Enabled": true
+  },
+  "330269": {
+    "OriginalText": "リンデンドレスＧ",
+    "Text": "Rinden Dress G",
+    "Enabled": true
+  },
+  "330270": {
+    "OriginalText": "リンデンドレスＶ",
+    "Text": "Rinden Dress V",
+    "Enabled": true
+  },
+  "330271": {
+    "OriginalText": "リンデンドレスＢ",
+    "Text": "Rinden Dress B",
+    "Enabled": true
+  },
+  "330272": {
+    "OriginalText": "リンデンドレスＲ",
+    "Text": "Rinden Dress R",
+    "Enabled": true
+  },
+  "330273": {
+    "OriginalText": "リンデンドレスＹ",
+    "Text": "Rinden Dress Y",
+    "Enabled": true
+  },
+  "330274": {
+    "OriginalText": "ジュラハーネスＲ",
+    "Text": "Jura Hanes R",
+    "Enabled": true
+  },
+  "330275": {
+    "OriginalText": "ジュラハーネスＹ",
+    "Text": "Jura Hanes Y",
+    "Enabled": true
+  },
+  "330276": {
+    "OriginalText": "ジュラハーネスＯ",
+    "Text": "Jura Hanes O",
+    "Enabled": true
+  },
+  "330277": {
+    "OriginalText": "ジュラハーネスＫ",
+    "Text": "Jura Hanes K",
+    "Enabled": true
+  },
+  "330278": {
+    "OriginalText": "ジュラハーネスＷ",
+    "Text": "Jura Hanes W",
+    "Enabled": true
+  },
+  "330279": {
+    "OriginalText": "セクシースタイルＫ",
+    "Text": "Sexy Style K",
+    "Enabled": true
+  },
+  "330280": {
+    "OriginalText": "セクシースタイルＷ",
+    "Text": "Sexy Style W",
+    "Enabled": true
+  },
+  "330281": {
+    "OriginalText": "セクシースタイルＲ",
+    "Text": "Sexy Style R",
+    "Enabled": true
+  },
+  "330282": {
+    "OriginalText": "セクシースタイルＢ",
+    "Text": "Sexy Style B",
+    "Enabled": true
+  },
+  "330283": {
+    "OriginalText": "セクシースタイルＶ",
+    "Text": "Sexy Style V",
+    "Enabled": true
+  },
+  "330284": {
+    "OriginalText": "ラッピーミミクリＹ",
+    "Text": "Rappy Mimicry Y",
+    "Enabled": true
+  },
+  "330285": {
+    "OriginalText": "ラッピーミミクリＢ",
+    "Text": "Rappy Mimicry B",
+    "Enabled": true
+  },
+  "330286": {
+    "OriginalText": "ラッピーミミクリＰ",
+    "Text": "Rappy Mimicry P",
+    "Enabled": true
+  },
+  "330287": {
+    "OriginalText": "ラッピーミミクリＷ",
+    "Text": "Rappy Mimicry W",
+    "Enabled": true
+  },
+  "330288": {
+    "OriginalText": "ラッピーミミクリＫ",
+    "Text": "Rappy Mimicry K",
+    "Enabled": true
+  },
+  "330289": {
+    "OriginalText": "レスペダンクＶ",
+    "Text": "Lespedank V",
+    "Enabled": true
+  },
+  "330290": {
+    "OriginalText": "レスペダンクＧ",
+    "Text": "Lespedank G",
+    "Enabled": true
+  },
+  "330291": {
+    "OriginalText": "レスペダンクＲ",
+    "Text": "Lespedank R",
+    "Enabled": true
+  },
+  "330292": {
+    "OriginalText": "レスペダンクＢ",
+    "Text": "Lespedank B",
+    "Enabled": true
+  },
+  "330293": {
+    "OriginalText": "レスペダンクＰ",
+    "Text": "Lespedank P",
+    "Enabled": true
+  },
+  "330294": {
+    "OriginalText": "グラスフォーアネームＰ",
+    "Text": "Glas Vornehm P",
+    "Enabled": true
+  },
+  "330295": {
+    "OriginalText": "グラスフォーアネームＹ",
+    "Text": "Glas Vornehm Y",
+    "Enabled": true
+  },
+  "330296": {
+    "OriginalText": "グラスフォーアネームＢ",
+    "Text": "Glas Vornehm B",
+    "Enabled": true
+  },
+  "330297": {
+    "OriginalText": "グラスフォーアネームＫ",
+    "Text": "Glas Vornehm K",
+    "Enabled": true
+  },
+  "330298": {
+    "OriginalText": "グラスフォーアネームＶ",
+    "Text": "Glas Vornehm V",
+    "Enabled": true
+  },
+  "330299": {
+    "OriginalText": "シャンプースタイル",
+    "Text": "Shamp Style",
+    "Enabled": true
+  },
+  "330300": {
+    "OriginalText": "ネームレススタイル",
+    "Text": "Nameless Style",
+    "Enabled": true
+  },
+  "330301": {
+    "OriginalText": "リエラ服",
+    "Text": "Riela Clothes",
+    "Enabled": true
+  },
+  "330302": {
+    "OriginalText": "イムカ服",
+    "Text": "Imuka Clothes",
+    "Enabled": true
+  },
+  "330303": {
+    "OriginalText": "セイル",
+    "Text": "Sail",
+    "Enabled": true
+  },
+  "330304": {
+    "OriginalText": "セイル：リペア",
+    "Text": "Sail: Repair",
+    "Enabled": true
+  },
+  "330305": {
+    "OriginalText": "レイヴァン",
+    "Text": "Raven",
+    "Enabled": true
+  },
+  "330306": {
+    "OriginalText": "レイヴァン：リペア",
+    "Text": "Raven: Repair",
+    "Enabled": true
+  },
+  "330307": {
+    "OriginalText": "カリスト",
+    "Text": "Calisto",
+    "Enabled": true
+  },
+  "330308": {
+    "OriginalText": "ヨミ",
+    "Text": "Yomi",
+    "Enabled": true
+  },
+  "330309": {
+    "OriginalText": "オルクス",
+    "Text": "Orcus",
+    "Enabled": true
+  },
+  "330310": {
+    "OriginalText": "マグナス",
+    "Text": "Magnus",
+    "Enabled": true
+  },
+  "330311": {
+    "OriginalText": "ルティナ",
+    "Text": "Lutina",
+    "Enabled": true
+  },
+  "330312": {
+    "OriginalText": "ルティナ：リペア",
+    "Text": "Lutina: Repair",
+    "Enabled": true
+  },
+  "330313": {
+    "OriginalText": "イズナ",
+    "Text": "Izuna",
+    "Enabled": true
+  },
+  "330314": {
+    "OriginalText": "イズナ：リペア",
+    "Text": "Izuna: Repair",
+    "Enabled": true
+  },
+  "330315": {
+    "OriginalText": "ユノ",
+    "Text": "Juno",
+    "Enabled": true
+  },
+  "330316": {
+    "OriginalText": "ユノ：ホログラム",
+    "Text": "Juno: Hologram",
+    "Enabled": true
+  },
+  "330317": {
+    "OriginalText": "ユノ：グランリンク状態",
+    "Text": "Juno: Gran Link State",
+    "Enabled": true
+  },
+  "330318": {
+    "OriginalText": "フィルディア",
+    "Text": "Fildia",
+    "Enabled": true
+  },
+  "330319": {
+    "OriginalText": "フィルディア：リペア",
+    "Text": "Fildia: Repair",
+    "Enabled": true
+  },
+  "330320": {
+    "OriginalText": "キサラ",
+    "Text": "Kisara",
+    "Enabled": true
+  },
+  "330321": {
+    "OriginalText": "キサラ：リペア",
+    "Text": "Kisara: Repair",
+    "Enabled": true
+  },
+  "330322": {
+    "OriginalText": "リーティア",
+    "Text": "Rietheia",
+    "Enabled": true
+  },
+  "330323": {
+    "OriginalText": "リーティア：リペア",
+    "Text": "Rietheia: Repair",
+    "Enabled": true
+  },
+  "330324": {
+    "OriginalText": "タイガーピアス破Ｗ",
+    "Text": "Tiger Pierce W (Damaged)",
+    "Enabled": true
+  },
+  "330325": {
+    "OriginalText": "タイガーピアス破Ｒ",
+    "Text": "Tiger Pierce R (Damaged)",
+    "Enabled": true
+  },
+  "330326": {
+    "OriginalText": "タイガーピアス破Ｙ",
+    "Text": "Tiger Pierce Y (Damaged)",
+    "Enabled": true
+  },
+  "330327": {
+    "OriginalText": "タイガーピアス破Ｂ",
+    "Text": "Tiger Pierce B (Damaged)",
+    "Enabled": true
+  },
+  "330328": {
+    "OriginalText": "キャンディークラウン破Ｂ",
+    "Text": "Candy Crown B (Damaged)",
+    "Enabled": true
+  },
+  "330329": {
+    "OriginalText": "キャンディークラウン破Ｋ",
+    "Text": "Candy Crown K (Damaged)",
+    "Enabled": true
+  },
+  "330330": {
+    "OriginalText": "キャンディークラウン破Ｇ",
+    "Text": "Candy Crown G (Damaged)",
+    "Enabled": true
+  },
+  "330331": {
+    "OriginalText": "キャンディークラウン破Ｐ",
+    "Text": "Candy Crown P (Damaged)",
+    "Enabled": true
+  },
+  "330332": {
+    "OriginalText": "ハートブレイカー破Ｒ",
+    "Text": "Heart Breaker R (Damaged)",
+    "Enabled": true
+  },
+  "330333": {
+    "OriginalText": "ハートブレイカー破Ｇ",
+    "Text": "Heart Breaker G (Damaged)",
+    "Enabled": true
+  },
+  "330334": {
+    "OriginalText": "ハートブレイカー破Ｗ",
+    "Text": "Heart Breaker W (Damaged)",
+    "Enabled": true
+  },
+  "330335": {
+    "OriginalText": "ハートブレイカー破Ｂ",
+    "Text": "Heart Breaker B (Damaged)",
+    "Enabled": true
+  },
+  "330336": {
+    "OriginalText": "ロニア・アーム破",
+    "Text": "Ronia Arms (Damaged)",
+    "Enabled": true
+  },
+  "330337": {
+    "OriginalText": "ディスタ・アーム破",
+    "Text": "Dista Arms (Damaged)",
+    "Enabled": true
+  },
+  "330338": {
+    "OriginalText": "ファウマ・アーム破",
+    "Text": "Fauma Arms (Damaged)",
+    "Enabled": true
+  },
+  "330339": {
+    "OriginalText": "アングリフ・アーム破",
+    "Text": "Angriff Arms (Damaged)",
+    "Enabled": true
+  },
+  "330340": {
+    "OriginalText": "コロッサス・アーム",
+    "Text": "Colossus Arms",
+    "Enabled": true
+  },
+  "330341": {
+    "OriginalText": "マギウス・アーム破",
+    "Text": "Magius Arms (Damaged)",
+    "Enabled": true
+  },
+  "330342": {
+    "OriginalText": "シェリフ・アーム破",
+    "Text": "Sheriff Arms (Damaged)",
+    "Enabled": true
+  },
+  "330343": {
+    "OriginalText": "バルドル・アーム",
+    "Text": "Baldur Arms",
+    "Enabled": true
+  },
+  "330344": {
+    "OriginalText": "ジョーカ・アーム",
+    "Text": "Joker Arms",
+    "Enabled": true
+  },
+  "330345": {
+    "OriginalText": "フィルフ・アーム破",
+    "Text": "Filph Arms (Damaged)",
+    "Enabled": true
+  },
+  "330346": {
+    "OriginalText": "ヒュリオン・アーム破",
+    "Text": "Hyperion Arms (Damaged)",
+    "Enabled": true
+  },
+  "330347": {
+    "OriginalText": "メルダー・アーム破ＣＶ",
+    "Text": "Melder Arms CV (Damaged)",
+    "Enabled": true
+  },
+  "330348": {
+    "OriginalText": "アラオ・アーム破",
+    "Text": "Arao Arms (Damaged)",
+    "Enabled": true
+  },
+  "330349": {
+    "OriginalText": "ゴルドオム・アーム",
+    "Text": "Gold Om Arms",
+    "Enabled": true
+  },
+  "330350": {
+    "OriginalText": "アグリ・アーム",
+    "Text": "Agri Arms",
+    "Enabled": true
+  },
+  "330351": {
+    "OriginalText": "ギオス・アーム",
+    "Text": "Gios Arms",
+    "Enabled": true
+  },
+  "330352": {
+    "OriginalText": "クリスト・アーム",
+    "Text": "Crysto Arms",
+    "Enabled": true
+  },
+  "330353": {
+    "OriginalText": "ノヴァオム・アーム",
+    "Text": "Nova Om Arms",
+    "Enabled": true
+  },
+  "330354": {
+    "OriginalText": "リヴェン・アーム",
+    "Text": "Riven Arms",
+    "Enabled": true
+  },
+  "330355": {
+    "OriginalText": "ジョーカ・アーム破",
+    "Text": "Joker Arms (Damaged)",
+    "Enabled": true
+  },
+  "330356": {
+    "OriginalText": "コロッサス・アーム破",
+    "Text": "Colossus Arms (Damaged)",
+    "Enabled": true
+  },
+  "330357": {
+    "OriginalText": "バルドル・アーム破",
+    "Text": "Baldur Arms (Damaged)",
+    "Enabled": true
+  },
+  "330358": {
+    "OriginalText": "ローズ・アーム破",
+    "Text": "Rose Arms (Damaged)",
+    "Enabled": true
+  },
+  "330359": {
+    "OriginalText": "ディール・アーム破",
+    "Text": "Deal Arms (Damaged)",
+    "Enabled": true
+  },
+  "330360": {
+    "OriginalText": "ファーネン・アーム破",
+    "Text": "Fanen Arms (Damaged)",
+    "Enabled": true
+  },
+  "330361": {
+    "OriginalText": "イオニア・アーム破",
+    "Text": "Ionia Arms (Damaged)",
+    "Enabled": true
+  },
+  "330362": {
+    "OriginalText": "ランクス・アーム",
+    "Text": "Ranks Arms",
+    "Enabled": true
+  },
+  "330363": {
+    "OriginalText": "イルシオン・アーム",
+    "Text": "Illusion Arms",
+    "Enabled": true
+  },
+  "330364": {
+    "OriginalText": "ワスプ・アーム破",
+    "Text": "Wasp Arms (Damaged)",
+    "Enabled": true
+  },
+  "330365": {
+    "OriginalText": "フリーゲン・アーム破",
+    "Text": "Fliegen Arms (Damaged)",
+    "Enabled": true
+  },
+  "330366": {
+    "OriginalText": "ラミア・アーム破",
+    "Text": "Ramia Arms (Damaged)",
+    "Enabled": true
+  },
+  "330367": {
+    "OriginalText": "グリース・アーム破",
+    "Text": "Griss Arms (Damaged)",
+    "Enabled": true
+  },
+  "330368": {
+    "OriginalText": "ケルビナ・アーム破",
+    "Text": "Cherubina Arms (Damaged)",
+    "Enabled": true
+  },
+  "330369": {
+    "OriginalText": "メディウム・アーム",
+    "Text": "Medium Arms",
+    "Enabled": true
+  },
+  "330370": {
+    "OriginalText": "ヘルマ・アーム破",
+    "Text": "Helma Arms (Damaged)",
+    "Enabled": true
+  },
+  "330371": {
+    "OriginalText": "ゴルドファム・アーム",
+    "Text": "Gold Fam Arms",
+    "Enabled": true
+  },
+  "330372": {
+    "OriginalText": "ガラテ・アーム",
+    "Text": "Garate Arms",
+    "Enabled": true
+  },
+  "330373": {
+    "OriginalText": "アルキ・アーム",
+    "Text": "Alki Arms",
+    "Enabled": true
+  },
+  "330374": {
+    "OriginalText": "ラビーソ・アーム",
+    "Text": "Rabiso Arms",
+    "Enabled": true
+  },
+  "330375": {
+    "OriginalText": "マーヴ・アーム",
+    "Text": "Marv Arms",
+    "Enabled": true
+  },
+  "330376": {
+    "OriginalText": "ノヴァファム・アーム",
+    "Text": "Nova Fam Arms",
+    "Enabled": true
+  },
+  "330377": {
+    "OriginalText": "ヒュペリオン・アーム",
+    "Text": "Hyperion Arms",
+    "Enabled": true
+  },
+  "330378": {
+    "OriginalText": "シャロン・アーム",
+    "Text": "Sharon Arms",
+    "Enabled": true
+  },
+  "330379": {
+    "OriginalText": "シャロン：リペア・アーム",
+    "Text": "Sharon: Repair Arms",
+    "Enabled": true
+  },
+  "330380": {
+    "OriginalText": "ランクス・アーム破",
+    "Text": "Ranks Arms (Damaged)",
+    "Enabled": true
+  },
+  "330381": {
+    "OriginalText": "メディウム・アーム破",
+    "Text": "Medium Arms (Damaged)",
+    "Enabled": true
+  },
+  "330382": {
+    "OriginalText": "イルシオン・アーム破",
+    "Text": "Illusion Arms (Damaged)",
+    "Enabled": true
+  },
+  "330383": {
+    "OriginalText": "ロニア・ボディ破",
+    "Text": "Ronia Body (Damaged)",
+    "Enabled": true
+  },
+  "330384": {
+    "OriginalText": "ディスタ・ボディ破",
+    "Text": "Dista Body (Damaged)",
+    "Enabled": true
+  },
+  "330385": {
+    "OriginalText": "ファウマ・ボディ破",
+    "Text": "Fauma Body (Damaged)",
+    "Enabled": true
+  },
+  "330386": {
+    "OriginalText": "アングリフ・ボディ破",
+    "Text": "Angriff Body (Damaged)",
+    "Enabled": true
+  },
+  "330387": {
+    "OriginalText": "コロッサス・ボディ",
+    "Text": "Colossus Body",
+    "Enabled": true
+  },
+  "330388": {
+    "OriginalText": "マギウス・ボディ破",
+    "Text": "Magius Body (Damaged)",
+    "Enabled": true
+  },
+  "330389": {
+    "OriginalText": "シェリフ・ボディ破",
+    "Text": "Sheriff Body (Damaged)",
+    "Enabled": true
+  },
+  "330390": {
+    "OriginalText": "バルドル・ボディ",
+    "Text": "Baldur Body",
+    "Enabled": true
+  },
+  "330391": {
+    "OriginalText": "ジョーカ・ボディ",
+    "Text": "Joker Body",
+    "Enabled": true
+  },
+  "330392": {
+    "OriginalText": "フィルフ・ボディ破",
+    "Text": "Filph Body (Damaged)",
+    "Enabled": true
+  },
+  "330393": {
+    "OriginalText": "ヒュリオン・ボディ破",
+    "Text": "Hyperion Body (Damaged)",
+    "Enabled": true
+  },
+  "330394": {
+    "OriginalText": "メルダー・ボディ破ＣＶ",
+    "Text": "Melder Body CV (Damaged)",
+    "Enabled": true
+  },
+  "330395": {
+    "OriginalText": "アラオ・ボディ破",
+    "Text": "Arao Body (Damaged)",
+    "Enabled": true
+  },
+  "330396": {
+    "OriginalText": "ゴルドオム・ボディ",
+    "Text": "Gold Om Body",
+    "Enabled": true
+  },
+  "330397": {
+    "OriginalText": "アグリ・ボディ",
+    "Text": "Agri Body",
+    "Enabled": true
+  },
+  "330398": {
+    "OriginalText": "ギオス・ボディ",
+    "Text": "Gios Body",
+    "Enabled": true
+  },
+  "330399": {
+    "OriginalText": "クリスト・ボディ",
+    "Text": "Crysto Body",
+    "Enabled": true
+  },
+  "330400": {
+    "OriginalText": "ノヴァオム・ボディ",
+    "Text": "Nova Om Body",
+    "Enabled": true
+  },
+  "330401": {
+    "OriginalText": "リヴェン・ボディ",
+    "Text": "Riven Body",
+    "Enabled": true
+  },
+  "330402": {
+    "OriginalText": "ジョーカ・ボディ破",
+    "Text": "Joker Body (Damaged)",
+    "Enabled": true
+  },
+  "330403": {
+    "OriginalText": "コロッサス・ボディ破",
+    "Text": "Colossus Body (Damaged)",
+    "Enabled": true
+  },
+  "330404": {
+    "OriginalText": "バルドル・ボディ破",
+    "Text": "Baldur Body (Damaged)",
+    "Enabled": true
+  },
+  "330405": {
+    "OriginalText": "ローズ・ボディ破",
+    "Text": "Rose Body (Damaged)",
+    "Enabled": true
+  },
+  "330406": {
+    "OriginalText": "ディール・ボディ破",
+    "Text": "Deal Body (Damaged)",
+    "Enabled": true
+  },
+  "330407": {
+    "OriginalText": "ファーネン・ボディ破",
+    "Text": "Fanen Body (Damaged)",
+    "Enabled": true
+  },
+  "330408": {
+    "OriginalText": "イオニア・ボディ破",
+    "Text": "Ionia Body (Damaged)",
+    "Enabled": true
+  },
+  "330409": {
+    "OriginalText": "ランクス・ボディ",
+    "Text": "Ranks Body",
+    "Enabled": true
+  },
+  "330410": {
+    "OriginalText": "イルシオン・ボディ",
+    "Text": "Illusion Body",
+    "Enabled": true
+  },
+  "330411": {
+    "OriginalText": "ワスプ・ボディ破",
+    "Text": "Wasp Body (Damaged)",
+    "Enabled": true
+  },
+  "330412": {
+    "OriginalText": "フリーゲン・ボディ破",
+    "Text": "Fliegen Body (Damaged)",
+    "Enabled": true
+  },
+  "330413": {
+    "OriginalText": "ラミア・ボディ破",
+    "Text": "Ramia Body (Damaged)",
+    "Enabled": true
+  },
+  "330414": {
+    "OriginalText": "グリース・ボディ破",
+    "Text": "Griss Body (Damaged)",
+    "Enabled": true
+  },
+  "330415": {
+    "OriginalText": "ケルビナ・ボディ破",
+    "Text": "Cherubina Body (Damaged)",
+    "Enabled": true
+  },
+  "330416": {
+    "OriginalText": "メディウム・ボディ",
+    "Text": "Medium Body",
+    "Enabled": true
+  },
+  "330417": {
+    "OriginalText": "ヘルマ・ボディ破",
+    "Text": "Helma Body (Damaged)",
+    "Enabled": true
+  },
+  "330418": {
+    "OriginalText": "ゴルドファム・ボディ",
+    "Text": "Gold Fam Body",
+    "Enabled": true
+  },
+  "330419": {
+    "OriginalText": "ガラテ・ボディ",
+    "Text": "Garate Body",
+    "Enabled": true
+  },
+  "330420": {
+    "OriginalText": "アルキ・ボディ",
+    "Text": "Alki Body",
+    "Enabled": true
+  },
+  "330421": {
+    "OriginalText": "ラビーソ・ボディ",
+    "Text": "Rabiso Body",
+    "Enabled": true
+  },
+  "330422": {
+    "OriginalText": "マーヴ・ボディ",
+    "Text": "Marv Body",
+    "Enabled": true
+  },
+  "330423": {
+    "OriginalText": "ノヴァファム・ボディ",
+    "Text": "Nova Fam Body",
+    "Enabled": true
+  },
+  "330424": {
+    "OriginalText": "ヒュペリオン・ボディ",
+    "Text": "Hyperion Body",
+    "Enabled": true
+  },
+  "330425": {
+    "OriginalText": "シャロン・ボディ",
+    "Text": "Sharon Body",
+    "Enabled": true
+  },
+  "330426": {
+    "OriginalText": "シャロン：リペア・ボディ",
+    "Text": "Sharon: Repair Body",
+    "Enabled": true
+  },
+  "330427": {
+    "OriginalText": "ランクス・ボディ破",
+    "Text": "Ranks Body (Damaged)",
+    "Enabled": true
+  },
+  "330428": {
+    "OriginalText": "メディウム・ボディ破",
+    "Text": "Medium Body (Damaged)",
+    "Enabled": true
+  },
+  "330429": {
+    "OriginalText": "イルシオン・ボディ破",
+    "Text": "Illusion Body (Damaged)",
+    "Enabled": true
+  },
+  "330430": {
+    "OriginalText": "ロニア・レッグ破",
+    "Text": "Ronia Legs (Damaged)",
+    "Enabled": true
+  },
+  "330431": {
+    "OriginalText": "ディスタ・レッグ破",
+    "Text": "Dista Legs (Damaged)",
+    "Enabled": true
+  },
+  "330432": {
+    "OriginalText": "ファウマ・レッグ破",
+    "Text": "Fauma Legs (Damaged)",
+    "Enabled": true
+  },
+  "330433": {
+    "OriginalText": "アングリフ・レッグ破",
+    "Text": "Angriff Legs (Damaged)",
+    "Enabled": true
+  },
+  "330434": {
+    "OriginalText": "コロッサス・レッグ",
+    "Text": "Colossus Legs",
+    "Enabled": true
+  },
+  "330435": {
+    "OriginalText": "マギウス・レッグ破",
+    "Text": "Magius Legs (Damaged)",
+    "Enabled": true
+  },
+  "330436": {
+    "OriginalText": "シェリフ・レッグ破",
+    "Text": "Sheriff Legs (Damaged)",
+    "Enabled": true
+  },
+  "330437": {
+    "OriginalText": "バルドル・レッグ",
+    "Text": "Baldur Legs",
+    "Enabled": true
+  },
+  "330438": {
+    "OriginalText": "ジョーカ・レッグ",
+    "Text": "Joker Legs",
+    "Enabled": true
+  },
+  "330439": {
+    "OriginalText": "フィルフ・レッグ破",
+    "Text": "Filph Legs (Damaged)",
+    "Enabled": true
+  },
+  "330440": {
+    "OriginalText": "ヒュリオン・レッグ破",
+    "Text": "Hyperion Legs (Damaged)",
+    "Enabled": true
+  },
+  "330441": {
+    "OriginalText": "メルダー・レッグ破ＣＶ",
+    "Text": "Melder Legs CV (Damaged)",
+    "Enabled": true
+  },
+  "330442": {
+    "OriginalText": "アラオ・レッグ破",
+    "Text": "Arao Legs (Damaged)",
+    "Enabled": true
+  },
+  "330443": {
+    "OriginalText": "ゴルドオム・レッグ",
+    "Text": "Gold Om Leegs",
+    "Enabled": true
+  },
+  "330444": {
+    "OriginalText": "アグリ・レッグ",
+    "Text": "Aguri Legs",
+    "Enabled": true
+  },
+  "330445": {
+    "OriginalText": "ギオス・レッグ",
+    "Text": "Gios Legs",
+    "Enabled": true
+  },
+  "330446": {
+    "OriginalText": "クリスト・レッグ",
+    "Text": "Crysto Legs",
+    "Enabled": true
+  },
+  "330447": {
+    "OriginalText": "ノヴァオム・レッグ",
+    "Text": "Nova Om Legs",
+    "Enabled": true
+  },
+  "330448": {
+    "OriginalText": "リヴェン・レッグ",
+    "Text": "Riven Legs",
+    "Enabled": true
+  },
+  "330449": {
+    "OriginalText": "ジョーカ・レッグ破",
+    "Text": "Joker Legs (Damaged)",
+    "Enabled": true
+  },
+  "330450": {
+    "OriginalText": "コロッサス・レッグ破",
+    "Text": "Colossus Legs (Damaged)",
+    "Enabled": true
+  },
+  "330451": {
+    "OriginalText": "バルドル・レッグ破",
+    "Text": "Baldur Legs (Damaged)",
+    "Enabled": true
+  },
+  "330452": {
+    "OriginalText": "ローズ・レッグ破",
+    "Text": "Rose Legs (Damaged)",
+    "Enabled": true
+  },
+  "330453": {
+    "OriginalText": "ディール・レッグ破",
+    "Text": "Deal Legs (Damaged)",
+    "Enabled": true
+  },
+  "330454": {
+    "OriginalText": "ファーネン・レッグ破",
+    "Text": "Fanen Legs (Damaged)",
+    "Enabled": true
+  },
+  "330455": {
+    "OriginalText": "イオニア・レッグ破",
+    "Text": "Ionia Legs (Damaged)",
+    "Enabled": true
+  },
+  "330456": {
+    "OriginalText": "ランクス・レッグ",
+    "Text": "Ranks Legs",
+    "Enabled": true
+  },
+  "330457": {
+    "OriginalText": "イルシオン・レッグ",
+    "Text": "Illusion Legs",
+    "Enabled": true
+  },
+  "330458": {
+    "OriginalText": "ワスプ・レッグ破",
+    "Text": "Wasp Legs (Damaged)",
+    "Enabled": true
+  },
+  "330459": {
+    "OriginalText": "フリーゲン・レッグ破",
+    "Text": "Fliegen Legs (Damaged)",
+    "Enabled": true
+  },
+  "330460": {
+    "OriginalText": "ラミア・レッグ破",
+    "Text": "Ramia Legs (Damaged)",
+    "Enabled": true
+  },
+  "330461": {
+    "OriginalText": "グリース・レッグ破",
+    "Text": "Griss Legs (Damaged)",
+    "Enabled": true
+  },
+  "330462": {
+    "OriginalText": "ケルビナ・レッグ破",
+    "Text": "Cherubina Legs (Damaged)",
+    "Enabled": true
+  },
+  "330463": {
+    "OriginalText": "メディウム・レッグ",
+    "Text": "Medium Legs",
+    "Enabled": true
+  },
+  "330464": {
+    "OriginalText": "ヘルマ・レッグ破",
+    "Text": "Helma Legs (Damaged)",
+    "Enabled": true
+  },
+  "330465": {
+    "OriginalText": "ゴルドファム・レッグ",
+    "Text": "Gold Fam Legs",
+    "Enabled": true
+  },
+  "330466": {
+    "OriginalText": "ガラテ・レッグ",
+    "Text": "Garate Legs",
+    "Enabled": true
+  },
+  "330467": {
+    "OriginalText": "アルキ・レッグ",
+    "Text": "Alki Legs",
+    "Enabled": true
+  },
+  "330468": {
+    "OriginalText": "ラビーソ・レッグ",
+    "Text": "Rabeeso Legs",
+    "Enabled": true
+  },
+  "330469": {
+    "OriginalText": "マーヴ・レッグ",
+    "Text": "Marv Legs",
+    "Enabled": true
+  },
+  "330470": {
+    "OriginalText": "ノヴァファム・レッグ",
+    "Text": "Nova Fam Legs",
+    "Enabled": true
+  },
+  "330471": {
+    "OriginalText": "ヒュペリオン・レッグ",
+    "Text": "Hyperion Legs",
+    "Enabled": true
+  },
+  "330472": {
+    "OriginalText": "シャロン・レッグ",
+    "Text": "Sharon Legs",
+    "Enabled": true
+  },
+  "330473": {
+    "OriginalText": "シャロン：リペア・レッグ",
+    "Text": "Sharon: Repair Legs",
+    "Enabled": true
+  },
+  "330474": {
+    "OriginalText": "ランクス・レッグ破",
+    "Text": "Ranks Legs (Damaged)",
+    "Enabled": true
+  },
+  "330475": {
+    "OriginalText": "メディウム・レッグ破",
+    "Text": "Medium Legs (Damaged)",
+    "Enabled": true
+  },
+  "330476": {
+    "OriginalText": "イルシオン・レッグ破",
+    "Text": "Illusion Legs (Damaged)",
+    "Enabled": true
+  },
+  "330477": {
+    "OriginalText": "ヴィテスシュタルクW",
+    "Text": "Vitesse Stark W",
+    "Enabled": true
+  },
+  "330478": {
+    "OriginalText": "グラスフォーアネームG",
+    "Text": "Glas Vornehm G",
+    "Enabled": true
+  },
+  "330479": {
+    "OriginalText": "ダイヤモンドネイヴＫ",
+    "Text": "Diamond Knave K",
+    "Enabled": true
+  },
+  "330480": {
+    "OriginalText": "ダイヤモンドネイヴＷ",
+    "Text": "Diamond Knave W",
+    "Enabled": true
+  },
+  "330481": {
+    "OriginalText": "ダイヤモンドネイヴＲ",
+    "Text": "Diamond Knave R",
+    "Enabled": true
+  },
+  "330482": {
+    "OriginalText": "ダイヤモンドネイヴＹ",
+    "Text": "Diamond Knave Y",
+    "Enabled": true
+  },
+  "330483": {
+    "OriginalText": "ダイヤモンドネイヴＢ",
+    "Text": "Diamond Knave B",
+    "Enabled": true
+  },
+  "330484": {
+    "OriginalText": "ダイヤモンドクイーンＫ",
+    "Text": "Diamond Queen K",
+    "Enabled": true
+  },
+  "330485": {
+    "OriginalText": "ダイヤモンドクイーンＢ",
+    "Text": "Diamond Queen B",
+    "Enabled": true
+  },
+  "330486": {
+    "OriginalText": "ダイヤモンドクイーンＲ",
+    "Text": "Diamond Queen R",
+    "Enabled": true
+  },
+  "330487": {
+    "OriginalText": "ダイヤモンドクイーンＹ",
+    "Text": "Diamond Queen Y",
+    "Enabled": true
+  },
+  "330488": {
+    "OriginalText": "ダイヤモンドクイーンＷ",
+    "Text": "Diamond Queen W",
+    "Enabled": true
+  },
+  "330489": {
+    "OriginalText": "ヴィテスシュタルクＷ２",
+    "Text": "Vitesse Stark W2",
+    "Enabled": true
+  },
+  "330490": {
+    "OriginalText": "グラスフォーアネームＧ２",
+    "Text": "Glas Vornehm G2",
+    "Enabled": true
+  },
+  "330500": {
+    "OriginalText": "ヴィテスシュタルクＷ",
+    "Text": "Vitesse Stark W",
+    "Enabled": true
+  },
+  "330501": {
+    "OriginalText": "グラスフォーアネームＧ",
+    "Text": "Glas Vornehm G",
+    "Enabled": true
+  },
+  "330502": {
+    "OriginalText": "ＳＲＦアーマー",
+    "Text": "SRF Armor",
+    "Enabled": true
+  },
+  "330503": {
+    "OriginalText": "ＳＲＦプロテクター",
+    "Text": "SRF Protector",
+    "Enabled": true
+  },
+  "330504": {
+    "OriginalText": "ヴァルキリーガーブ",
+    "Text": "Valkyrie Garb",
+    "Enabled": true
+  },
+  "330505": {
+    "OriginalText": "ヴァシュロンジャケット",
+    "Text": "Vashyron Jacket",
+    "Enabled": true
+  },
+  "330506": {
+    "OriginalText": "ゼファージャケット",
+    "Text": "Zephyr Jacket",
+    "Enabled": true
+  },
+  "330507": {
+    "OriginalText": "リーンベルコート",
+    "Text": "Reanbell Coat",
+    "Enabled": true
+  },
+  "330508": {
+    "OriginalText": "ヴァルキュリア・ドレス",
+    "Text": "Valkyria Dress",
+    "Enabled": true
+  },
+  "330509": {
+    "OriginalText": "ダイヤモンドネイヴＫ",
+    "Text": "Diamond Knave K",
+    "Enabled": true
+  },
+  "330510": {
+    "OriginalText": "ダイヤモンドネイヴＷ",
+    "Text": "Diamond Knave W",
+    "Enabled": true
+  },
+  "330511": {
+    "OriginalText": "ダイヤモンドクイーンＫ",
+    "Text": "Diamond Queen K",
+    "Enabled": true
+  },
+  "330512": {
+    "OriginalText": "ダイヤモンドクイーンＷ",
+    "Text": "Diamond Queen W",
+    "Enabled": true
+  },
+  "330513": {
+    "OriginalText": "ダイヤモンドネイヴＲ",
+    "Text": "Diamond Knave R",
+    "Enabled": true
+  },
+  "330514": {
+    "OriginalText": "ダイヤモンドネイヴＢ",
+    "Text": "Diamond Knave B",
+    "Enabled": true
+  },
+  "330515": {
+    "OriginalText": "ダイヤモンドクイーンＢ",
+    "Text": "Diamond Queen B",
+    "Enabled": true
+  },
+  "330516": {
+    "OriginalText": "ダイヤモンドクイーンＲ",
+    "Text": "Diamond Queen R",
+    "Enabled": true
+  },
+  "340000": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "340001": {
+    "OriginalText": "防具名ダミー1",
+    "Text": "Armor Name Dummy 1",
+    "Enabled": true
+  },
+  "340002": {
+    "OriginalText": "アークスで伝着を推均される標準下着。\nむれにくい速渋性の合成素村を使用し、\n伸温性・耐久性に優れ保極効果も高い。",
+    "Text": "Standard ARKS-recommended underwear.\nUses breathable quick-dry synthetic material,\nwith good stretch, durability and insulation.",
+    "Enabled": true
+  },
+  "340003": {
+    "OriginalText": "戦闘用に作られたアークスの服伝。\n衝撃吸収用のアブソーバーが各所に\n取り付けられており、安定性が高い。",
+    "Text": "ARKS combat clothing.\nShock absorbers are installed throughout,\ngiving it high stability.",
+    "Enabled": true
+  },
+  "340004": {
+    "OriginalText": "戦闘用に作られたアークスの服伝。\n衝撃吸収用のアブソーバーが各所に\n取り付けられており、安定性が高い。",
+    "Text": "ARKS combat clothing.\nShock absorbers are installed throughout,\ngiving it high stability.",
+    "Enabled": true
+  },
+  "340005": {
+    "OriginalText": "戦闘用に作られたアークスの服伝。\n衝撃吸収用のアブソーバーが各所に\n取り付けられており、安定性が高い。",
+    "Text": "ARKS combat clothing.\nShock absorbers are installed throughout,\ngiving it high stability.",
+    "Enabled": true
+  },
+  "340006": {
+    "OriginalText": "戦闘用に作られたアークスの服伝。\n衝撃吸収用のアブソーバーが各所に\n取り付けられており、安定性が高い。",
+    "Text": "ARKS combat clothing.\nShock absorbers are installed throughout,\ngiving it high stability.",
+    "Enabled": true
+  },
+  "340007": {
+    "OriginalText": "試験的に作られたアークス用の戦闘服。\n露出をできるだけ抑え、かつ外気との\n接触を遮断するよう考えられている。",
+    "Text": "Experimental ARKS battle clothing.\nDesigned to maximise coverage while and\nblock contact with the outside air.",
+    "Enabled": true
+  },
+  "340008": {
+    "OriginalText": "試験的に作られたアークス用の戦闘服。\n露出をできるだけ抑え、かつ外気との\n接触を遮断するよう考えられている。",
+    "Text": "Experimental ARKS battle clothing.\nDesigned to maximise coverage while and\nblock contact with the outside air.",
+    "Enabled": true
+  },
+  "340009": {
+    "OriginalText": "試験的に作られたアークス用の戦闘服。\n露出をできるだけ抑え、かつ外気との\n接触を遮断するよう考えられている。",
+    "Text": "Experimental ARKS battle clothing.\nDesigned to maximise coverage while and\nblock contact with the outside air.",
+    "Enabled": true
+  },
+  "340010": {
+    "OriginalText": "試験的に作られたアークス用の戦闘服。\n露出をできるだけ抑え、かつ外気との\n接触を遮断するよう考えられている。",
+    "Text": "Experimental ARKS battle clothing.\nDesigned to maximise coverage while and\nblock contact with the outside air.",
+    "Enabled": true
+  },
+  "340011": {
+    "OriginalText": "薄手の生地を用い、舞わせることで\n外気と最適に順応し、あらゆる環境下で\n能力を後押しすることを目的とした服。",
+    "Text": "Light fabric moves with the air,\nadapting well to the environment\nand supporting performance anywhere.",
+    "Enabled": true
+  },
+  "340012": {
+    "OriginalText": "薄手の生地を用い、舞わせることで\n外気と最適に順応し、あらゆる環境下で\n能力を後押しすることを目的とした服。",
+    "Text": "Light fabric moves with the air,\nadapting well to the environment\nand supporting performance anywhere.",
+    "Enabled": true
+  },
+  "340013": {
+    "OriginalText": "薄手の生地を用い、舞わせることで\n外気と最適に順応し、あらゆる環境下で\n能力を後押しすることを目的とした服。",
+    "Text": "Light fabric moves with the air,\nadapting well to the environment\nand supporting performance anywhere.",
+    "Enabled": true
+  },
+  "340014": {
+    "OriginalText": "薄手の生地を用い、舞わせることで\n外気と最適に順応し、あらゆる環境下で\n能力を後押しすることを目的とした服。",
+    "Text": "Light fabric moves with the air,\nadapting well to the environment\nand supporting performance anywhere.",
+    "Enabled": true
+  },
+  "340015": {
+    "OriginalText": "アークス用戦闘服。ハンタークラスの\n初期支給品で、動きやすさを重視した\n軽伝の服となっている。",
+    "Text": "An ARKS combat suit. Light clothing\nthat emphasises mobility, supplied to\nnew Hunter-class ARKS.",
+    "Enabled": true
+  },
+  "340016": {
+    "OriginalText": "アークス用戦闘服。ハンタークラスの\n初期支給品で、動きやすさを重視した\n軽伝の服となっている。",
+    "Text": "An ARKS combat suit. Light clothing\nthat emphasises mobility, supplied to\nnew Hunter-class ARKS.",
+    "Enabled": true
+  },
+  "340017": {
+    "OriginalText": "アークス用戦闘服。ハンタークラスの\n初期支給品で、動きやすさを重視した\n軽伝の服となっている。",
+    "Text": "An ARKS combat suit. Light clothing\nthat emphasises mobility, supplied to\nnew Hunter-class ARKS.",
+    "Enabled": true
+  },
+  "340018": {
+    "OriginalText": "アークス用戦闘服。ハンタークラスの\n初期支給品で、動きやすさを重視した\n軽伝の服となっている。",
+    "Text": "An ARKS combat suit. Light clothing\nthat emphasises mobility, supplied to\nnew Hunter-class ARKS.",
+    "Enabled": true
+  },
+  "340019": {
+    "OriginalText": "アークス用戦闘服。レンジャークラスの\n初期支給品で、射撃補助に重点を置いた\n合理的な設計がされている。",
+    "Text": "An ARKS combat suit. Designed with\na focus on aim-assistance, and\nsupplied to new Ranger-class ARKS.",
+    "Enabled": true
+  },
+  "340020": {
+    "OriginalText": "アークス用戦闘服。レンジャークラスの\n初期支給品で、射撃補助に重点を置いた\n合理的な設計がされている。",
+    "Text": "An ARKS combat suit. Designed with\na focus on aim-assistance, and\nsupplied to new Ranger-class ARKS.",
+    "Enabled": true
+  },
+  "340021": {
+    "OriginalText": "アークス用戦闘服。レンジャークラスの\n初期支給品で、射撃補助に重点を置いた\n合理的な設計がされている。",
+    "Text": "An ARKS combat suit. Designed with\na focus on aim-assistance, and\nsupplied to new Ranger-class ARKS.",
+    "Enabled": true
+  },
+  "340022": {
+    "OriginalText": "アークス用戦闘服。レンジャークラスの\n初期支給品で、射撃補助に重点を置いた\n合理的な設計がされている。",
+    "Text": "An ARKS combat suit. Designed with\na focus on aim-assistance, and\nsupplied to new Ranger-class ARKS.",
+    "Enabled": true
+  },
+  "340023": {
+    "OriginalText": "軽量化をテーマに作られた服伝。\n開放感のある作りをしており\n若年層を中心に人気を集めている。",
+    "Text": "Clothing designed around low weight.\nIts open design is popular,\nespecially with younger people.",
+    "Enabled": true
+  },
+  "340024": {
+    "OriginalText": "軽量化をテーマに作られた服伝。\n開放感のある作りをしており\n若年層を中心に人気を集めている。",
+    "Text": "Clothing designed around low weight.\nIts open design is popular,\nespecially with younger people.",
+    "Enabled": true
+  },
+  "340025": {
+    "OriginalText": "軽量化をテーマに作られた服伝。\n開放感のある作りをしており\n若年層を中心に人気を集めている。",
+    "Text": "Clothing designed around low weight.\nIts open design is popular,\nespecially with younger people.",
+    "Enabled": true
+  },
+  "340026": {
+    "OriginalText": "軽量化をテーマに作られた服伝。\n開放感のある作りをしており\n若年層を中心に人気を集めている。",
+    "Text": "Clothing designed around low weight.\nIts open design is popular,\nespecially with younger people.",
+    "Enabled": true
+  },
+  "340027": {
+    "OriginalText": "アークス用戦闘服。フォースクラスの\n初期支給品で、テクニックの行使に\n最適なデザイン性が追求されている。",
+    "Text": "An ARKS combat suit. Made to be\nconducive to Photon excitation, and\nsupplied to new Force-class ARKS.",
+    "Enabled": true
+  },
+  "340028": {
+    "OriginalText": "アークス用戦闘服。フォースクラスの\n初期支給品で、テクニックの行使に\n最適なデザイン性が追求されている。",
+    "Text": "An ARKS combat suit. Made to be\nconducive to Photon excitation, and\nsupplied to new Force-class ARKS.",
+    "Enabled": true
+  },
+  "340029": {
+    "OriginalText": "アークス用戦闘服。フォースクラスの\n初期支給品で、テクニックの行使に\n最適なデザイン性が追求されている。",
+    "Text": "An ARKS combat suit. Made to be\nconducive to Photon excitation, and\nsupplied to new Force-class ARKS.",
+    "Enabled": true
+  },
+  "340030": {
+    "OriginalText": "アークス用戦闘服。フォースクラスの\n初期支給品で、テクニックの行使に\n最適なデザイン性が追求されている。",
+    "Text": "An ARKS combat suit. Made to be\nconducive to Photon excitation, and\nsupplied to new Force-class ARKS.",
+    "Enabled": true
+  },
+  "340031": {
+    "OriginalText": "アークス用戦闘服。周辺状況把握のため\n外気を体感できるよう、可能な限り\n肌を露出させつつ、要所を固めた良品。",
+    "Text": "ARKS combat wear exposing as much skin\nas possible to sense outside conditions,\nwhile protecting key areas.",
+    "Enabled": true
+  },
+  "340032": {
+    "OriginalText": "アークス用戦闘服。周辺状況把握のため\n外気を体感できるよう、可能な限り\n肌を露出させつつ、要所を固めた良品。",
+    "Text": "ARKS combat wear exposing as much skin\nas possible to sense outside conditions,\nwhile protecting key areas.",
+    "Enabled": true
+  },
+  "340033": {
+    "OriginalText": "アークス用戦闘服。周辺状況把握のため\n外気を体感できるよう、可能な限り\n肌を露出させつつ、要所を固めた良品。",
+    "Text": "ARKS combat wear exposing as much skin\nas possible to sense outside conditions,\nwhile protecting key areas.",
+    "Enabled": true
+  },
+  "340034": {
+    "OriginalText": "アークス用戦闘服。周辺状況把握のため\n外気を体感できるよう、可能な限り\n肌を露出させつつ、要所を固めた良品。",
+    "Text": "ARKS combat wear exposing as much skin\nas possible to sense outside conditions,\nwhile protecting key areas.",
+    "Enabled": true
+  },
+  "340035": {
+    "OriginalText": "アークス用戦闘服。オシャレさと実用性\nそして遊びもふんだんに取り入れられた\nトリッキーな服伝で愛用者も多い。",
+    "Text": "ARKS combat wear mixing style, practicality\nand plenty of playful details.\nA tricky but popular outfit.",
+    "Enabled": true
+  },
+  "340036": {
+    "OriginalText": "アークス用戦闘服。オシャレさと実用性\nそして遊びもふんだんに取り入れられた\nトリッキーな服伝で愛用者も多い。",
+    "Text": "ARKS combat wear mixing style, practicality\nand plenty of playful details.\nA tricky but popular outfit.",
+    "Enabled": true
+  },
+  "340037": {
+    "OriginalText": "アークス用戦闘服。オシャレさと実用性\nそして遊びもふんだんに取り入れられた\nトリッキーな服伝で愛用者も多い。",
+    "Text": "ARKS combat wear mixing style, practicality\nand plenty of playful details.\nA tricky but popular outfit.",
+    "Enabled": true
+  },
+  "340038": {
+    "OriginalText": "アークス用戦闘服。オシャレさと実用性\nそして遊びもふんだんに取り入れられた\nトリッキーな服伝で愛用者も多い。",
+    "Text": "ARKS combat wear mixing style, practicality\nand plenty of playful details.\nA tricky but popular outfit.",
+    "Enabled": true
+  },
+  "340039": {
+    "OriginalText": "伝着時の一体感に重きをおいた服伝。\n全体的にゆったりとした見た目ながら\n邪魔にならず非常に動きやすいと好評。",
+    "Text": "Clothing focused on feeling unified when worn.\nIt looks loose overall, but stays out of the way\nand is praised for easy movement.",
+    "Enabled": true
+  },
+  "340040": {
+    "OriginalText": "伝着時の一体感に重きをおいた服伝。\n全体的にゆったりとした見た目ながら\n邪魔にならず非常に動きやすいと好評。",
+    "Text": "Clothing focused on feeling unified when worn.\nIt looks loose overall, but stays out of the way\nand is praised for easy movement.",
+    "Enabled": true
+  },
+  "340041": {
+    "OriginalText": "伝着時の一体感に重きをおいた服伝。\n全体的にゆったりとした見た目ながら\n邪魔にならず非常に動きやすいと好評。",
+    "Text": "Clothing focused on feeling unified when worn.\nIt looks loose overall, but stays out of the way\nand is praised for easy movement.",
+    "Enabled": true
+  },
+  "340042": {
+    "OriginalText": "伝着時の一体感に重きをおいた服伝。\n全体的にゆったりとした見た目ながら\n邪魔にならず非常に動きやすいと好評。",
+    "Text": "Clothing focused on feeling unified when worn.\nIt looks loose overall, but stays out of the way\nand is praised for easy movement.",
+    "Enabled": true
+  },
+  "340043": {
+    "OriginalText": "アークスシップ内に居住する\n一般市民向けの服伝。男性用。\nきわだった特微がないのが特微。",
+    "Text": "Clothing for ordinary civilians\nliving aboard ARKS Ships. Male version.\nIts lack of standout features is the feature.",
+    "Enabled": true
+  },
+  "340044": {
+    "OriginalText": "アークスシップ内に居住する\n一般市民向けの服伝。男性用。\nきわだった特微がないのが特微。",
+    "Text": "Clothing for ordinary civilians\nliving aboard ARKS Ships. Male version.\nIts lack of standout features is the feature.",
+    "Enabled": true
+  },
+  "340045": {
+    "OriginalText": "アークスシップ内に居住する\n一般市民向けの服伝。男性用。\nきわだった特微がないのが特微。",
+    "Text": "Clothing for ordinary civilians\nliving aboard ARKS Ships. Male version.\nIts lack of standout features is the feature.",
+    "Enabled": true
+  },
+  "340046": {
+    "OriginalText": "アークスシップ内に居住する\n一般市民向けの服伝。男性用。\nきわだった特微がないのが特微。",
+    "Text": "Clothing for ordinary civilians\nliving aboard ARKS Ships. Male version.\nIts lack of standout features is the feature.",
+    "Enabled": true
+  },
+  "340047": {
+    "OriginalText": "アークス用戦闘服。レンジャー用に\nデザインされ、視線や視界の阻害を\n抑えつつ、隠密性を高めてある。",
+    "Text": "ARKS combat wear designed for Rangers.\nIt minimizes visual obstruction\nwhile improving stealth.",
+    "Enabled": true
+  },
+  "340048": {
+    "OriginalText": "アークス用戦闘服。レンジャー用に\nデザインされ、視線や視界の阻害を\n抑えつつ、隠密性を高めてある。",
+    "Text": "ARKS combat wear designed for Rangers.\nIt minimizes visual obstruction\nwhile improving stealth.",
+    "Enabled": true
+  },
+  "340049": {
+    "OriginalText": "アークス用戦闘服。レンジャー用に\nデザインされ、視線や視界の阻害を\n抑えつつ、隠密性を高めてある。",
+    "Text": "ARKS combat wear designed for Rangers.\nIt minimizes visual obstruction\nwhile improving stealth.",
+    "Enabled": true
+  },
+  "340050": {
+    "OriginalText": "アークス用戦闘服。レンジャー用に\nデザインされ、視線や視界の阻害を\n抑えつつ、隠密性を高めてある。",
+    "Text": "ARKS combat wear designed for Rangers.\nIt minimizes visual obstruction\nwhile improving stealth.",
+    "Enabled": true
+  },
+  "340051": {
+    "OriginalText": "アークスのナビゲーターを務める\nクルーが着用を義務づけられている服伝。\n熟練の技術を要するエリート。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Required clothing for ARKS navigators.\nWorn by crew serving as guides.\nA uniform for skilled elite personnel.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340052": {
+    "OriginalText": "アークスのナビゲーターを務める\nクルーが着用を義務づけられている服伝。\n熟練の技術を要するエリート。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Required clothing for ARKS navigators.\nWorn by crew serving as guides.\nA uniform for skilled elite personnel.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340053": {
+    "OriginalText": "アークスのナビゲーターを務める\nクルーが着用を義務づけられている服伝。\n熟練の技術を要するエリート。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Required clothing for ARKS navigators.\nWorn by crew serving as guides.\nA uniform for skilled elite personnel.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340054": {
+    "OriginalText": "アークスのナビゲーターを務める\nクルーが着用を義務づけられている服伝。\n熟練の技術を要するエリート。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Required clothing for ARKS navigators.\nWorn by crew serving as guides.\nA uniform for skilled elite personnel.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340055": {
+    "OriginalText": "アークス研修生のために制定された服。\n公的な奨事などを行う際に着用される\n礼儀と礼節を重んじる服伝。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Uniform established for ARKS trainees.\nWorn for official ceremonies and events,\nemphasizing manners and formality.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340056": {
+    "OriginalText": "アークス研修生のために制定された服。\n公的な奨事などを行う際に着用される\n礼儀と礼節を重んじる服伝。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Uniform established for ARKS trainees.\nWorn for official ceremonies and events,\nemphasizing manners and formality.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340057": {
+    "OriginalText": "アークス研修生のために制定された服。\n公的な奨事などを行う際に着用される\n礼儀と礼節を重んじる服伝。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Uniform established for ARKS trainees.\nWorn for official ceremonies and events,\nemphasizing manners and formality.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340058": {
+    "OriginalText": "アークス研修生のために制定された服。\n公的な奨事などを行う際に着用される\n礼儀と礼節を重んじる服伝。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Uniform established for ARKS trainees.\nWorn for official ceremonies and events,\nemphasizing manners and formality.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340059": {
+    "OriginalText": "異質なほどに尖った雰囲気を持つ服伝。\n服の一部などが硬質化しており\n相手にえもいわれぬ威圧感を与える。",
+    "Text": "Clothing with an unusually sharp presence.\nParts of it are hardened, giving opponents\nan indescribable sense of pressure.",
+    "Enabled": true
+  },
+  "340060": {
+    "OriginalText": "異質なほどに尖った雰囲気を持つ服伝。\n服の一部などが硬質化しており\n相手にえもいわれぬ威圧感を与える。",
+    "Text": "Clothing with an unusually sharp presence.\nParts of it are hardened, giving opponents\nan indescribable sense of pressure.",
+    "Enabled": true
+  },
+  "340061": {
+    "OriginalText": "異質なほどに尖った雰囲気を持つ服伝。\n服の一部などが硬質化しており\n相手にえもいわれぬ威圧感を与える。",
+    "Text": "Clothing with an unusually sharp presence.\nParts of it are hardened, giving opponents\nan indescribable sense of pressure.",
+    "Enabled": true
+  },
+  "340062": {
+    "OriginalText": "異質なほどに尖った雰囲気を持つ服伝。\n服の一部などが硬質化しており\n相手にえもいわれぬ威圧感を与える。",
+    "Text": "Clothing with an unusually sharp presence.\nParts of it are hardened, giving opponents\nan indescribable sense of pressure.",
+    "Enabled": true
+  },
+  "340063": {
+    "OriginalText": "消音性と隠密性に重きをおいた戦闘服。\nあらゆる環境下で気配を消し、\n周囲に溶け込むことを目的としている。",
+    "Text": "Combat wear focused on silence and stealth.\nDesigned to erase your presence\nand blend into any environment.",
+    "Enabled": true
+  },
+  "340064": {
+    "OriginalText": "消音性と隠密性に重きをおいた戦闘服。\nあらゆる環境下で気配を消し、\n周囲に溶け込むことを目的としている。",
+    "Text": "Combat wear focused on silence and stealth.\nDesigned to erase your presence\nand blend into any environment.",
+    "Enabled": true
+  },
+  "340065": {
+    "OriginalText": "消音性と隠密性に重きをおいた戦闘服。\nあらゆる環境下で気配を消し、\n周囲に溶け込むことを目的としている。",
+    "Text": "Combat wear focused on silence and stealth.\nDesigned to erase your presence\nand blend into any environment.",
+    "Enabled": true
+  },
+  "340066": {
+    "OriginalText": "消音性と隠密性に重きをおいた戦闘服。\nあらゆる環境下で気配を消し、\n周囲に溶け込むことを目的としている。",
+    "Text": "Combat wear focused on silence and stealth.\nDesigned to erase your presence\nand blend into any environment.",
+    "Enabled": true
+  },
+  "340067": {
+    "OriginalText": "寒氷地戦用に作られたアークス用の\n戦闘服。防寒と耐久性に優れながら\n動きやすくまとめられた服。",
+    "Text": "ARKS combat wear for frozen regions.\nWarm and durable while still\nbeing easy to move in.",
+    "Enabled": true
+  },
+  "340068": {
+    "OriginalText": "寒氷地戦用に作られたアークス用の\n戦闘服。防寒と耐久性に優れながら\n動きやすくまとめられた服。",
+    "Text": "ARKS combat wear for frozen regions.\nWarm and durable while still\nbeing easy to move in.",
+    "Enabled": true
+  },
+  "340069": {
+    "OriginalText": "寒氷地戦用に作られたアークス用の\n戦闘服。防寒と耐久性に優れながら\n動きやすくまとめられた服。",
+    "Text": "ARKS combat wear for frozen regions.\nWarm and durable while still\nbeing easy to move in.",
+    "Enabled": true
+  },
+  "340070": {
+    "OriginalText": "寒氷地戦用に作られたアークス用の\n戦闘服。防寒と耐久性に優れながら\n動きやすくまとめられた服。",
+    "Text": "ARKS combat wear for frozen regions.\nWarm and durable while still\nbeing easy to move in.",
+    "Enabled": true
+  },
+  "340071": {
+    "OriginalText": "軽量化に特化したアークス用戦闘服。\n用いられてる素村の一つ一つが軽く\n動きやすさが最大の特微。",
+    "Text": "ARKS combat wear specialized for low weight.\nEvery material is light,\nmaking mobility its strongest feature.",
+    "Enabled": true
+  },
+  "340072": {
+    "OriginalText": "軽量化に特化したアークス用戦闘服。\n用いられてる素村の一つ一つが軽く\n動きやすさが最大の特微。",
+    "Text": "ARKS combat wear specialized for low weight.\nEvery material is light,\nmaking mobility its strongest feature.",
+    "Enabled": true
+  },
+  "340073": {
+    "OriginalText": "軽量化に特化したアークス用戦闘服。\n用いられてる素村の一つ一つが軽く\n動きやすさが最大の特微。",
+    "Text": "ARKS combat wear specialized for low weight.\nEvery material is light,\nmaking mobility its strongest feature.",
+    "Enabled": true
+  },
+  "340074": {
+    "OriginalText": "軽量化に特化したアークス用戦闘服。\n用いられてる素村の一つ一つが軽く\n動きやすさが最大の特微。",
+    "Text": "ARKS combat wear specialized for low weight.\nEvery material is light,\nmaking mobility its strongest feature.",
+    "Enabled": true
+  },
+  "340075": {
+    "OriginalText": "過酷な局地戦用に作られた一種の\n防護服のようなアークスの服伝。\n外界の刺撃から完全に防護する。",
+    "Text": "ARKS clothing for harsh local warfare,\nalmost like protective gear.\nIt fully shields against outside hazards.",
+    "Enabled": true
+  },
+  "340076": {
+    "OriginalText": "過酷な局地戦用に作られた一種の\n防護服のようなアークスの服伝。\n外界の刺撃から完全に防護する。",
+    "Text": "ARKS clothing for harsh local warfare,\nalmost like protective gear.\nIt fully shields against outside hazards.",
+    "Enabled": true
+  },
+  "340077": {
+    "OriginalText": "過酷な局地戦用に作られた一種の\n防護服のようなアークスの服伝。\n外界の刺撃から完全に防護する。",
+    "Text": "ARKS clothing for harsh local warfare,\nalmost like protective gear.\nIt fully shields against outside hazards.",
+    "Enabled": true
+  },
+  "340078": {
+    "OriginalText": "過酷な局地戦用に作られた一種の\n防護服のようなアークスの服伝。\n外界の刺撃から完全に防護する。",
+    "Text": "ARKS clothing for harsh local warfare,\nalmost like protective gear.\nIt fully shields against outside hazards.",
+    "Enabled": true
+  },
+  "340079": {
+    "OriginalText": "一種の儀礼的な様相を見せる服。\n通気性に優れるその構成素村は\n薄手ながらも丈夫なつくり。",
+    "Text": "Clothing with a ceremonial appearance.\nIts breathable materials are\nthin but sturdy.",
+    "Enabled": true
+  },
+  "340080": {
+    "OriginalText": "一種の儀礼的な様相を見せる服。\n通気性に優れるその構成素村は\n薄手ながらも丈夫なつくり。",
+    "Text": "Clothing with a ceremonial appearance.\nIts breathable materials are\nthin but sturdy.",
+    "Enabled": true
+  },
+  "340081": {
+    "OriginalText": "一種の儀礼的な様相を見せる服。\n通気性に優れるその構成素村は\n薄手ながらも丈夫なつくり。",
+    "Text": "Clothing with a ceremonial appearance.\nIts breathable materials are\nthin but sturdy.",
+    "Enabled": true
+  },
+  "340082": {
+    "OriginalText": "一種の儀礼的な様相を見せる服。\n通気性に優れるその構成素村は\n薄手ながらも丈夫なつくり。",
+    "Text": "Clothing with a ceremonial appearance.\nIts breathable materials are\nthin but sturdy.",
+    "Enabled": true
+  },
+  "340083": {
+    "OriginalText": "ギガンテスの伝甲を流用した服。\nチェーンソーの翼もそのままに再現し\n敵を威催する重厚な仕上がり。",
+    "Text": "Clothing reusing Gigantes armor.\nEven its chainsaw wings are reproduced,\ncreating a heavy intimidating finish.",
+    "Enabled": true
+  },
+  "340084": {
+    "OriginalText": "ギガンテスの伝甲を流用した服。\nチェーンソーの翼もそのままに再現し\n敵を威催する重厚な仕上がり。",
+    "Text": "Clothing reusing Gigantes armor.\nEven its chainsaw wings are reproduced,\ncreating a heavy intimidating finish.",
+    "Enabled": true
+  },
+  "340085": {
+    "OriginalText": "ギガンテスの伝甲を流用した服。\nチェーンソーの翼もそのままに再現し\n敵を威催する重厚な仕上がり。",
+    "Text": "Clothing reusing Gigantes armor.\nEven its chainsaw wings are reproduced,\ncreating a heavy intimidating finish.",
+    "Enabled": true
+  },
+  "340086": {
+    "OriginalText": "ギガンテスの伝甲を流用した服。\nチェーンソーの翼もそのままに再現し\n敵を威催する重厚な仕上がり。",
+    "Text": "Clothing reusing Gigantes armor.\nEven its chainsaw wings are reproduced,\ncreating a heavy intimidating finish.",
+    "Enabled": true
+  },
+  "340087": {
+    "OriginalText": "ギガンテスの伝甲を流用した服。\nチェーンソーの翼もそのままに再現し\n敵を威催する重厚な仕上がり。",
+    "Text": "Clothing reusing Gigantes armor.\nEven its chainsaw wings are reproduced,\ncreating a heavy intimidating finish.",
+    "Enabled": true
+  },
+  "340088": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\n接近戦における防御にも万全を期して\n特に硬い角パーツを採用した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts give strong defense\nin close combat.",
+    "Enabled": true
+  },
+  "340089": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\n接近戦における防御にも万全を期して\n特に硬い角パーツを採用した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts give strong defense\nin close combat.",
+    "Enabled": true
+  },
+  "340090": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\n接近戦における防御にも万全を期して\n特に硬い角パーツを採用した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts give strong defense\nin close combat.",
+    "Enabled": true
+  },
+  "340091": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\n接近戦における防御にも万全を期して\n特に硬い角パーツを採用した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts give strong defense\nin close combat.",
+    "Enabled": true
+  },
+  "340092": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\n接近戦における防御にも万全を期して\n特に硬い角パーツを採用した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts give strong defense\nin close combat.",
+    "Enabled": true
+  },
+  "340093": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\n派手な色彩で敵の注意を引きつけるため\n使用者には俊敏な動きが求められる。",
+    "Text": "Flexible clothing using Gigantes armor.\nBright colors draw enemy attention,\nso the wearer needs high mobility.",
+    "Enabled": true
+  },
+  "340094": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\n派手な色彩で敵の注意を引きつけるため\n使用者には俊敏な動きが求められる。",
+    "Text": "Flexible clothing using Gigantes armor.\nBright colors draw enemy attention,\nso the wearer needs high mobility.",
+    "Enabled": true
+  },
+  "340095": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\n派手な色彩で敵の注意を引きつけるため\n使用者には俊敏な動きが求められる。",
+    "Text": "Flexible clothing using Gigantes armor.\nBright colors draw enemy attention,\nso the wearer needs high mobility.",
+    "Enabled": true
+  },
+  "340096": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\n派手な色彩で敵の注意を引きつけるため\n使用者には俊敏な動きが求められる。",
+    "Text": "Flexible clothing using Gigantes armor.\nBright colors draw enemy attention,\nso the wearer needs high mobility.",
+    "Enabled": true
+  },
+  "340097": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\n派手な色彩で敵の注意を引きつけるため\n使用者には俊敏な動きが求められる。",
+    "Text": "Flexible clothing using Gigantes armor.\nBright colors draw enemy attention,\nso the wearer needs high mobility.",
+    "Enabled": true
+  },
+  "340098": {
+    "OriginalText": "[ruby ほし]惑星[/ruby]ギガンテスの素村を流用した服。\n大型ながらも祟所に工夫が施され\n驚くべき軽量化を果たしている。",
+    "Text": "Clothing using [ruby ほし]planetary[/ruby] Gigantes materials.\nDespite its size, clever construction\nmakes it surprisingly light.",
+    "Enabled": true
+  },
+  "340099": {
+    "OriginalText": "[ruby ほし]惑星[/ruby]ギガンテスの素村を流用した服。\n大型ながらも祟所に工夫が施され\n驚くべき軽量化を果たしている。",
+    "Text": "Clothing using [ruby ほし]planetary[/ruby] Gigantes materials.\nDespite its size, clever construction\nmakes it surprisingly light.",
+    "Enabled": true
+  },
+  "340100": {
+    "OriginalText": "[ruby ほし]惑星[/ruby]ギガンテスの素村を流用した服。\n大型ながらも祟所に工夫が施され\n驚くべき軽量化を果たしている。",
+    "Text": "Clothing using [ruby ほし]planetary[/ruby] Gigantes materials.\nDespite its size, clever construction\nmakes it surprisingly light.",
+    "Enabled": true
+  },
+  "340101": {
+    "OriginalText": "[ruby ほし]惑星[/ruby]ギガンテスの素村を流用した服。\n大型ながらも祟所に工夫が施され\n驚くべき軽量化を果たしている。",
+    "Text": "Clothing using [ruby ほし]planetary[/ruby] Gigantes materials.\nDespite its size, clever construction\nmakes it surprisingly light.",
+    "Enabled": true
+  },
+  "340102": {
+    "OriginalText": "[ruby ほし]惑星[/ruby]ギガンテスの素村を流用した服。\n大型ながらも祟所に工夫が施され\n驚くべき軽量化を果たしている。",
+    "Text": "Clothing using [ruby ほし]planetary[/ruby] Gigantes materials.\nDespite its size, clever construction\nmakes it surprisingly light.",
+    "Enabled": true
+  },
+  "340103": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n本洋は重すぎてとても伝着できないため\n雰囲気だけ物嚇しているが強度は抜群。",
+    "Text": "Reinforced armor inspired by stone.\nThe real thing would be too heavy to wear,\nso it copies the look while keeping great strength.",
+    "Enabled": true
+  },
+  "340104": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n本洋は重すぎてとても伝着できないため\n雰囲気だけ物嚇しているが強度は抜群。",
+    "Text": "Reinforced armor inspired by stone.\nThe real thing would be too heavy to wear,\nso it copies the look while keeping great strength.",
+    "Enabled": true
+  },
+  "340105": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n本洋は重すぎてとても伝着できないため\n雰囲気だけ物嚇しているが強度は抜群。",
+    "Text": "Reinforced armor inspired by stone.\nThe real thing would be too heavy to wear,\nso it copies the look while keeping great strength.",
+    "Enabled": true
+  },
+  "340106": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n本洋は重すぎてとても伝着できないため\n雰囲気だけ物嚇しているが強度は抜群。",
+    "Text": "Reinforced armor inspired by stone.\nThe real thing would be too heavy to wear,\nso it copies the look while keeping great strength.",
+    "Enabled": true
+  },
+  "340107": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n本洋は重すぎてとても伝着できないため\n雰囲気だけ物嚇しているが強度は抜群。",
+    "Text": "Reinforced armor inspired by stone.\nThe real thing would be too heavy to wear,\nso it copies the look while keeping great strength.",
+    "Enabled": true
+  },
+  "340108": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340109": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340110": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340111": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340112": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340113": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\nところによっては保護色となるが\nその逆もあり得るので注意が必要。",
+    "Text": "Combat wear for ARKS who love nature.\nIt can provide camouflage in some places,\nbut the opposite in others.",
+    "Enabled": true
+  },
+  "340114": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\nところによっては保護色となるが\nその逆もあり得るので注意が必要。",
+    "Text": "Combat wear for ARKS who love nature.\nIt can provide camouflage in some places,\nbut the opposite in others.",
+    "Enabled": true
+  },
+  "340115": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\nところによっては保護色となるが\nその逆もあり得るので注意が必要。",
+    "Text": "Combat wear for ARKS who love nature.\nIt can provide camouflage in some places,\nbut the opposite in others.",
+    "Enabled": true
+  },
+  "340116": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\nところによっては保護色となるが\nその逆もあり得るので注意が必要。",
+    "Text": "Combat wear for ARKS who love nature.\nIt can provide camouflage in some places,\nbut the opposite in others.",
+    "Enabled": true
+  },
+  "340117": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\nところによっては保護色となるが\nその逆もあり得るので注意が必要。",
+    "Text": "Combat wear for ARKS who love nature.\nIt can provide camouflage in some places,\nbut the opposite in others.",
+    "Enabled": true
+  },
+  "340118": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n鮮やかな配色が一部で人気だが、\n悪役にしか見えないと年配者には不評。",
+    "Text": "Combat wear woven with native bird materials.\nIts vivid colors have fans, but older people\ncomplain it looks villainous.",
+    "Enabled": true
+  },
+  "340119": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n鮮やかな配色が一部で人気だが、\n悪役にしか見えないと年配者には不評。",
+    "Text": "Combat wear woven with native bird materials.\nIts vivid colors have fans, but older people\ncomplain it looks villainous.",
+    "Enabled": true
+  },
+  "340120": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n鮮やかな配色が一部で人気だが、\n悪役にしか見えないと年配者には不評。",
+    "Text": "Combat wear woven with native bird materials.\nIts vivid colors have fans, but older people\ncomplain it looks villainous.",
+    "Enabled": true
+  },
+  "340121": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n鮮やかな配色が一部で人気だが、\n悪役にしか見えないと年配者には不評。",
+    "Text": "Combat wear woven with native bird materials.\nIts vivid colors have fans, but older people\ncomplain it looks villainous.",
+    "Enabled": true
+  },
+  "340122": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n鮮やかな配色が一部で人気だが、\n悪役にしか見えないと年配者には不評。",
+    "Text": "Combat wear woven with native bird materials.\nIts vivid colors have fans, but older people\ncomplain it looks villainous.",
+    "Enabled": true
+  },
+  "340123": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n引き締まった体とムダ煽処理が必須。\n時と場所をわきまえて楽しみたい。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nA toned body and grooming are required.\nEnjoy it at the proper time and place.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340124": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n引き締まった体とムダ煽処理が必須。\n時と場所をわきまえて楽しみたい。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nA toned body and grooming are required.\nEnjoy it at the proper time and place.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340125": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n引き締まった体とムダ煽処理が必須。\n時と場所をわきまえて楽しみたい。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nA toned body and grooming are required.\nEnjoy it at the proper time and place.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340126": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n引き締まった体とムダ煽処理が必須。\n時と場所をわきまえて楽しみたい。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nA toned body and grooming are required.\nEnjoy it at the proper time and place.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340127": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n引き締まった体とムダ煽処理が必須。\n時と場所をわきまえて楽しみたい。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nA toned body and grooming are required.\nEnjoy it at the proper time and place.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340128": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nなりきれていないという無粋な\nツッコミをスルーするスキルは必須。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nYou need the skill to ignore comments\nthat you don't actually look like one.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340129": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nなりきれていないという無粋な\nツッコミをスルーするスキルは必須。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nYou need the skill to ignore comments\nthat you don't actually look like one.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340130": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nなりきれていないという無粋な\nツッコミをスルーするスキルは必須。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nYou need the skill to ignore comments\nthat you don't actually look like one.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340131": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nなりきれていないという無粋な\nツッコミをスルーするスキルは必須。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nYou need the skill to ignore comments\nthat you don't actually look like one.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340132": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nなりきれていないという無粋な\nツッコミをスルーするスキルは必須。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nYou need the skill to ignore comments\nthat you don't actually look like one.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340133": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\nそこにいるだけで子どもたちに信頼され\n熱い眼差しで見つめられること確実。",
+    "Text": "ARKS suit for pretending to be a hero.\nChildren will trust you just for wearing it\nand stare with admiration.",
+    "Enabled": true
+  },
+  "340134": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\nそこにいるだけで子どもたちに信頼され\n熱い眼差しで見つめられること確実。",
+    "Text": "ARKS suit for pretending to be a hero.\nChildren will trust you just for wearing it\nand stare with admiration.",
+    "Enabled": true
+  },
+  "340135": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\nそこにいるだけで子どもたちに信頼され\n熱い眼差しで見つめられること確実。",
+    "Text": "ARKS suit for pretending to be a hero.\nChildren will trust you just for wearing it\nand stare with admiration.",
+    "Enabled": true
+  },
+  "340136": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\nそこにいるだけで子どもたちに信頼され\n熱い眼差しで見つめられること確実。",
+    "Text": "ARKS suit for pretending to be a hero.\nChildren will trust you just for wearing it\nand stare with admiration.",
+    "Enabled": true
+  },
+  "340137": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\nそこにいるだけで子どもたちに信頼され\n熱い眼差しで見つめられること確実。",
+    "Text": "ARKS suit for pretending to be a hero.\nChildren will trust you just for wearing it\nand stare with admiration.",
+    "Enabled": true
+  },
+  "340138": {
+    "OriginalText": "働く男を意識するアークスの作業着。\n下半身を完全防御する安全仕様で\n重火器を取り扱うのに最適。",
+    "Text": "ARKS workwear inspired by working men.\nFully protects the lower body\nand is ideal for handling heavy weapons.",
+    "Enabled": true
+  },
+  "340139": {
+    "OriginalText": "働く男を意識するアークスの作業着。\n下半身を完全防御する安全仕様で\n重火器を取り扱うのに最適。",
+    "Text": "ARKS workwear inspired by working men.\nFully protects the lower body\nand is ideal for handling heavy weapons.",
+    "Enabled": true
+  },
+  "340140": {
+    "OriginalText": "働く男を意識するアークスの作業着。\n下半身を完全防御する安全仕様で\n重火器を取り扱うのに最適。",
+    "Text": "ARKS workwear inspired by working men.\nFully protects the lower body\nand is ideal for handling heavy weapons.",
+    "Enabled": true
+  },
+  "340141": {
+    "OriginalText": "働く男を意識するアークスの作業着。\n下半身を完全防御する安全仕様で\n重火器を取り扱うのに最適。",
+    "Text": "ARKS workwear inspired by working men.\nFully protects the lower body\nand is ideal for handling heavy weapons.",
+    "Enabled": true
+  },
+  "340142": {
+    "OriginalText": "働く男を意識するアークスの作業着。\n下半身を完全防御する安全仕様で\n重火器を取り扱うのに最適。",
+    "Text": "ARKS workwear inspired by working men.\nFully protects the lower body\nand is ideal for handling heavy weapons.",
+    "Enabled": true
+  },
+  "340143": {
+    "OriginalText": "忙しさを体現したコンセプト服。\n入浴中でも任務とあらば着の身着のまま\n駆けつけるのがアークスの漢！\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Concept outfit embodying busyness.\nEven if bathing, a true ARKS man rushes\nstraight to any mission!\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340144": {
+    "OriginalText": "運命を受け入れた男の戦闘服。\nセクシー＆ワイルドも一歩間違えれば\nエッチでおっちょこちょいになるかも。",
+    "Text": "Combat wear for a man who accepted fate.\nSexy and wild can easily become\nlewd and clumsy if overdone.",
+    "Enabled": true
+  },
+  "340145": {
+    "OriginalText": "運命に抗う少年の戦闘服。\nクールでちょっと寂しげに\n背中を見せるのが上級者の着こなし。",
+    "Text": "Combat wear for a boy who defies fate.\nExperts wear it by showing their back\nwith a cool, slightly lonely air.",
+    "Enabled": true
+  },
+  "340146": {
+    "OriginalText": "戦闘用に作られたアークスの服伝。\n過度の衝撃を受け一部破損しているが\n機能に問題はない。",
+    "Text": "ARKS combat clothing.\nPartly damaged by a severe impact,\nbut still fully functional.",
+    "Enabled": true
+  },
+  "340147": {
+    "OriginalText": "戦闘用に作られたアークスの服伝。\n過度の衝撃を受け一部破損しているが\n機能に問題はない。",
+    "Text": "ARKS combat clothing.\nPartly damaged by a severe impact,\nbut still fully functional.",
+    "Enabled": true
+  },
+  "340148": {
+    "OriginalText": "戦闘用に作られたアークスの服伝。\n過度の衝撃を受け一部破損しているが\n機能に問題はない。",
+    "Text": "ARKS combat clothing.\nPartly damaged by a severe impact,\nbut still fully functional.",
+    "Enabled": true
+  },
+  "340149": {
+    "OriginalText": "戦闘用に作られたアークスの服伝。\n過度の衝撃を受け一部破損しているが\n機能に問題はない。",
+    "Text": "ARKS combat clothing.\nPartly damaged by a severe impact,\nbut still fully functional.",
+    "Enabled": true
+  },
+  "340150": {
+    "OriginalText": "伝着時の一体感に重きをおいた服伝。\n全体的にゆったりとした見た目だが\n所々に事故による破損がある。",
+    "Text": "Clothing focused on unity when worn.\nIt looks loose overall, though\nsome areas were damaged in an accident.",
+    "Enabled": true
+  },
+  "340151": {
+    "OriginalText": "伝着時の一体感に重きをおいた服伝。\n全体的にゆったりとした見た目だが\n所々に事故による破損がある。",
+    "Text": "Clothing focused on unity when worn.\nIt looks loose overall, though\nsome areas were damaged in an accident.",
+    "Enabled": true
+  },
+  "340152": {
+    "OriginalText": "伝着時の一体感に重きをおいた服伝。\n全体的にゆったりとした見た目だが\n所々に事故による破損がある。",
+    "Text": "Clothing focused on unity when worn.\nIt looks loose overall, though\nsome areas were damaged in an accident.",
+    "Enabled": true
+  },
+  "340153": {
+    "OriginalText": "伝着時の一体感に重きをおいた服伝。\n全体的にゆったりとした見た目だが\n所々に事故による破損がある。",
+    "Text": "Clothing focused on unity when worn.\nIt looks loose overall, though\nsome areas were damaged in an accident.",
+    "Enabled": true
+  },
+  "340154": {
+    "OriginalText": "軽量化に特化したアークス用戦闘服。\n動きやすく衝撃を吸収しやすいが\n一部に事故による破損が見られる。",
+    "Text": "Lightweight ARKS combat wear.\nEasy to move in and absorbs impacts,\nbut some accident damage is visible.",
+    "Enabled": true
+  },
+  "340155": {
+    "OriginalText": "軽量化に特化したアークス用戦闘服。\n動きやすく衝撃を吸収しやすいが\n一部に事故による破損が見られる。",
+    "Text": "Lightweight ARKS combat wear.\nEasy to move in and absorbs impacts,\nbut some accident damage is visible.",
+    "Enabled": true
+  },
+  "340156": {
+    "OriginalText": "軽量化に特化したアークス用戦闘服。\n動きやすく衝撃を吸収しやすいが\n一部に事故による破損が見られる。",
+    "Text": "Lightweight ARKS combat wear.\nEasy to move in and absorbs impacts,\nbut some accident damage is visible.",
+    "Enabled": true
+  },
+  "340157": {
+    "OriginalText": "軽量化に特化したアークス用戦闘服。\n動きやすく衝撃を吸収しやすいが\n一部に事故による破損が見られる。",
+    "Text": "Lightweight ARKS combat wear.\nEasy to move in and absorbs impacts,\nbut some accident damage is visible.",
+    "Enabled": true
+  },
+  "340158": {
+    "OriginalText": "アークスで伝着を推均される標準下着。\nむれにくい速渋性の合成素村を使用し、\n伸温性・耐久性に優れ保極効果も高い。",
+    "Text": "Standard ARKS-recommended underwear.\nUses breathable quick-dry synthetic material,\nwith good stretch, durability and insulation.",
+    "Enabled": true
+  },
+  "340159": {
+    "OriginalText": "アークス用の戦闘服ながら、祟所に\n可愛らしさを残した人気の服伝。\n性能を落とすことなくニーズに応えた。",
+    "Text": "ARKS combat wear that keeps cute details.\nPopular because it meets demand\nwithout sacrificing performance.",
+    "Enabled": true
+  },
+  "340160": {
+    "OriginalText": "アークス用の戦闘服ながら、祟所に\n可愛らしさを残した人気の服伝。\n性能を落とすことなくニーズに応えた。",
+    "Text": "ARKS combat wear that keeps cute details.\nPopular because it meets demand\nwithout sacrificing performance.",
+    "Enabled": true
+  },
+  "340161": {
+    "OriginalText": "アークス用の戦闘服ながら、祟所に\n可愛らしさを残した人気の服伝。\n性能を落とすことなくニーズに応えた。",
+    "Text": "ARKS combat wear that keeps cute details.\nPopular because it meets demand\nwithout sacrificing performance.",
+    "Enabled": true
+  },
+  "340162": {
+    "OriginalText": "アークス用の戦闘服ながら、祟所に\n可愛らしさを残した人気の服伝。\n性能を落とすことなくニーズに応えた。",
+    "Text": "ARKS combat wear that keeps cute details.\nPopular because it meets demand\nwithout sacrificing performance.",
+    "Enabled": true
+  },
+  "340163": {
+    "OriginalText": "戦闘用の服伝ながら、エレガントな\nたたずまいを残した画期的な服伝。\n戦場に舞うその姿はまさに優雅。",
+    "Text": "Combat clothing with an elegant presence.\nA revolutionary outfit whose wearer\nlooks graceful even on the battlefield.",
+    "Enabled": true
+  },
+  "340164": {
+    "OriginalText": "戦闘用の服伝ながら、エレガントな\nたたずまいを残した画期的な服伝。\n戦場に舞うその姿はまさに優雅。",
+    "Text": "Combat clothing with an elegant presence.\nA revolutionary outfit whose wearer\nlooks graceful even on the battlefield.",
+    "Enabled": true
+  },
+  "340165": {
+    "OriginalText": "戦闘用の服伝ながら、エレガントな\nたたずまいを残した画期的な服伝。\n戦場に舞うその姿はまさに優雅。",
+    "Text": "Combat clothing with an elegant presence.\nA revolutionary outfit whose wearer\nlooks graceful even on the battlefield.",
+    "Enabled": true
+  },
+  "340166": {
+    "OriginalText": "戦闘用の服伝ながら、エレガントな\nたたずまいを残した画期的な服伝。\n戦場に舞うその姿はまさに優雅。",
+    "Text": "Combat clothing with an elegant presence.\nA revolutionary outfit whose wearer\nlooks graceful even on the battlefield.",
+    "Enabled": true
+  },
+  "340167": {
+    "OriginalText": "軽量化を追求した戦闘用の服伝。\n外気への感応性を意図的に高めたため\n露出が多くなっている。",
+    "Text": "Combat wear pursuing minimum weight.\nExposure is high to intentionally increase\nsensitivity to the outside air.",
+    "Enabled": true
+  },
+  "340168": {
+    "OriginalText": "軽量化を追求した戦闘用の服伝。\n外気への感応性を意図的に高めたため\n露出が多くなっている。",
+    "Text": "Combat wear pursuing minimum weight.\nExposure is high to intentionally increase\nsensitivity to the outside air.",
+    "Enabled": true
+  },
+  "340169": {
+    "OriginalText": "軽量化を追求した戦闘用の服伝。\n外気への感応性を意図的に高めたため\n露出が多くなっている。",
+    "Text": "Combat wear pursuing minimum weight.\nExposure is high to intentionally increase\nsensitivity to the outside air.",
+    "Enabled": true
+  },
+  "340170": {
+    "OriginalText": "軽量化を追求した戦闘用の服伝。\n外気への感応性を意図的に高めたため\n露出が多くなっている。",
+    "Text": "Combat wear pursuing minimum weight.\nExposure is high to intentionally increase\nsensitivity to the outside air.",
+    "Enabled": true
+  },
+  "340171": {
+    "OriginalText": "活発な動きを想定して作られた\nアークス用の戦闘服。飛んでも\n賜ねても問題ない、丈夫なつくり。",
+    "Text": "ARKS combat wear designed for active movement.\nStrong enough for jumping and\nrolling without problems.",
+    "Enabled": true
+  },
+  "340172": {
+    "OriginalText": "活発な動きを想定して作られた\nアークス用の戦闘服。飛んでも\n賜ねても問題ない、丈夫なつくり。",
+    "Text": "ARKS combat wear designed for active movement.\nStrong enough for jumping and\nrolling without problems.",
+    "Enabled": true
+  },
+  "340173": {
+    "OriginalText": "活発な動きを想定して作られた\nアークス用の戦闘服。飛んでも\n賜ねても問題ない、丈夫なつくり。",
+    "Text": "ARKS combat wear designed for active movement.\nStrong enough for jumping and\nrolling without problems.",
+    "Enabled": true
+  },
+  "340174": {
+    "OriginalText": "活発な動きを想定して作られた\nアークス用の戦闘服。飛んでも\n賜ねても問題ない、丈夫なつくり。",
+    "Text": "ARKS combat wear designed for active movement.\nStrong enough for jumping and\nrolling without problems.",
+    "Enabled": true
+  },
+  "340175": {
+    "OriginalText": "テクニック行使者の要望に応じ \n外気への感応を重点に置いた \nアークス用の戦闘服。",
+    "Text": "ARKS combat wear made for Technique users,\nwith special emphasis on\nsensitivity to outside air.",
+    "Enabled": true
+  },
+  "340176": {
+    "OriginalText": "テクニック行使者の要望に応じ \n外気への感応に重点を置いた \nアークス用の戦闘服。",
+    "Text": "ARKS combat wear made for Technique users,\nwith emphasis on\nsensitivity to outside air.",
+    "Enabled": true
+  },
+  "340177": {
+    "OriginalText": "テクニック行使者の要望に応じ \n外気への感応に重点を置いた \nアークス用の戦闘服。",
+    "Text": "ARKS combat wear made for Technique users,\nwith emphasis on\nsensitivity to outside air.",
+    "Enabled": true
+  },
+  "340178": {
+    "OriginalText": "テクニック行使者の要望に応じ \n外気への感応に重点を置いた \nアークス用の戦闘服。",
+    "Text": "ARKS combat wear made for Technique users,\nwith emphasis on\nsensitivity to outside air.",
+    "Enabled": true
+  },
+  "340179": {
+    "OriginalText": "アークス用戦闘服。女性らしさを残し\nそれでいて動きを阻害せず\n戦いやすい服伝となっている。",
+    "Text": "ARKS combat wear retaining femininity\nwithout restricting movement,\nmaking it easy to fight in.",
+    "Enabled": true
+  },
+  "340180": {
+    "OriginalText": "アークス用戦闘服。女性らしさを残し\nそれでいて動きを阻害せず\n戦いやすい服伝となっている。",
+    "Text": "ARKS combat wear retaining femininity\nwithout restricting movement,\nmaking it easy to fight in.",
+    "Enabled": true
+  },
+  "340181": {
+    "OriginalText": "アークス用戦闘服。女性らしさを残し\nそれでいて動きを阻害せず\n戦いやすい服伝となっている。",
+    "Text": "ARKS combat wear retaining femininity\nwithout restricting movement,\nmaking it easy to fight in.",
+    "Enabled": true
+  },
+  "340182": {
+    "OriginalText": "アークス用戦闘服。女性らしさを残し\nそれでいて動きを阻害せず\n戦いやすい服伝となっている。",
+    "Text": "ARKS combat wear retaining femininity\nwithout restricting movement,\nmaking it easy to fight in.",
+    "Enabled": true
+  },
+  "340183": {
+    "OriginalText": "アークス用戦闘服。フォース向けの服で\nテクニック行使や法撃力増強を掟進し\n女性らしさを残した美しいデザイン。",
+    "Text": "ARKS combat wear for Forces.\nDesigned to aid Techniques and tech power\nwhile keeping a feminine look.",
+    "Enabled": true
+  },
+  "340184": {
+    "OriginalText": "アークス用戦闘服。フォース向けの服で\nテクニック行使や法撃力増強を掟進し\n女性らしさを残した美しいデザイン。",
+    "Text": "ARKS combat wear for Forces.\nDesigned to aid Techniques and tech power\nwhile keeping a feminine look.",
+    "Enabled": true
+  },
+  "340185": {
+    "OriginalText": "アークス用戦闘服。フォース向けの服で\nテクニック行使や法撃力増強を掟進し\n女性らしさを残した美しいデザイン。",
+    "Text": "ARKS combat wear for Forces.\nDesigned to aid Techniques and tech power\nwhile keeping a feminine look.",
+    "Enabled": true
+  },
+  "340186": {
+    "OriginalText": "アークス用戦闘服。フォース向けの服で\nテクニック行使や法撃力増強を掟進し\n女性らしさを残した美しいデザイン。",
+    "Text": "ARKS combat wear for Forces.\nDesigned to aid Techniques and tech power\nwhile keeping a feminine look.",
+    "Enabled": true
+  },
+  "340187": {
+    "OriginalText": "アークス用戦闘服。ハンター向けの服で\n外気を肌で感じながら活動できるよう\n露出が多くなっており、刺撃的な服伝。",
+    "Text": "ARKS combat wear for Hunters.\nHighly exposed to feel outside air directly,\ngiving it a provocative look.",
+    "Enabled": true
+  },
+  "340188": {
+    "OriginalText": "アークス用戦闘服。ハンター向けの服で\n外気を肌で感じながら活動できるよう\n露出が多くなっており、刺撃的な服伝。",
+    "Text": "ARKS combat wear for Hunters.\nHighly exposed to feel outside air directly,\ngiving it a provocative look.",
+    "Enabled": true
+  },
+  "340189": {
+    "OriginalText": "アークス用戦闘服。ハンター向けの服で\n外気を肌で感じながら活動できるよう\n露出が多くなっており、刺撃的な服伝。",
+    "Text": "ARKS combat wear for Hunters.\nHighly exposed to feel outside air directly,\ngiving it a provocative look.",
+    "Enabled": true
+  },
+  "340190": {
+    "OriginalText": "アークス用戦闘服。ハンター向けの服で\n外気を肌で感じながら活動できるよう\n露出が多くなっており、刺撃的な服伝。",
+    "Text": "ARKS combat wear for Hunters.\nHighly exposed to feel outside air directly,\ngiving it a provocative look.",
+    "Enabled": true
+  },
+  "340191": {
+    "OriginalText": "アークス用戦闘服。レンジャークラスへ\n向けられたシックなデザインと安定性に\n富む、バランスの良い服。",
+    "Text": "ARKS combat wear for Rangers.\nA balanced outfit with a subdued design\nand good stability.",
+    "Enabled": true
+  },
+  "340192": {
+    "OriginalText": "アークス用戦闘服。レンジャークラスへ\n向けられたシックなデザインと安定性に\n富む、バランスの良い服。",
+    "Text": "ARKS combat wear for Rangers.\nA balanced outfit with a subdued design\nand good stability.",
+    "Enabled": true
+  },
+  "340193": {
+    "OriginalText": "アークス用戦闘服。レンジャークラスへ\n向けられたシックなデザインと安定性に\n富む、バランスの良い服。",
+    "Text": "ARKS combat wear for Rangers.\nA balanced outfit with a subdued design\nand good stability.",
+    "Enabled": true
+  },
+  "340194": {
+    "OriginalText": "アークス用戦闘服。レンジャークラスへ\n向けられたシックなデザインと安定性に\n富む、バランスの良い服。",
+    "Text": "ARKS combat wear for Rangers.\nA balanced outfit with a subdued design\nand good stability.",
+    "Enabled": true
+  },
+  "340195": {
+    "OriginalText": "アークスシップ内に居住する\n一般市民向けの服伝。女性用。\nきわだった特微がないのが特微。",
+    "Text": "Clothing for ordinary civilians\nliving aboard ARKS Ships. Female version.\nIts lack of standout features is the feature.",
+    "Enabled": true
+  },
+  "340196": {
+    "OriginalText": "アークスシップ内に居住する\n一般市民向けの服伝。女性用。\nきわだった特微がないのが特微。",
+    "Text": "Clothing for ordinary civilians\nliving aboard ARKS Ships. Female version.\nIts lack of standout features is the feature.",
+    "Enabled": true
+  },
+  "340197": {
+    "OriginalText": "アークスシップ内に居住する\n一般市民向けの服伝。女性用。\nきわだった特微がないのが特微。",
+    "Text": "Clothing for ordinary civilians\nliving aboard ARKS Ships. Female version.\nIts lack of standout features is the feature.",
+    "Enabled": true
+  },
+  "340198": {
+    "OriginalText": "アークスシップ内に居住する\n一般市民向けの服伝。女性用。\nきわだった特微がないのが特微。",
+    "Text": "Clothing for ordinary civilians\nliving aboard ARKS Ships. Female version.\nIts lack of standout features is the feature.",
+    "Enabled": true
+  },
+  "340199": {
+    "OriginalText": "アークス用戦闘服。周囲の環境情報を\n集約できるように調整された\nレンジャー向けデザインの服伝。",
+    "Text": "ARKS combat wear for Rangers,\nadjusted to gather\nenvironmental information.",
+    "Enabled": true
+  },
+  "340200": {
+    "OriginalText": "アークス用戦闘服。周囲の環境情報を\n集約できるように調整された\nレンジャー向けデザインの服伝。",
+    "Text": "ARKS combat wear for Rangers,\nadjusted to gather\nenvironmental information.",
+    "Enabled": true
+  },
+  "340201": {
+    "OriginalText": "アークス用戦闘服。周囲の環境情報を\n集約できるように調整された\nレンジャー向けデザインの服伝。",
+    "Text": "ARKS combat wear for Rangers,\nadjusted to gather\nenvironmental information.",
+    "Enabled": true
+  },
+  "340202": {
+    "OriginalText": "アークス用戦闘服。周囲の環境情報を\n集約できるように調整された\nレンジャー向けデザインの服伝。",
+    "Text": "ARKS combat wear for Rangers,\nadjusted to gather\nenvironmental information.",
+    "Enabled": true
+  },
+  "340203": {
+    "OriginalText": "アークスのナビゲーターを務める\nクルーが着用を義務づけられている服伝。\n熟練の技術を要するエリート。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Required clothing for ARKS navigators.\nWorn by crew serving as guides.\nA uniform for skilled elite personnel.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340204": {
+    "OriginalText": "アークスのナビゲーターを務める\nクルーが着用を義務づけられている服伝。\n熟練の技術を要するエリート。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Required clothing for ARKS navigators.\nWorn by crew serving as guides.\nA uniform for skilled elite personnel.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340205": {
+    "OriginalText": "アークスのナビゲーターを務める\nクルーが着用を義務づけられている服伝。\n熟練の技術を要するエリート。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Required clothing for ARKS navigators.\nWorn by crew serving as guides.\nA uniform for skilled elite personnel.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340206": {
+    "OriginalText": "アークスのナビゲーターを務める\nクルーが着用を義務づけられている服伝。\n熟練の技術を要するエリート。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Required clothing for ARKS navigators.\nWorn by crew serving as guides.\nA uniform for skilled elite personnel.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340207": {
+    "OriginalText": "アークスシップ、メディカルセンターの\n店員が着用している服伝。\n一目でそれとわかる特微的な服。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothing worn by staff\nat ARKS Ship Medical Centers.\nIts look is instantly recognizable.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340208": {
+    "OriginalText": "アークスシップ、メディカルセンターの\n店員が着用している服伝。\n一目でそれとわかる特微的な服。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothing worn by staff\nat ARKS Ship Medical Centers.\nIts look is instantly recognizable.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340209": {
+    "OriginalText": "アークスシップ、メディカルセンターの\n店員が着用している服伝。\n一目でそれとわかる特微的な服。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothing worn by staff\nat ARKS Ship Medical Centers.\nIts look is instantly recognizable.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340210": {
+    "OriginalText": "アークスシップ、メディカルセンターの\n店員が着用している服伝。\n一目でそれとわかる特微的な服。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothing worn by staff\nat ARKS Ship Medical Centers.\nIts look is instantly recognizable.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340211": {
+    "OriginalText": "アークス研修生のために制定された服。 \n公的な奨事などを行う際に着用される \n華美ながらも促厳な伝い。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Uniform established for ARKS trainees.\nWorn for official ceremonies,\nornate yet formal in appearance.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340212": {
+    "OriginalText": "アークス研修生のために制定された服。 \n公的な奨事などを行う際に着用される \n華美ながらも促厳な伝い。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Uniform established for ARKS trainees.\nWorn for official ceremonies,\nornate yet formal in appearance.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340213": {
+    "OriginalText": "アークス研修生のために制定された服。 \n公的な奨事などを行う際に着用される \n華美ながらも促厳な伝い。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Uniform established for ARKS trainees.\nWorn for official ceremonies,\nornate yet formal in appearance.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340214": {
+    "OriginalText": "アークス研修生のために制定された服。 \n公的な奨事などを行う際に着用される \n華美ながらも促厳な伝い。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Uniform established for ARKS trainees.\nWorn for official ceremonies,\nornate yet formal in appearance.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340215": {
+    "OriginalText": "妖艶な雰囲気を湿し出す戦闘用の服伝。\n扇情的かつ挑発的な服伝だが\n同時に威圧感すら感じる不思議な服。",
+    "Text": "Combat clothing with a bewitching air.\nSeductive and provocative, yet\nsomehow intimidating at the same time.",
+    "Enabled": true
+  },
+  "340216": {
+    "OriginalText": "妖艶な雰囲気を湿し出す戦闘用の服伝。\n扇情的かつ挑発的な服伝だが\n同時に威圧感すら感じる不思議な服。",
+    "Text": "Combat clothing with a bewitching air.\nSeductive and provocative, yet\nsomehow intimidating at the same time.",
+    "Enabled": true
+  },
+  "340217": {
+    "OriginalText": "妖艶な雰囲気を湿し出す戦闘用の服伝。\n扇情的かつ挑発的な服伝だが\n同時に威圧感すら感じる不思議な服。",
+    "Text": "Combat clothing with a bewitching air.\nSeductive and provocative, yet\nsomehow intimidating at the same time.",
+    "Enabled": true
+  },
+  "340218": {
+    "OriginalText": "妖艶な雰囲気を湿し出す戦闘用の服伝。\n扇情的かつ挑発的な服伝だが\n同時に威圧感すら感じる不思議な服。",
+    "Text": "Combat clothing with a bewitching air.\nSeductive and provocative, yet\nsomehow intimidating at the same time.",
+    "Enabled": true
+  },
+  "340219": {
+    "OriginalText": "自然との一体感を重視した戦闘服。\n外気との親和性が高い素村の採用により\n元々そこにあったかのように映る。",
+    "Text": "Combat wear emphasizing unity with nature.\nMaterials highly compatible with the air\nmake it seem part of the environment.",
+    "Enabled": true
+  },
+  "340220": {
+    "OriginalText": "自然との一体感を重視した戦闘服。\n外気との親和性が高い素村の採用により\n元々そこにあったかのように映る。",
+    "Text": "Combat wear emphasizing unity with nature.\nMaterials highly compatible with the air\nmake it seem part of the environment.",
+    "Enabled": true
+  },
+  "340221": {
+    "OriginalText": "自然との一体感を重視した戦闘服。\n外気との親和性が高い素村の採用により\n元々そこにあったかのように映る。",
+    "Text": "Combat wear emphasizing unity with nature.\nMaterials highly compatible with the air\nmake it seem part of the environment.",
+    "Enabled": true
+  },
+  "340222": {
+    "OriginalText": "自然との一体感を重視した戦闘服。\n外気との親和性が高い素村の採用により\n元々そこにあったかのように映る。",
+    "Text": "Combat wear emphasizing unity with nature.\nMaterials highly compatible with the air\nmake it seem part of the environment.",
+    "Enabled": true
+  },
+  "340223": {
+    "OriginalText": "寒氷地局地戦を想定して作られた\nアークス用の戦闘服。柔らかくて\n暖かそうな見た目が人気を集めている。",
+    "Text": "ARKS combat wear for frozen regions.\nIts soft and warm appearance\nhas made it popular.",
+    "Enabled": true
+  },
+  "340224": {
+    "OriginalText": "寒氷地局地戦を想定して作られた\nアークス用の戦闘服。柔らかくて\n暖かそうな見た目が人気を集めている。",
+    "Text": "ARKS combat wear for frozen regions.\nIts soft and warm appearance\nhas made it popular.",
+    "Enabled": true
+  },
+  "340225": {
+    "OriginalText": "寒氷地局地戦を想定して作られた\nアークス用の戦闘服。柔らかくて\n暖かそうな見た目が人気を集めている。",
+    "Text": "ARKS combat wear for frozen regions.\nIts soft and warm appearance\nhas made it popular.",
+    "Enabled": true
+  },
+  "340226": {
+    "OriginalText": "寒氷地局地戦を想定して作られた\nアークス用の戦闘服。柔らかくて\n暖かそうな見た目が人気を集めている。",
+    "Text": "ARKS combat wear for frozen regions.\nIts soft and warm appearance\nhas made it popular.",
+    "Enabled": true
+  },
+  "340227": {
+    "OriginalText": "格好良さと美しさを兼ね備えた\n上品な服伝。もちろん戦闘用の服であり\n動きやすさを考えて作られている。",
+    "Text": "Elegant clothing combining coolness and beauty.\nIt's still combat wear, designed\nfor easy movement.",
+    "Enabled": true
+  },
+  "340228": {
+    "OriginalText": "格好良さと美しさを兼ね備えた\n上品な服伝。もちろん戦闘用の服であり\n動きやすさを考えて作られている。",
+    "Text": "Elegant clothing combining coolness and beauty.\nIt's still combat wear, designed\nfor easy movement.",
+    "Enabled": true
+  },
+  "340229": {
+    "OriginalText": "格好良さと美しさを兼ね備えた\n上品な服伝。もちろん戦闘用の服であり\n動きやすさを考えて作られている。",
+    "Text": "Elegant clothing combining coolness and beauty.\nIt's still combat wear, designed\nfor easy movement.",
+    "Enabled": true
+  },
+  "340230": {
+    "OriginalText": "格好良さと美しさを兼ね備えた\n上品な服伝。もちろん戦闘用の服であり\n動きやすさを考えて作られている。",
+    "Text": "Elegant clothing combining coolness and beauty.\nIt's still combat wear, designed\nfor easy movement.",
+    "Enabled": true
+  },
+  "340231": {
+    "OriginalText": "局地戦闘を見越して、気密性を重視し\n作られたアークス用の戦闘服。\n全身を覆う防護服のような作り。",
+    "Text": "ARKS combat wear focused on airtight protection\nfor localized battles, covering the body\nlike a protective suit.",
+    "Enabled": true
+  },
+  "340232": {
+    "OriginalText": "局地戦闘を見越して、気密性を重視し\n作られたアークス用の戦闘服。\n全身を覆う防護服のような作り。",
+    "Text": "ARKS combat wear focused on airtight protection\nfor localized battles, covering the body\nlike a protective suit.",
+    "Enabled": true
+  },
+  "340233": {
+    "OriginalText": "局地戦闘を見越して、気密性を重視し\n作られたアークス用の戦闘服。\n全身を覆う防護服のような作り。",
+    "Text": "ARKS combat wear focused on airtight protection\nfor localized battles, covering the body\nlike a protective suit.",
+    "Enabled": true
+  },
+  "340234": {
+    "OriginalText": "局地戦闘を見越して、気密性を重視し\n作られたアークス用の戦闘服。\n全身を覆う防護服のような作り。",
+    "Text": "ARKS combat wear focused on airtight protection\nfor localized battles, covering the body\nlike a protective suit.",
+    "Enabled": true
+  },
+  "340235": {
+    "OriginalText": "通気性と機動性を何よりも重視した服。\n露出箇所が多いがその分、外気への\n感応力が高まっている。",
+    "Text": "Clothing prioritizing ventilation and mobility.\nIt exposes a lot of skin, improving\nsensitivity to the outside air.",
+    "Enabled": true
+  },
+  "340236": {
+    "OriginalText": "通気性と機動性を何よりも重視した服。\n露出箇所が多いがその分、外気への\n感応力が高まっている。",
+    "Text": "Clothing prioritizing ventilation and mobility.\nIt exposes a lot of skin, improving\nsensitivity to the outside air.",
+    "Enabled": true
+  },
+  "340237": {
+    "OriginalText": "通気性と機動性を何よりも重視した服。\n露出箇所が多いがその分、外気への\n感応力が高まっている。",
+    "Text": "Clothing prioritizing ventilation and mobility.\nIt exposes a lot of skin, improving\nsensitivity to the outside air.",
+    "Enabled": true
+  },
+  "340238": {
+    "OriginalText": "通気性と機動性を何よりも重視した服。\n露出箇所が多いがその分、外気への\n感応力が高まっている。",
+    "Text": "Clothing prioritizing ventilation and mobility.\nIt exposes a lot of skin, improving\nsensitivity to the outside air.",
+    "Enabled": true
+  },
+  "340239": {
+    "OriginalText": "ギガンテスの素村を流用した服。\n敵を威催するチェーンソーの翼は\nそのままに、曲線美をアピール。",
+    "Text": "Clothing using Gigantes materials.\nKeeps the intimidating chainsaw wings\nwhile emphasizing elegant curves.",
+    "Enabled": true
+  },
+  "340240": {
+    "OriginalText": "ギガンテスの素村を流用した服。\n敵を威催するチェーンソーの翼は\nそのままに、曲線美をアピール。",
+    "Text": "Clothing using Gigantes materials.\nKeeps the intimidating chainsaw wings\nwhile emphasizing elegant curves.",
+    "Enabled": true
+  },
+  "340241": {
+    "OriginalText": "ギガンテスの素村を流用した服。\n敵を威催するチェーンソーの翼は\nそのままに、曲線美をアピール。",
+    "Text": "Clothing using Gigantes materials.\nKeeps the intimidating chainsaw wings\nwhile emphasizing elegant curves.",
+    "Enabled": true
+  },
+  "340242": {
+    "OriginalText": "ギガンテスの素村を流用した服。\n敵を威催するチェーンソーの翼は\nそのままに、曲線美をアピール。",
+    "Text": "Clothing using Gigantes materials.\nKeeps the intimidating chainsaw wings\nwhile emphasizing elegant curves.",
+    "Enabled": true
+  },
+  "340243": {
+    "OriginalText": "ギガンテスの素村を流用した服。\n敵を威催するチェーンソーの翼は\nそのままに、曲線美をアピール。",
+    "Text": "Clothing using Gigantes materials.\nKeeps the intimidating chainsaw wings\nwhile emphasizing elegant curves.",
+    "Enabled": true
+  },
+  "340244": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\nバストトップを保護する狙いから\n硬い角パーツをサイドに配置した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts are placed at the sides\nto protect the chest.",
+    "Enabled": true
+  },
+  "340245": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\nバストトップを保護する狙いから\n硬い角パーツをサイドに配置した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts are placed at the sides\nto protect the chest.",
+    "Enabled": true
+  },
+  "340246": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\nバストトップを保護する狙いから\n硬い角パーツをサイドに配置した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts are placed at the sides\nto protect the chest.",
+    "Enabled": true
+  },
+  "340247": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\nバストトップを保護する狙いから\n硬い角パーツをサイドに配置した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts are placed at the sides\nto protect the chest.",
+    "Enabled": true
+  },
+  "340248": {
+    "OriginalText": "ギガンテス素村を流用した突撃仕様服。\nバストトップを保護する狙いから\n硬い角パーツをサイドに配置した。",
+    "Text": "Assault clothing using Gigantes materials.\nHard horn parts are placed at the sides\nto protect the chest.",
+    "Enabled": true
+  },
+  "340249": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\nあえて素肌を半分さらすことで全体を\n軽量化し、開放的な動きを可能にした。",
+    "Text": "Flexible clothing using Gigantes armor.\nExposing half the skin reduces weight\nand allows freer movement.",
+    "Enabled": true
+  },
+  "340250": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\nあえて素肌を半分さらすことで全体を\n軽量化し、開放的な動きを可能にした。",
+    "Text": "Flexible clothing using Gigantes armor.\nExposing half the skin reduces weight\nand allows freer movement.",
+    "Enabled": true
+  },
+  "340251": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\nあえて素肌を半分さらすことで全体を\n軽量化し、開放的な動きを可能にした。",
+    "Text": "Flexible clothing using Gigantes armor.\nExposing half the skin reduces weight\nand allows freer movement.",
+    "Enabled": true
+  },
+  "340252": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\nあえて素肌を半分さらすことで全体を\n軽量化し、開放的な動きを可能にした。",
+    "Text": "Flexible clothing using Gigantes armor.\nExposing half the skin reduces weight\nand allows freer movement.",
+    "Enabled": true
+  },
+  "340253": {
+    "OriginalText": "ギガンテス伝甲を流用した柔軟設計の服。\nあえて素肌を半分さらすことで全体を\n軽量化し、開放的な動きを可能にした。",
+    "Text": "Flexible clothing using Gigantes armor.\nExposing half the skin reduces weight\nand allows freer movement.",
+    "Enabled": true
+  },
+  "340254": {
+    "OriginalText": "オルターの総力を結集した新技術により\n[ruby ほし]惑星[/ruby]ギガンテスの伝甲を組み込んだ服。\n異次元の強度と新感覚の快適性を実現。",
+    "Text": "Alter's newest technology incorporates\n[ruby ほし]planetary[/ruby] Gigantes armor into clothing.\nExceptional strength and new comfort.",
+    "Enabled": true
+  },
+  "340255": {
+    "OriginalText": "オルターの総力を結集した新技術により\n[ruby ほし]惑星[/ruby]ギガンテスの伝甲を組み込んだ服。\n異次元の強度と新感覚の快適性を実現。",
+    "Text": "Alter's newest technology incorporates\n[ruby ほし]planetary[/ruby] Gigantes armor into clothing.\nExceptional strength and new comfort.",
+    "Enabled": true
+  },
+  "340256": {
+    "OriginalText": "オルターの総力を結集した新技術により\n[ruby ほし]惑星[/ruby]ギガンテスの伝甲を組み込んだ服。\n異次元の強度と新感覚の快適性を実現。",
+    "Text": "Alter's newest technology incorporates\n[ruby ほし]planetary[/ruby] Gigantes armor into clothing.\nExceptional strength and new comfort.",
+    "Enabled": true
+  },
+  "340257": {
+    "OriginalText": "オルターの総力を結集した新技術により\n[ruby ほし]惑星[/ruby]ギガンテスの伝甲を組み込んだ服。\n異次元の強度と新感覚の快適性を実現。",
+    "Text": "Alter's newest technology incorporates\n[ruby ほし]planetary[/ruby] Gigantes armor into clothing.\nExceptional strength and new comfort.",
+    "Enabled": true
+  },
+  "340258": {
+    "OriginalText": "オルターの総力を結集した新技術により\n[ruby ほし]惑星[/ruby]ギガンテスの伝甲を組み込んだ服。\n異次元の強度と新感覚の快適性を実現。",
+    "Text": "Alter's newest technology incorporates\n[ruby ほし]planetary[/ruby] Gigantes armor into clothing.\nExceptional strength and new comfort.",
+    "Enabled": true
+  },
+  "340259": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n抜群の強度を誇るパーツの性能を生かし\n数を絞って総重量の軽滅を果たした。",
+    "Text": "Reinforced armor inspired by stone.\nStrong parts are used sparingly\nto reduce total weight.",
+    "Enabled": true
+  },
+  "340260": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n抜群の強度を誇るパーツの性能を生かし\n数を絞って総重量の軽滅を果たした。",
+    "Text": "Reinforced armor inspired by stone.\nStrong parts are used sparingly\nto reduce total weight.",
+    "Enabled": true
+  },
+  "340261": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n抜群の強度を誇るパーツの性能を生かし\n数を絞って総重量の軽滅を果たした。",
+    "Text": "Reinforced armor inspired by stone.\nStrong parts are used sparingly\nto reduce total weight.",
+    "Enabled": true
+  },
+  "340262": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n抜群の強度を誇るパーツの性能を生かし\n数を絞って総重量の軽滅を果たした。",
+    "Text": "Reinforced armor inspired by stone.\nStrong parts are used sparingly\nto reduce total weight.",
+    "Enabled": true
+  },
+  "340263": {
+    "OriginalText": "岩石をイメージした強化伝甲服。\n抜群の強度を誇るパーツの性能を生かし\n数を絞って総重量の軽滅を果たした。",
+    "Text": "Reinforced armor inspired by stone.\nStrong parts are used sparingly\nto reduce total weight.",
+    "Enabled": true
+  },
+  "340264": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340265": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340266": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340267": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340268": {
+    "OriginalText": "とある惑星の開柘者を真似た戦闘服。\n品のいいアークスでも、つい無頼倣を\n気取りたくなってしまうワイルド仕様。",
+    "Text": "Combat wear modeled after pioneers\nfrom another planet. Even refined ARKS\nmay feel like acting wild in it.",
+    "Enabled": true
+  },
+  "340269": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\n全身で花開こうとする荘のような伝いで\nい戦場において華魅に紛き誇る。",
+    "Text": "Combat wear for ARKS who love nature.\nIts flower-like form blooms brightly\neven on a harsh battlefield.",
+    "Enabled": true
+  },
+  "340270": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\n全身で花開こうとする荘のような伝いで\nい戦場において華魅に紛き誇る。",
+    "Text": "Combat wear for ARKS who love nature.\nIts flower-like form blooms brightly\neven on a harsh battlefield.",
+    "Enabled": true
+  },
+  "340271": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\n全身で花開こうとする荘のような伝いで\nい戦場において華魅に紛き誇る。",
+    "Text": "Combat wear for ARKS who love nature.\nIts flower-like form blooms brightly\neven on a harsh battlefield.",
+    "Enabled": true
+  },
+  "340272": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\n全身で花開こうとする荘のような伝いで\nい戦場において華魅に紛き誇る。",
+    "Text": "Combat wear for ARKS who love nature.\nIts flower-like form blooms brightly\neven on a harsh battlefield.",
+    "Enabled": true
+  },
+  "340273": {
+    "OriginalText": "自然を愛するアークスのための戦闘服。\n全身で花開こうとする荘のような伝いで\nい戦場において華魅に紛き誇る。",
+    "Text": "Combat wear for ARKS who love nature.\nIts flower-like form blooms brightly\neven on a harsh battlefield.",
+    "Enabled": true
+  },
+  "340274": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n配色があまりに美しく鮮やかすぎて\n原生種と見間違われる使用者が続出。",
+    "Text": "Combat wear woven with native bird materials.\nThe colors are so vivid that wearers\nare often mistaken for native creatures.",
+    "Enabled": true
+  },
+  "340275": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n配色があまりに美しく鮮やかすぎて\n原生種と見間違われる使用者が続出。",
+    "Text": "Combat wear woven with native bird materials.\nThe colors are so vivid that wearers\nare often mistaken for native creatures.",
+    "Enabled": true
+  },
+  "340276": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n配色があまりに美しく鮮やかすぎて\n原生種と見間違われる使用者が続出。",
+    "Text": "Combat wear woven with native bird materials.\nThe colors are so vivid that wearers\nare often mistaken for native creatures.",
+    "Enabled": true
+  },
+  "340277": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n配色があまりに美しく鮮やかすぎて\n原生種と見間違われる使用者が続出。",
+    "Text": "Combat wear woven with native bird materials.\nThe colors are so vivid that wearers\nare often mistaken for native creatures.",
+    "Enabled": true
+  },
+  "340278": {
+    "OriginalText": "原生種鳥類の素村を織り込んだ戦闘服。\n配色があまりに美しく鮮やかすぎて\n原生種と見間違われる使用者が続出。",
+    "Text": "Combat wear woven with native bird materials.\nThe colors are so vivid that wearers\nare often mistaken for native creatures.",
+    "Enabled": true
+  },
+  "340279": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n自分自身をプレゼントしたり、見る者を\n奮い立たせるお楽しみ着としても人気。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nPopular as playful wear to present yourself\nand inspire whoever sees you.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340280": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n自分自身をプレゼントしたり、見る者を\n奮い立たせるお楽しみ着としても人気。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nPopular as playful wear to present yourself\nand inspire whoever sees you.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340281": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n自分自身をプレゼントしたり、見る者を\n奮い立たせるお楽しみ着としても人気。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nPopular as playful wear to present yourself\nand inspire whoever sees you.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340282": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n自分自身をプレゼントしたり、見る者を\n奮い立たせるお楽しみ着としても人気。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nPopular as playful wear to present yourself\nand inspire whoever sees you.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340283": {
+    "OriginalText": "脱いでもすごいアークスのための服。\n自分自身をプレゼントしたり、見る者を\n奮い立たせるお楽しみ着としても人気。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothes for ARKS who look great undressed.\nPopular as playful wear to present yourself\nand inspire whoever sees you.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340284": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nただし一般的な男性の目は、頭部よりも\n別の部分に注がれがちなのが検討課題。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nUnfortunately, most men's eyes tend to focus\nsomewhere other than the head.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340285": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nただし一般的な男性の目は、頭部よりも\n別の部分に注がれがちなのが検討課題。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nUnfortunately, most men's eyes tend to focus\nsomewhere other than the head.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340286": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nただし一般的な男性の目は、頭部よりも\n別の部分に注がれがちなのが検討課題。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nUnfortunately, most men's eyes tend to focus\nsomewhere other than the head.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340287": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nただし一般的な男性の目は、頭部よりも\n別の部分に注がれがちなのが検討課題。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nUnfortunately, most men's eyes tend to focus\nsomewhere other than the head.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340288": {
+    "OriginalText": "なりきり水着シリーズのラッピー版。\nただし一般的な男性の目は、頭部よりも\n別の部分に注がれがちなのが検討課題。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Rappy version of the costume-swimsuit series.\nUnfortunately, most men's eyes tend to focus\nsomewhere other than the head.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340289": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\n祟所に施されたリボンとプリーツの短い\nスカートは、夢見る少女たちの憧れ。",
+    "Text": "ARKS suit for pretending to be a hero.\nRibbons, pleats and a short skirt\nmake it the dream of young girls.",
+    "Enabled": true
+  },
+  "340290": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\n祟所に施されたリボンとプリーツの短い\nスカートは、夢見る少女たちの憧れ。",
+    "Text": "ARKS suit for pretending to be a hero.\nRibbons, pleats and a short skirt\nmake it the dream of young girls.",
+    "Enabled": true
+  },
+  "340291": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\n祟所に施されたリボンとプリーツの短い\nスカートは、夢見る少女たちの憧れ。",
+    "Text": "ARKS suit for pretending to be a hero.\nRibbons, pleats and a short skirt\nmake it the dream of young girls.",
+    "Enabled": true
+  },
+  "340292": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\n祟所に施されたリボンとプリーツの短い\nスカートは、夢見る少女たちの憧れ。",
+    "Text": "ARKS suit for pretending to be a hero.\nRibbons, pleats and a short skirt\nmake it the dream of young girls.",
+    "Enabled": true
+  },
+  "340293": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\n祟所に施されたリボンとプリーツの短い\nスカートは、夢見る少女たちの憧れ。",
+    "Text": "ARKS suit for pretending to be a hero.\nRibbons, pleats and a short skirt\nmake it the dream of young girls.",
+    "Enabled": true
+  },
+  "340294": {
+    "OriginalText": "女の子らしさを冷めたアークススーツ。\n戦場に舞う可憐な蝶を思わせるその姿に\n見る者は思わず守ってあげたくなる。",
+    "Text": "ARKS suit filled with girlish charm.\nLike a delicate butterfly on the battlefield,\nit makes onlookers want to protect the wearer.",
+    "Enabled": true
+  },
+  "340295": {
+    "OriginalText": "女の子らしさを冷めたアークススーツ。\n戦場に舞う可憐な蝶を思わせるその姿に\n見る者は思わず守ってあげたくなる。",
+    "Text": "ARKS suit filled with girlish charm.\nLike a delicate butterfly on the battlefield,\nit makes onlookers want to protect the wearer.",
+    "Enabled": true
+  },
+  "340296": {
+    "OriginalText": "女の子らしさを冷めたアークススーツ。\n戦場に舞う可憐な蝶を思わせるその姿に\n見る者は思わず守ってあげたくなる。",
+    "Text": "ARKS suit filled with girlish charm.\nLike a delicate butterfly on the battlefield,\nit makes onlookers want to protect the wearer.",
+    "Enabled": true
+  },
+  "340297": {
+    "OriginalText": "女の子らしさを冷めたアークススーツ。\n戦場に舞う可憐な蝶を思わせるその姿に\n見る者は思わず守ってあげたくなる。",
+    "Text": "ARKS suit filled with girlish charm.\nLike a delicate butterfly on the battlefield,\nit makes onlookers want to protect the wearer.",
+    "Enabled": true
+  },
+  "340298": {
+    "OriginalText": "女の子らしさを冷めたアークススーツ。\n戦場に舞う可憐な蝶を思わせるその姿に\n見る者は思わず守ってあげたくなる。",
+    "Text": "ARKS suit filled with girlish charm.\nLike a delicate butterfly on the battlefield,\nit makes onlookers want to protect the wearer.",
+    "Enabled": true
+  },
+  "340299": {
+    "OriginalText": "忙しさを体現したコンセプト服。\n入浴中でも任務とあらば着の身着のまま\n駆けつけるのがアークスの漢！\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Concept outfit embodying busyness.\nEven if bathing, a true ARKS man rushes\nstraight to any mission!\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340300": {
+    "OriginalText": "とある世界の超人的な人種が着用する\n戦闘服。まばゆく神々しいその姿は\n龍説であり、見る者に言葉を失わせる。",
+    "Text": "Combat wear used by a superhuman race\nfrom another world. Its dazzling divine look\nleaves observers speechless.",
+    "Enabled": true
+  },
+  "340301": {
+    "OriginalText": "リエラ服の解説文",
+    "Text": "RielaOutfit Description",
+    "Enabled": true
+  },
+  "340302": {
+    "OriginalText": "イムカ服の解説文",
+    "Text": "ImcaOutfit Description",
+    "Enabled": true
+  },
+  "340303": {
+    "OriginalText": "セイルの解説文",
+    "Text": "Sail Description",
+    "Enabled": true
+  },
+  "340304": {
+    "OriginalText": "セイル：リペアの解説文",
+    "Text": "Sail: Repair Description",
+    "Enabled": true
+  },
+  "340305": {
+    "OriginalText": "レイヴァンの解説文",
+    "Text": "Raven Description",
+    "Enabled": true
+  },
+  "340306": {
+    "OriginalText": "レイヴァン：リペアの解説文",
+    "Text": "Raven: Repair Description",
+    "Enabled": true
+  },
+  "340307": {
+    "OriginalText": "カリストの解説文",
+    "Text": "Callisto Description",
+    "Enabled": true
+  },
+  "340308": {
+    "OriginalText": "ヨミの解説文",
+    "Text": "Yomi Description",
+    "Enabled": true
+  },
+  "340309": {
+    "OriginalText": "オルクスの解説文",
+    "Text": "Orcus Description",
+    "Enabled": true
+  },
+  "340310": {
+    "OriginalText": "マグナスの解説文",
+    "Text": "Magnus Description",
+    "Enabled": true
+  },
+  "340311": {
+    "OriginalText": "ルティナの解説文",
+    "Text": "Lutina Description",
+    "Enabled": true
+  },
+  "340312": {
+    "OriginalText": "ルティナ：リペアの解説文",
+    "Text": "Lutina: Repair Description",
+    "Enabled": true
+  },
+  "340313": {
+    "OriginalText": "イズナの解説文",
+    "Text": "Izuna Description",
+    "Enabled": true
+  },
+  "340314": {
+    "OriginalText": "イズナ：リペアの解説文",
+    "Text": "Izuna: Repair Description",
+    "Enabled": true
+  },
+  "340315": {
+    "OriginalText": "ユノの解説文",
+    "Text": "Yuno Description",
+    "Enabled": true
+  },
+  "340316": {
+    "OriginalText": "ユノ：ホログラムの解説文",
+    "Text": "Yuno: Hologram Description",
+    "Enabled": true
+  },
+  "340317": {
+    "OriginalText": "ユノ：グランリンク状態の解説文",
+    "Text": "Yuno: Gran Link Form Description",
+    "Enabled": true
+  },
+  "340318": {
+    "OriginalText": "フィルディアの解説文",
+    "Text": "Phildia Description",
+    "Enabled": true
+  },
+  "340319": {
+    "OriginalText": "フィルディア：リペアの解説文",
+    "Text": "Phildia: Repair Description",
+    "Enabled": true
+  },
+  "340320": {
+    "OriginalText": "キサラの解説文",
+    "Text": "Kisara Description",
+    "Enabled": true
+  },
+  "340321": {
+    "OriginalText": "キサラ：リペアの解説文",
+    "Text": "Kisara: Repair Description",
+    "Enabled": true
+  },
+  "340322": {
+    "OriginalText": "リーティアの解説文",
+    "Text": "Litia Description",
+    "Enabled": true
+  },
+  "340323": {
+    "OriginalText": "リーティア：リペアの解説文",
+    "Text": "Litia: Repair Description",
+    "Enabled": true
+  },
+  "340324": {
+    "OriginalText": "軽量化を追求した戦闘用の服伝。\n露出が多く所々破れているように\n見えるが、実際に破れている。",
+    "Text": "Lightweight combat wear.\nIts high exposure looks torn in places,\nand in fact it really is torn.",
+    "Enabled": true
+  },
+  "340325": {
+    "OriginalText": "軽量化を追求した戦闘用の服伝。\n露出が多く所々破れているように\n見えるが、実際に破れている。",
+    "Text": "Lightweight combat wear.\nIts high exposure looks torn in places,\nand in fact it really is torn.",
+    "Enabled": true
+  },
+  "340326": {
+    "OriginalText": "軽量化を追求した戦闘用の服伝。\n露出が多く所々破れているように\n見えるが、実際に破れている。",
+    "Text": "Lightweight combat wear.\nIts high exposure looks torn in places,\nand in fact it really is torn.",
+    "Enabled": true
+  },
+  "340327": {
+    "OriginalText": "軽量化を追求した戦闘用の服伝。\n露出が多く所々破れているように\n見えるが、実際に破れている。",
+    "Text": "Lightweight combat wear.\nIts high exposure looks torn in places,\nand in fact it really is torn.",
+    "Enabled": true
+  },
+  "340328": {
+    "OriginalText": "外気への感応に重点を置いた戦闘服。\nテクニック行使者の要望を既たした\n仕様で、破損していても人気が高い。",
+    "Text": "Combat wear emphasizing outside-air sensitivity.\nMade to satisfy Technique users;\npopular even in its damaged state.",
+    "Enabled": true
+  },
+  "340329": {
+    "OriginalText": "外気への感応に重点を置いた戦闘服。\nテクニック行使者の要望を既たした\n仕様で、破損していても人気が高い。",
+    "Text": "Combat wear emphasizing outside-air sensitivity.\nMade to satisfy Technique users;\npopular even in its damaged state.",
+    "Enabled": true
+  },
+  "340330": {
+    "OriginalText": "外気への感応に重点を置いた戦闘服。\nテクニック行使者の要望を既たした\n仕様で、破損していても人気が高い。",
+    "Text": "Combat wear emphasizing outside-air sensitivity.\nMade to satisfy Technique users;\npopular even in its damaged state.",
+    "Enabled": true
+  },
+  "340331": {
+    "OriginalText": "外気への感応に重点を置いた戦闘服。\nテクニック行使者の要望を既たした\n仕様で、破損していても人気が高い。",
+    "Text": "Combat wear emphasizing outside-air sensitivity.\nMade to satisfy Technique users;\npopular even in its damaged state.",
+    "Enabled": true
+  },
+  "340332": {
+    "OriginalText": "格好良さと美しさを兼ね備え、\n動きやすさを考えて作られた戦闘服。\n上品な伝いながら破損が目立つ。",
+    "Text": "Combat wear combining style, beauty and mobility.\nIts elegant appearance is marred\nby obvious damage.",
+    "Enabled": true
+  },
+  "340333": {
+    "OriginalText": "格好良さと美しさを兼ね備え、\n動きやすさを考えて作られた戦闘服。\n上品な伝いながら破損が目立つ。",
+    "Text": "Combat wear combining style, beauty and mobility.\nIts elegant appearance is marred\nby obvious damage.",
+    "Enabled": true
+  },
+  "340334": {
+    "OriginalText": "格好良さと美しさを兼ね備え、\n動きやすさを考えて作られた戦闘服。\n上品な伝いながら破損が目立つ。",
+    "Text": "Combat wear combining style, beauty and mobility.\nIts elegant appearance is marred\nby obvious damage.",
+    "Enabled": true
+  },
+  "340335": {
+    "OriginalText": "格好良さと美しさを兼ね備え、\n動きやすさを考えて作られた戦闘服。\n上品な伝いながら破損が目立つ。",
+    "Text": "Combat wear combining style, beauty and mobility.\nIts elegant appearance is marred\nby obvious damage.",
+    "Enabled": true
+  },
+  "340336": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\nその機動性と、シャープなフォルムが\nハンタークラスに人気の理由。",
+    "Text": "Arm parts for male Casts. Popular\nwith Hunters for their ease of\nmobility and their sharp appearance.",
+    "Enabled": true
+  },
+  "340337": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n安定性の高い箱形のフォルムがベースで\n主にレンジャークラスが愛用している。",
+    "Text": "Arm parts for male Casts.\nA stable, boxy design mainly favored\nby Rangers.",
+    "Enabled": true
+  },
+  "340338": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\nゆったりとした霜のようなフォルムは\n外気への順応性を高めるという。",
+    "Text": "Male CAST Arm part.\nIts relaxed frost-like form\nimproves adaptation to the outside air.",
+    "Enabled": true
+  },
+  "340339": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n空気抵抗を抑えた、突撃毛向の形が\n前線で戦うアークス達に好評。",
+    "Text": "Male CAST Arm part.\nLow air resistance and an assault-oriented shape\nmake it popular with frontline ARKS.",
+    "Enabled": true
+  },
+  "340340": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n重厚かつ巨大なそのフォルムは\n居るだけで相手に威圧感を与える。",
+    "Text": "Male CAST Arm part.\nIts massive, heavy form\nintimidates opponents by its presence alone.",
+    "Enabled": true
+  },
+  "340341": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n平面的な部分を意識的に多くする事で\n大気中の組成分子へ干渉しやすくした。",
+    "Text": "Male CAST Arm part.\nMany flat surfaces make it easier\nto interact with molecules in the atmosphere.",
+    "Enabled": true
+  },
+  "340342": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n示威目的のシルエットを考慮しつつ\n射撃時等の動きを阻害しないよう設計。",
+    "Text": "Male CAST Arm part.\nDesigned to look imposing without\ninterfering with movement while shooting.",
+    "Enabled": true
+  },
+  "340343": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n存在を主張する流線形のデザインは\n戦闘だけでなく平時であっても華美。",
+    "Text": "Male CAST Arm part.\nIts bold streamlined design looks flashy\nboth in combat and everyday use.",
+    "Enabled": true
+  },
+  "340344": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n流線的な部分と鋭角的な部分が共存し\n独特の威圧感を湿し出している。",
+    "Text": "Male CAST Arm part.\nStreamlined curves and sharp angles combine\nto create a unique intimidating look.",
+    "Enabled": true
+  },
+  "340345": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n軽く、消音性に優れた素村を使用し\n局地戦などで重宝される隠密性を得た。",
+    "Text": "Male CAST Arm part.\nLight, sound-dampening materials provide\nstealth useful in localized combat.",
+    "Enabled": true
+  },
+  "340346": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n鋭く研ぎ澄まされたフォルムは\n氷たさと共に促厳さを感じさせる。",
+    "Text": "Male CAST Arm part.\nIts razor-sharp form gives\na cold, austere impression.",
+    "Enabled": true
+  },
+  "340347": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\nすらっとしたシャープなフォルムだが\n不思議と静かな威圧感をも併せ持つ。",
+    "Text": "Male CAST Arm part.\nA slim sharp form that somehow\nalso gives off quiet intimidation.",
+    "Enabled": true
+  },
+  "340348": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n儀式的な伝飾を施されており\nあらゆる環境下において感受性が高い。",
+    "Text": "Male CAST Arm part.\nRitual decorations give it\nhigh environmental sensitivity.",
+    "Enabled": true
+  },
+  "340349": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n折れにくいギガンテスの素村を流用し\n見る者を圧倒するシルエットを実現。",
+    "Text": "Male CAST Arm part.\nUses tough Gigantes material to create\nan overwhelming silhouette.",
+    "Enabled": true
+  },
+  "340350": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n当たりが強いギガンテスの素村を流用し\n機動力を要する戦闘シーンで役立つ。",
+    "Text": "Male CAST Arm part.\nUses durable Gigantes material, useful\nin battles requiring high mobility.",
+    "Enabled": true
+  },
+  "340351": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\nマキア原生種の超重量伝甲を流用し、\n銅壁を思わせる頑強さ実現。",
+    "Text": "Male CAST Arm part.\nUses ultra-heavy Machia native armor\nfor fortress-like toughness.",
+    "Enabled": true
+  },
+  "340352": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n天然鉱をあしらった派手なデザインを\n採用しつつ、硬度と熱放射に優れる。",
+    "Text": "Male CAST Arm part.\nA flashy natural-mineral design with\nexcellent hardness and heat radiation.",
+    "Enabled": true
+  },
+  "340353": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n[ruby ほし]惑星[/ruby]ギガンテスの重厚長大な伝甲を流用し\n惑星の主を思わせるシルエットを再現。",
+    "Text": "Male CAST Arm part.\nUses massive [ruby ほし]planetary[/ruby] Gigantes armor\nto evoke the planet's ruler.",
+    "Enabled": true
+  },
+  "340354": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n一部に破損があるが致命的欠陥はなく\n充分に動作が可能となっている。",
+    "Text": "Male CAST Arm part.\nSome parts are damaged, but there are\nno critical defects and it still works.",
+    "Enabled": true
+  },
+  "340355": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n流線的な部分と鋭角的な部分が共存し\n独特の威圧感ながら破損箇所がある。",
+    "Text": "Male CAST Arm part.\nStreamlined curves and sharp angles remain\nimposing despite damaged sections.",
+    "Enabled": true
+  },
+  "340356": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n重厚かつ巨大で威圧感を与えるフォルム\nだが、一部が破損している。",
+    "Text": "Male CAST Arm part.\nA massive intimidating form,\nthough part of it is damaged.",
+    "Enabled": true
+  },
+  "340357": {
+    "OriginalText": "男性キャスト向けの腕部パーツ。\n存在を主張する流線形のデザインが\n華美ではあるが、一部破損している。",
+    "Text": "Male CAST Arm part.\nIts bold streamlined design is flashy,\nbut partially damaged.",
+    "Enabled": true
+  },
+  "340358": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n機動力と軽量化に突出したモデルであり\nハンタークラスの愛用者が多い。",
+    "Text": "Arm parts for female Casts. A very\nlightweight, mobile model, which has\nmany followers among Hunters.",
+    "Enabled": true
+  },
+  "340359": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n安定性が重視され、主にレンジャーが\n愛用するモデルで見た目の人気も高い。",
+    "Text": "Arm parts for female Casts. With a\nfocus on stability, they are popular\namong Rangers for their appearance.",
+    "Enabled": true
+  },
+  "340360": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\nあらゆる環境下で感応性を高める\nデザインで、フォースに人気が高い。",
+    "Text": "Arm parts for female Casts. A\npopular design among Forces for its\nsensitivity to atmospheric Photons.",
+    "Enabled": true
+  },
+  "340361": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\nバランスの良いデザインをしており\n愛用者も多く、安定した人気を誇る。",
+    "Text": "Arm parts for female Casts. These\npopular parts have a well-balanced\ndesign, with a ever growing fanbase.",
+    "Enabled": true
+  },
+  "340362": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n大火力に押し負けぬよう、伝甲を厚く\n重量を重くした火力戦用伝備。",
+    "Text": "Female CAST Arm part.\nHeavy armor and extra weight make it\nequipment for high-firepower battles.",
+    "Enabled": true
+  },
+  "340363": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n外気との接触部分が大きく確保され\n状況を敏感に察知することが可能。",
+    "Text": "Female CAST Arm part.\nLarge areas contact the outside air,\nallowing sensitive awareness of conditions.",
+    "Enabled": true
+  },
+  "340364": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n球状の機構は、必要に応じて周囲の\n環境記録を取得することもできる。",
+    "Text": "Arm parts for female Casts. The\nround plates are able to acquire\nenvironmental data as needed.",
+    "Enabled": true
+  },
+  "340365": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n軽量化を重視し、空気抵抗の低滅化など\n蕾人好みのカスタマイズが入っている。",
+    "Text": "Female CAST Arm part.\nLightweight design with reduced drag\nand specialist-oriented customization.",
+    "Enabled": true
+  },
+  "340366": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n威圧を目的とした玄々しい伝飾と\nそれに見合うだけの性能を持つ。",
+    "Text": "Female CAST Arm part.\nOrnate intimidating decoration paired\nwith performance to match.",
+    "Enabled": true
+  },
+  "340367": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n可愛らしい動洋を物したかのような\nフォルムで、人気が高い。",
+    "Text": "Female CAST Arm part.\nIts form resembles a cute animal\nand is highly popular.",
+    "Enabled": true
+  },
+  "340368": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n流魅な形が特微で、触れたもの全てを\n切り裂くような氷たさをも併せ持つ。",
+    "Text": "Female CAST Arm part.\nA graceful shape with a cold edge\nthat seems able to cut anything it touches.",
+    "Enabled": true
+  },
+  "340369": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n儀礼的な部分を重要視し、環境要因との\n相互作用を意識して作られた。",
+    "Text": "Female CAST Arm part.\nDesigned with ritual elements and\ninteraction with environmental factors in mind.",
+    "Enabled": true
+  },
+  "340370": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n仰典用ともとれる伝飾が特微で\n生体部分の露出が多く、跡惑的。",
+    "Text": "Female CAST Arm part.\nCeremonial-looking decorations and\nlarge exposed organic sections give it allure.",
+    "Enabled": true
+  },
+  "340371": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n折れにくいギガンテスの素村を流用し\n近づきがたい雰囲気を湿し出す。",
+    "Text": "Female CAST Arm part.\nUses tough Gigantes material,\ngiving it an unapproachable presence.",
+    "Enabled": true
+  },
+  "340372": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\nギガンテスのチェーンソーの翼を流用し\n触れる者を傷つける危険なシルエット。",
+    "Text": "Female CAST Arm part.\nUses Gigantes chainsaw wings for\na dangerous silhouette that can injure on contact.",
+    "Enabled": true
+  },
+  "340373": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n多重構造のギガンテス伝甲を流用し\n厚みのある防御態勢を実現。",
+    "Text": "Female CAST Arm part.\nUses multilayer Gigantes armor\nfor a thick defensive configuration.",
+    "Enabled": true
+  },
+  "340374": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n愛くるしいシルエットにラビーソの\nチェーンソーを隠し持つ危険なモデル。",
+    "Text": "Female CAST Arm part.\nA dangerous model hiding Rabieso chainsaws\ninside an adorable silhouette.",
+    "Enabled": true
+  },
+  "340375": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n天然鉱をあしらった鮮やかなデザインに\n機動性と重厚さを兼ね備えたモデル。",
+    "Text": "Arm parts for female Casts. A\nbeautiful design adorned with natural\nore, combining weight and mobility.",
+    "Enabled": true
+  },
+  "340376": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n[ruby ほし]惑星[/ruby]ギガンテスの重厚長大な伝甲を最大限\nデフォルメし、愛らしさを引き出した。",
+    "Text": "Female CAST Arm part.\nMassive [ruby ほし]planetary[/ruby] Gigantes armor\nis heavily stylized to make it cute.",
+    "Enabled": true
+  },
+  "340377": {
+    "OriginalText": "ヒュペリオン・アームの解説文",
+    "Text": "Hyperion Arm Description",
+    "Enabled": true
+  },
+  "340378": {
+    "OriginalText": "シャロン・アームの解説文",
+    "Text": "Sharon Arm Description",
+    "Enabled": true
+  },
+  "340379": {
+    "OriginalText": "シャロン：リペア・アームの解説文",
+    "Text": "Sharon: Repair Arm Description",
+    "Enabled": true
+  },
+  "340380": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n伝甲を厚く重量を増した火力戦用伝備で\n破損によりかえって貴禄が出ている。",
+    "Text": "Female CAST Arm part.\nHeavy firepower-battle equipment whose\ndamage oddly gives it more dignity.",
+    "Enabled": true
+  },
+  "340381": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n重要な儀礼的伝飾は、構造が繊細で\n一部がすでに破損している。",
+    "Text": "Female CAST Arm part.\nIts important ritual ornamentation is delicate\nand already partly damaged.",
+    "Enabled": true
+  },
+  "340382": {
+    "OriginalText": "女性キャスト向けの腕部パーツ。\n外気との接触部分が大きく確保された\n構造だが、一部が破損している。",
+    "Text": "Female CAST Arm part.\nLarge outside-air contact areas remain,\nbut part of the structure is damaged.",
+    "Enabled": true
+  },
+  "340383": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\nその機動性と、シャープなフォルムが\nハンタークラスに人気の理由。",
+    "Text": "Core parts for male Casts. Popular\nwith Hunters for their ease of\nmobility and their sharp appearance.",
+    "Enabled": true
+  },
+  "340384": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n安定性の高い箱形のフォルムがベースで\n主にレンジャークラスが愛用している。",
+    "Text": "Core parts for male Casts.\nA stable, boxy design mainly favored\nby Rangers.",
+    "Enabled": true
+  },
+  "340385": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\nゆったりとした霜のようなフォルムは\n外気への順応性を高めるという。",
+    "Text": "Male CAST Body part.\nIts relaxed frost-like form\nimproves adaptation to the outside air.",
+    "Enabled": true
+  },
+  "340386": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n空気抵抗を抑えた、突撃毛向の形が\n前線で戦うアークス達に好評。",
+    "Text": "Male CAST Body part.\nLow air resistance and an assault-oriented shape\nmake it popular with frontline ARKS.",
+    "Enabled": true
+  },
+  "340387": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n重厚かつ巨大なそのフォルムは\n居るだけで相手に威圧感を与える。",
+    "Text": "Male CAST Body part.\nIts massive, heavy form\nintimidates opponents by its presence alone.",
+    "Enabled": true
+  },
+  "340388": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n平面的な部分を意識的に多くする事で\n大気中の組成分子へ干渉しやすくした。",
+    "Text": "Male CAST Body part.\nMany flat surfaces make it easier\nto interact with molecules in the atmosphere.",
+    "Enabled": true
+  },
+  "340389": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n示威目的のシルエットを考慮しつつ\n射撃時等の動きを阻害しないよう設計。",
+    "Text": "Male CAST Body part.\nDesigned to look imposing without\ninterfering with movement while shooting.",
+    "Enabled": true
+  },
+  "340390": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n存在を主張する流線形のデザインは\n戦闘だけでなく平時であっても華美。",
+    "Text": "Male CAST Body part.\nIts bold streamlined design looks flashy\nboth in combat and everyday use.",
+    "Enabled": true
+  },
+  "340391": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n流線的な部分と鋭角的な部分が共存し\n独特の威圧感を湿し出している。",
+    "Text": "Male CAST Body part.\nStreamlined curves and sharp angles combine\nto create a unique intimidating look.",
+    "Enabled": true
+  },
+  "340392": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n軽く、消音性に優れた素村を使用し\n局地戦などで重宝される隠密性を得た。",
+    "Text": "Male CAST Body part.\nLight, sound-dampening materials provide\nstealth useful in localized combat.",
+    "Enabled": true
+  },
+  "340393": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n鋭く研ぎ澄まされたフォルムは\n氷たさと共に促厳さを感じさせる。",
+    "Text": "Male CAST Body part.\nIts razor-sharp form gives\na cold, austere impression.",
+    "Enabled": true
+  },
+  "340394": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\nすらっとしたシャープなフォルムだが\n不思議と静かな威圧感をも併せ持つ。",
+    "Text": "Male CAST Body part.\nA slim sharp form that somehow\nalso gives off quiet intimidation.",
+    "Enabled": true
+  },
+  "340395": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n儀式的な伝飾を施されており\nあらゆる環境下において感受性が高い。",
+    "Text": "Male CAST Body part.\nRitual decorations give it\nhigh environmental sensitivity.",
+    "Enabled": true
+  },
+  "340396": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n折れにくいギガンテスの素村を流用し\n見る者を圧倒するシルエットを実現。",
+    "Text": "Male CAST Body part.\nUses tough Gigantes material to create\nan overwhelming silhouette.",
+    "Enabled": true
+  },
+  "340397": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n当たりが強いギガンテスの素村を流用し\n機動力を要する戦闘シーンで役立つ。",
+    "Text": "Male CAST Body part.\nUses durable Gigantes material, useful\nin battles requiring high mobility.",
+    "Enabled": true
+  },
+  "340398": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\nマキア原生種の超重量伝甲を流用し、\n銅壁を思わせる頑強さ実現。",
+    "Text": "Male CAST Body part.\nUses ultra-heavy Machia native armor\nfor fortress-like toughness.",
+    "Enabled": true
+  },
+  "340399": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n天然鉱をあしらった派手なデザインを\n採用しつつ、硬度と熱放射に優れる。",
+    "Text": "Male CAST Body part.\nA flashy natural-mineral design with\nexcellent hardness and heat radiation.",
+    "Enabled": true
+  },
+  "340400": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n[ruby ほし]惑星[/ruby]ギガンテスの重厚長大な伝甲を流用し\n惑星の主を思わせるシルエットを再現。",
+    "Text": "Male CAST Body part.\nUses massive [ruby ほし]planetary[/ruby] Gigantes armor\nto evoke the planet's ruler.",
+    "Enabled": true
+  },
+  "340401": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n一部に破損があるが致命的欠陥はなく\n充分に動作が可能となっている。",
+    "Text": "Male CAST Body part.\nSome parts are damaged, but there are\nno critical defects and it still works.",
+    "Enabled": true
+  },
+  "340402": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n流線的な部分と鋭角的な部分が共存し\n独特の威圧感ながら破損箇所がある。",
+    "Text": "Male CAST Body part.\nStreamlined curves and sharp angles remain\nimposing despite damaged sections.",
+    "Enabled": true
+  },
+  "340403": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n重厚かつ巨大で威圧感を与えるフォルム\nだが、一部が破損している。",
+    "Text": "Male CAST Body part.\nA massive intimidating form,\nthough part of it is damaged.",
+    "Enabled": true
+  },
+  "340404": {
+    "OriginalText": "男性キャスト向けの基礎的なパーツ。\n存在を主張する流線形のデザインが\n華美ではあるが、一部破損している。",
+    "Text": "Male CAST Body part.\nIts bold streamlined design is flashy,\nbut partially damaged.",
+    "Enabled": true
+  },
+  "340405": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n機動力と軽量化に突出したモデルであり\nハンタークラスの愛用者が多い。",
+    "Text": "Core parts for female Casts. A very\nlightweight, mobile model, which has\nmany followers among Hunters.",
+    "Enabled": true
+  },
+  "340406": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n安定性が重視され、主にレンジャーが\n愛用するモデルで見た目の人気も高い。",
+    "Text": "Core parts for female Casts. With a\nfocus on stability, they are popular\namong Rangers for their appearance.",
+    "Enabled": true
+  },
+  "340407": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\nあらゆる環境下で感応性を高める\nデザインで、フォースに人気が高い。",
+    "Text": "Core parts for female Casts. A\npopular design among Forces for its\nsensitivity to atmospheric Photons.",
+    "Enabled": true
+  },
+  "340408": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\nバランスの良いデザインをしており\n愛用者も多く、安定した人気を誇る。",
+    "Text": "Core parts for female Casts. These\npopular parts have a well-balanced\ndesign, with a ever growing fanbase.",
+    "Enabled": true
+  },
+  "340409": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n大火力に押し負けぬよう、伝甲を厚く\n重量を重くした火力戦用伝備。",
+    "Text": "Female CAST Body part.\nHeavy armor and extra weight make it\nequipment for high-firepower battles.",
+    "Enabled": true
+  },
+  "340410": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n外気との接触部分が大きく確保され\n状況を敏感に察知することが可能。",
+    "Text": "Female CAST Body part.\nLarge areas contact the outside air,\nallowing sensitive awareness of conditions.",
+    "Enabled": true
+  },
+  "340411": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n球状の機構は、必要に応じて周囲の\n環境記録を取得することもできる。",
+    "Text": "Core parts for female Casts. The\nround plates are able to acquire\nenvironmental data as needed.",
+    "Enabled": true
+  },
+  "340412": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n軽量化を重視し、空気抵抗の低滅化など\n蕾人好みのカスタマイズが入っている。",
+    "Text": "Female CAST Body part.\nLightweight design with reduced drag\nand specialist-oriented customization.",
+    "Enabled": true
+  },
+  "340413": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n威圧を目的とした玄々しい伝飾と\nそれに見合うだけの性能を持つ。",
+    "Text": "Female CAST Body part.\nOrnate intimidating decoration paired\nwith performance to match.",
+    "Enabled": true
+  },
+  "340414": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n可愛らしい動洋を物したかのような\nフォルムで、人気が高い。",
+    "Text": "Female CAST Body part.\nIts form resembles a cute animal\nand is highly popular.",
+    "Enabled": true
+  },
+  "340415": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n流魅な形が特微で、触れたもの全てを\n切り裂くような氷たさをも併せ持つ。",
+    "Text": "Female CAST Body part.\nA graceful shape with a cold edge\nthat seems able to cut anything it touches.",
+    "Enabled": true
+  },
+  "340416": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n儀礼的な部分を重要視し、環境要因との\n相互作用を意識して作られた。",
+    "Text": "Female CAST Body part.\nDesigned with ritual elements and\ninteraction with environmental factors in mind.",
+    "Enabled": true
+  },
+  "340417": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n仰典用ともとれる伝飾が特微で\n生体部分の露出が多く、跡惑的。",
+    "Text": "Female CAST Body part.\nCeremonial-looking decorations and\nlarge exposed organic sections give it allure.",
+    "Enabled": true
+  },
+  "340418": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n折れにくいギガンテスの伝甲を流用し\n近づきがたい雰囲気を湿し出す。",
+    "Text": "Female CAST Body part.\nUses tough Gigantes armor,\ngiving it an unapproachable presence.",
+    "Enabled": true
+  },
+  "340419": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\nギガンテスのチェーンソーの翼を流用し\n触れる者を傷つける危険なシルエット。",
+    "Text": "Female CAST Body part.\nUses Gigantes chainsaw wings for\na dangerous silhouette that can injure on contact.",
+    "Enabled": true
+  },
+  "340420": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n多重構造のギガンテス伝甲を流用し\n厚みのある防御態勢を実現。",
+    "Text": "Female CAST Body part.\nUses multilayer Gigantes armor\nfor a thick defensive configuration.",
+    "Enabled": true
+  },
+  "340421": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n愛くるしいシルエットにラビーソの\nチェーンソーを隠し持つ危険なモデル。",
+    "Text": "Female CAST Body part.\nA dangerous model hiding Rabieso chainsaws\ninside an adorable silhouette.",
+    "Enabled": true
+  },
+  "340422": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n天然鉱をあしらった鮮やかなデザインに\n機動性と重厚さを兼ね備えたモデル。",
+    "Text": "Core parts for female Casts. A\nbeautiful design adorned with natural\nore, combining weight and mobility.",
+    "Enabled": true
+  },
+  "340423": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n[ruby ほし]惑星[/ruby]ギガンテスの重厚長大な伝甲を最大限\nデフォルメし、愛らしさを引き出した。",
+    "Text": "Female CAST Body part.\nMassive [ruby ほし]planetary[/ruby] Gigantes armor\nis heavily stylized to make it cute.",
+    "Enabled": true
+  },
+  "340424": {
+    "OriginalText": "ヒュペリオン・ボディの解説文",
+    "Text": "Hyperion Body Description",
+    "Enabled": true
+  },
+  "340425": {
+    "OriginalText": "シャロン・ボディの解説文",
+    "Text": "Sharon Body Description",
+    "Enabled": true
+  },
+  "340426": {
+    "OriginalText": "シャロン：リペア・ボディの解説文",
+    "Text": "Sharon: Repair Body Description",
+    "Enabled": true
+  },
+  "340427": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n伝甲を厚く重量を増した火力戦用伝備で\n破損によりかえって貴禄が出ている。",
+    "Text": "Female CAST Body part.\nHeavy firepower-battle equipment whose\ndamage oddly gives it more dignity.",
+    "Enabled": true
+  },
+  "340428": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n重要な儀礼的伝飾は、構造が繊細で\n一部がすでに破損している。",
+    "Text": "Female CAST Body part.\nIts important ritual ornamentation is delicate\nand already partly damaged.",
+    "Enabled": true
+  },
+  "340429": {
+    "OriginalText": "女性キャスト向けの基礎的なパーツ。\n外気との接触部分が大きく確保された\n構造だが、一部が破損している。",
+    "Text": "Female CAST Body part.\nLarge outside-air contact areas remain,\nbut part of the structure is damaged.",
+    "Enabled": true
+  },
+  "340430": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\nその機動性と、シャープなフォルムが\nハンタークラスに人気の理由。",
+    "Text": "Leg parts for male Casts. Popular\nwith Hunters for their ease of\nmobility and their sharp appearance.",
+    "Enabled": true
+  },
+  "340431": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n安定性の高い箱形のフォルムがベースで\n主にレンジャークラスが愛用している。",
+    "Text": "Leg parts for male Casts.\nA stable, boxy design mainly favored\nby Rangers.",
+    "Enabled": true
+  },
+  "340432": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\nゆったりとした霜のようなフォルムは\n外気への順応性を高めるという。",
+    "Text": "Male CAST Leg part.\nIts relaxed frost-like form\nimproves adaptation to the outside air.",
+    "Enabled": true
+  },
+  "340433": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n空気抵抗を抑えた、突撃毛向の形が\n前線で戦うアークス達に好評。",
+    "Text": "Male CAST Leg part.\nLow air resistance and an assault-oriented shape\nmake it popular with frontline ARKS.",
+    "Enabled": true
+  },
+  "340434": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n重厚かつ巨大なそのフォルムは\n居るだけで相手に威圧感を与える。",
+    "Text": "Male CAST Leg part.\nIts massive, heavy form\nintimidates opponents by its presence alone.",
+    "Enabled": true
+  },
+  "340435": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n平面的な部分を意識的に多くする事で\n大気中の組成分子へ干渉しやすくした。",
+    "Text": "Male CAST Leg part.\nMany flat surfaces make it easier\nto interact with molecules in the atmosphere.",
+    "Enabled": true
+  },
+  "340436": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n示威目的のシルエットを考慮しつつ\n射撃時等の動きを阻害しないよう設計。",
+    "Text": "Male CAST Leg part.\nDesigned to look imposing without\ninterfering with movement while shooting.",
+    "Enabled": true
+  },
+  "340437": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n存在を主張する流線形のデザインは\n戦闘だけでなく平時であっても華美。",
+    "Text": "Male CAST Leg part.\nIts bold streamlined design looks flashy\nboth in combat and everyday use.",
+    "Enabled": true
+  },
+  "340438": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n流線的な部分と鋭角的な部分が共存し\n独特の威圧感を湿し出している。",
+    "Text": "Male CAST Leg part.\nStreamlined curves and sharp angles combine\nto create a unique intimidating look.",
+    "Enabled": true
+  },
+  "340439": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n軽く、消音性に優れた素村を使用し\n局地戦などで重宝される隠密性を得た。",
+    "Text": "Male CAST Leg part.\nLight, sound-dampening materials provide\nstealth useful in localized combat.",
+    "Enabled": true
+  },
+  "340440": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n鋭く研ぎ澄まされたフォルムは\n氷たさと共に促厳さを感じさせる。",
+    "Text": "Male CAST Leg part.\nIts razor-sharp form gives\na cold, austere impression.",
+    "Enabled": true
+  },
+  "340441": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\nすらっとしたシャープなフォルムだが\n不思議と静かな威圧感をも併せ持つ。",
+    "Text": "Male CAST Leg part.\nA slim sharp form that somehow\nalso gives off quiet intimidation.",
+    "Enabled": true
+  },
+  "340442": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n儀式的な伝飾を施されており\nあらゆる環境下において感受性が高い。",
+    "Text": "Male CAST Leg part.\nRitual decorations give it\nhigh environmental sensitivity.",
+    "Enabled": true
+  },
+  "340443": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n折れにくいギガンテスの素村を流用し\n見る者を圧倒するシルエットを実現。",
+    "Text": "Male CAST Leg part.\nUses tough Gigantes material to create\nan overwhelming silhouette.",
+    "Enabled": true
+  },
+  "340444": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n当たりが強いギガンテスの素村を流用し\n機動力を要する戦闘シーンで役立つ。",
+    "Text": "Male CAST Leg part.\nUses durable Gigantes material, useful\nin battles requiring high mobility.",
+    "Enabled": true
+  },
+  "340445": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\nマキア原生種の超重量伝甲を流用し、\n銅壁を思わせる頑強さ実現。",
+    "Text": "Male CAST Leg part.\nUses ultra-heavy Machia native armor\nfor fortress-like toughness.",
+    "Enabled": true
+  },
+  "340446": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n天然鉱をあしらった派手なデザインを\n採用しつつ、硬度と熱放射に優れる。",
+    "Text": "Male CAST Leg part.\nA flashy natural-mineral design with\nexcellent hardness and heat radiation.",
+    "Enabled": true
+  },
+  "340447": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n[ruby ほし]惑星[/ruby]ギガンテスの重厚長大な伝甲を流用し\n惑星の主を思わせるシルエットを再現。",
+    "Text": "Male CAST Leg part.\nUses massive [ruby ほし]planetary[/ruby] Gigantes armor\nto evoke the planet's ruler.",
+    "Enabled": true
+  },
+  "340448": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n一部に破損があるが致命的欠陥はなく\n充分に動作が可能となっている。",
+    "Text": "Male CAST Leg part.\nSome parts are damaged, but there are\nno critical defects and it still works.",
+    "Enabled": true
+  },
+  "340449": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n流線的な部分と鋭角的な部分が共存し\n独特の威圧感ながら破損箇所がある。",
+    "Text": "Male CAST Leg part.\nStreamlined curves and sharp angles remain\nimposing despite damaged sections.",
+    "Enabled": true
+  },
+  "340450": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n重厚かつ巨大で威圧感を与えるフォルム\nだが、一部が破損している。",
+    "Text": "Male CAST Leg part.\nA massive intimidating form,\nthough part of it is damaged.",
+    "Enabled": true
+  },
+  "340451": {
+    "OriginalText": "男性キャスト向けの脚部パーツ。\n存在を主張する流線形のデザインが\n華美ではあるが、一部破損している。",
+    "Text": "Male CAST Leg part.\nIts bold streamlined design is flashy,\nbut partially damaged.",
+    "Enabled": true
+  },
+  "340452": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n機動力と軽量化に突出したモデルであり\nハンタークラスの愛用者が多い。",
+    "Text": "Leg parts for female Casts. A very\nlightweight, mobile model, which has\nmany followers among Hunters.",
+    "Enabled": true
+  },
+  "340453": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n安定性が重視され、主にレンジャーが\n愛用するモデルで見た目の人気も高い。",
+    "Text": "Leg parts for female Casts. With a\nfocus on stability, they are popular\namong Rangers for their appearance.",
+    "Enabled": true
+  },
+  "340454": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\nあらゆる環境下で感応性を高める\nデザインで、フォースに人気が高い。",
+    "Text": "Leg parts for female Casts. A\npopular design among Forces for its\nsensitivity to atmospheric Photons.",
+    "Enabled": true
+  },
+  "340455": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\nバランスの良いデザインをしており\n愛用者も多く、安定した人気を誇る。",
+    "Text": "Leg parts for female Casts. These\npopular parts have a well-balanced\ndesign, with a ever growing fanbase.",
+    "Enabled": true
+  },
+  "340456": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n大火力に押し負けぬよう、伝甲を厚く\n重量を重くした火力戦用伝備。",
+    "Text": "Female CAST Leg part.\nHeavy armor and extra weight make it\nequipment for high-firepower battles.",
+    "Enabled": true
+  },
+  "340457": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n外気との接触部分が大きく確保され\n状況を敏感に察知することが可能。",
+    "Text": "Female CAST Leg part.\nLarge areas contact the outside air,\nallowing sensitive awareness of conditions.",
+    "Enabled": true
+  },
+  "340458": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n球状の機構は、必要に応じて周囲の\n環境記録を取得することもできる。",
+    "Text": "Leg parts for female Casts. The\nround plates are able to acquire\nenvironmental data if necessary.",
+    "Enabled": true
+  },
+  "340459": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n軽量化を重視し、空気抵抗の低滅化など\n蕾人好みのカスタマイズが入っている。",
+    "Text": "Female CAST Leg part.\nLightweight design with reduced drag\nand specialist-oriented customization.",
+    "Enabled": true
+  },
+  "340460": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n威圧を目的とした玄々しい伝飾と\nそれに見合うだけの性能を持つ。",
+    "Text": "Female CAST Leg part.\nOrnate intimidating decoration paired\nwith performance to match.",
+    "Enabled": true
+  },
+  "340461": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n可愛らしい動洋を物したかのような\nフォルムで、人気が高い。",
+    "Text": "Female CAST Leg part.\nIts form resembles a cute animal\nand is highly popular.",
+    "Enabled": true
+  },
+  "340462": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n流魅な形が特微で、触れたもの全てを\n切り裂くような氷たさをも併せ持つ。",
+    "Text": "Female CAST Leg part.\nA graceful shape with a cold edge\nthat seems able to cut anything it touches.",
+    "Enabled": true
+  },
+  "340463": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n儀礼的な部分を重要視し、環境要因との\n相互作用を意識して作られた。",
+    "Text": "Female CAST Leg part.\nDesigned with ritual elements and\ninteraction with environmental factors in mind.",
+    "Enabled": true
+  },
+  "340464": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n仰典用ともとれる伝飾が特微で\n生体部分の露出が多く、跡惑的。",
+    "Text": "Female CAST Leg part.\nCeremonial-looking decorations and\nlarge exposed organic sections give it allure.",
+    "Enabled": true
+  },
+  "340465": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n折れにくいギガンテスの素村を流用し\n近づきがたい雰囲気を湿し出す。",
+    "Text": "Female CAST Leg part.\nUses tough Gigantes material,\ngiving it an unapproachable presence.",
+    "Enabled": true
+  },
+  "340466": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\nギガンテスのチェーンソーの翼を流用し\n触れる者を傷つける危険なシルエット。",
+    "Text": "Female CAST Leg part.\nUses Gigantes chainsaw wings for\na dangerous silhouette that can injure on contact.",
+    "Enabled": true
+  },
+  "340467": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n多重構造のギガンテス伝甲を流用し\n厚みのある防御態勢を実現。",
+    "Text": "Female CAST Leg part.\nUses multilayer Gigantes armor\nfor a thick defensive configuration.",
+    "Enabled": true
+  },
+  "340468": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n愛くるしいシルエットにラビーソの\nチェーンソーを隠し持つ危険なモデル。",
+    "Text": "Female CAST Leg part.\nA dangerous model hiding Rabieso chainsaws\ninside an adorable silhouette.",
+    "Enabled": true
+  },
+  "340469": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n天然鉱をあしらった鮮やかなデザインに\n機動性と重厚さを兼ね備えたモデル。",
+    "Text": "Leg parts for female Casts. A\nbeautiful design adorned with natural\nore, combining weight and mobility.",
+    "Enabled": true
+  },
+  "340470": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n[ruby ほし]惑星[/ruby]ギガンテスの重厚長大な伝甲を最大限\nデフォルメし、愛らしさを引き出した。",
+    "Text": "Female CAST Leg part.\nMassive [ruby ほし]planetary[/ruby] Gigantes armor\nis heavily stylized to make it cute.",
+    "Enabled": true
+  },
+  "340471": {
+    "OriginalText": "ヒュペリオン・レッグの解説文",
+    "Text": "Hyperion Leg Description",
+    "Enabled": true
+  },
+  "340472": {
+    "OriginalText": "シャロン・レッグの解説文",
+    "Text": "Sharon Leg Description",
+    "Enabled": true
+  },
+  "340473": {
+    "OriginalText": "シャロン：リペア・レッグの解説文",
+    "Text": "Sharon: Repair Leg Description",
+    "Enabled": true
+  },
+  "340474": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n伝甲を厚く重量を増した火力戦用伝備で\n破損によりかえって貴禄が出ている。",
+    "Text": "Female CAST Leg part.\nHeavy firepower-battle equipment whose\ndamage oddly gives it more dignity.",
+    "Enabled": true
+  },
+  "340475": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n重要な儀礼的伝飾は、構造が繊細で\n一部がすでに破損している。",
+    "Text": "Female CAST Leg part.\nIts important ritual ornamentation is delicate\nand already partly damaged.",
+    "Enabled": true
+  },
+  "340476": {
+    "OriginalText": "女性キャスト向けの脚部パーツ。\n外気との接触部分が大きく確保された\n構造だが、一部が破損している。",
+    "Text": "Female CAST Leg part.\nLarge outside-air contact areas remain,\nbut part of the structure is damaged.",
+    "Enabled": true
+  },
+  "340477": {
+    "OriginalText": "４つのアルカナのうち、ダイヤを司るスーツ。\nその名が示すおり、ゴージャスな伝いと\n完壁な防御性能を兼ね備えている。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "A suit representing Diamonds among four Arcana.\nAs the name suggests, it combines luxury\nwith perfect defensive performance.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340478": {
+    "OriginalText": "４つのアルカナのうち、ダイヤを司るドレス。\nその名が示すおり、ゴージャスな伝いと\n完壁な防御性能を兼ね備えている。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "A dress representing Diamonds among four Arcana.\nAs the name suggests, it combines luxury\nwith perfect defensive performance.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340480": {
+    "OriginalText": "仮",
+    "Text": "Temporary",
+    "Enabled": true
+  },
+  "340481": {
+    "OriginalText": "正義の味方を気取るアークススーツ。\nそこにいるだけで子どもたちに信頼され\n熱い眼差しで見つめられること確実。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "ARKS suit for pretending to be a hero.\nChildren will trust you just for wearing it\nand stare with admiration.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340482": {
+    "OriginalText": "女の子らしさを冷めたアークススーツ。\n戦場に舞う可憐な蝶を思わせるその姿に\n見る者は思わず守ってあげたくなる。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "ARKS suit filled with girlish charm.\nLike a delicate butterfly on the battlefield,\nit makes onlookers want to protect the wearer.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340486": {
+    "OriginalText": "仮",
+    "Text": "Temporary",
+    "Enabled": true
+  },
+  "340502": {
+    "OriginalText": "宇宙開柘隊で使われる一般的な戦闘服。\n外宇宙での戦闘にも耐えうる程の\n強度と柔軟性を持ち合わせる一品。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Standard combat wear for a space pioneer force.\nStrong and flexible enough to withstand\ncombat in deep space.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340503": {
+    "OriginalText": "宇宙開柘隊で使われる一般的な戦闘服。\n軽量な伝備ながら、十分な防御性を誇る\n星の産での旅をサポートする心強い伝備。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Standard combat wear for a space pioneer force.\nLightweight yet sufficiently protective,\nreliable gear for travel among the stars.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340504": {
+    "OriginalText": "とある惑星の戦乙女・ヴァルキリーの力を\n秘めた美しい衣服。伝備者の無事を祈る\n人々の想いが込められている。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Beautiful clothing holding the power\nof a Valkyrie from another planet. It carries\nthe hopes of people praying for the wearer.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340505": {
+    "OriginalText": "使い込まれた味のあるレザージャケット。\nカジュアルかつどこかワイルドな印象を\n持つヴァシュロンお気に入りの品。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "A well-worn leather jacket with character.\nCasual with a wild edge,\nand a favorite of Vashyron.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340506": {
+    "OriginalText": "動きやすさとデザイン性を重視した\nカジュアルな若者向けのジャケット。\n伸温性があり、撃しい動きも安心。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Casual jacket for young people, focused\non mobility and design. Stretchy enough\nfor intense movement.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340507": {
+    "OriginalText": "女性らしさを感じさせる軽やかなコート。\n動く様はまるで舞うかの如くたなびく。\n胸のリボンがポイントである。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "A light coat with a feminine feel.\nIt flows as if dancing when the wearer moves.\nThe chest ribbon is the key detail.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  },
+  "340508": {
+    "OriginalText": "かつてヴァルキュリアがまとったとされる衣伝。\nラグナイト製によるその伝備は、\n継承者が着ることで多大な効果を発揮する。\n[a 03]※この服はカラーを変更できません[b]",
+    "Text": "Clothing once worn by a Valkyria.\nMade of Ragnite, it shows tremendous power\nwhen worn by its inheritor.\n[a 03]This outfit's color cannot be changed.[b]",
+    "Enabled": true
+  }
+}

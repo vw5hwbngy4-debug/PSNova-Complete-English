@@ -1,0 +1,182 @@
+{
+  "370000": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "370001": {
+    "OriginalText": "モノメイト",
+    "Text": "Monomate",
+    "Enabled": true
+  },
+  "370002": {
+    "OriginalText": "ディメイト",
+    "Text": "Dimate",
+    "Enabled": true
+  },
+  "370003": {
+    "OriginalText": "トリメイト",
+    "Text": "Trimate",
+    "Enabled": true
+  },
+  "370004": {
+    "OriginalText": "ソルアトマイザー",
+    "Text": "Sol Atomizer",
+    "Enabled": true
+  },
+  "370005": {
+    "OriginalText": "ムーンアトマイザー",
+    "Text": "Moon Atomizer",
+    "Enabled": true
+  },
+  "370006": {
+    "OriginalText": "スターアトマイザー",
+    "Text": "Star Atomizer",
+    "Enabled": true
+  },
+  "370007": {
+    "OriginalText": "コスモアトマイザー",
+    "Text": "Cosmo Atomizer",
+    "Enabled": true
+  },
+  "370008": {
+    "OriginalText": "シフタライド",
+    "Text": "Shiftaride",
+    "Enabled": true
+  },
+  "370009": {
+    "OriginalText": "デバンライド",
+    "Text": "Debanride",
+    "Enabled": true
+  },
+  "370010": {
+    "OriginalText": "グランピース",
+    "Text": "Gran Piece",
+    "Enabled": true
+  },
+  "370011": {
+    "OriginalText": "グランピース(炎属性)",
+    "Text": "Gran Piece (Fire)",
+    "Enabled": true
+  },
+  "370012": {
+    "OriginalText": "グランピース(劇属性)",
+    "Text": "Gran Piece (Ice)",
+    "Enabled": true
+  },
+  "370013": {
+    "OriginalText": "グランピース(雷属性)",
+    "Text": "Gran Piece (Lightning)",
+    "Enabled": true
+  },
+  "370014": {
+    "OriginalText": "グランピース(風属性)",
+    "Text": "Gran Piece (Wind)",
+    "Enabled": true
+  },
+  "370015": {
+    "OriginalText": "グランピース(光属性)",
+    "Text": "Gran Piece (Light)",
+    "Enabled": true
+  },
+  "370016": {
+    "OriginalText": "グランピース(闇属性)",
+    "Text": "Gran Piece (Dark)",
+    "Enabled": true
+  },
+  "370017": {
+    "OriginalText": "リングジェネレーター",
+    "Text": "Ring Generator",
+    "Enabled": true
+  },
+  "380000": {
+    "OriginalText": "---",
+    "Text": "",
+    "Enabled": false
+  },
+  "380001": {
+    "OriginalText": "アークス御用達の回復剤。\n使用することでＨＰが回復する。",
+    "Text": "Recovery item provided by ARKS. Restores\nHP when used.",
+    "Enabled": true
+  },
+  "380002": {
+    "OriginalText": "アークス御用達の強化回復剤。\n使用することでＨＰが大きく回復する。",
+    "Text": "Recovery item provided by ARKS.\nSignificantly restores HP when used.",
+    "Enabled": true
+  },
+  "380003": {
+    "OriginalText": "アークス御用達の完全回復剤。\n使用することでＨＰが全回復する。",
+    "Text": "Recovery item provided by ARKS.\nCompletely restores HP when used.",
+    "Enabled": true
+  },
+  "380004": {
+    "OriginalText": "広範囲に及ぶ状態異常用の治療薬。\n使用した者と、周囲にいる味方の\n状態異常を回復させることができる。",
+    "Text": "A wide-ranged treatment for abnormal\nstatus. Allows the user to cure the\nabnormal status of all nearby players.",
+    "Enabled": true
+  },
+  "380005": {
+    "OriginalText": "広範囲に及ぶ復活薬。\n使用した者の周囲にいる戦闘不能状態の\n味方を復活させることができる。",
+    "Text": "A wide-ranged revival medicine. Allows\nthe user to revive all nearby\nincapacitated players.",
+    "Enabled": true
+  },
+  "380006": {
+    "OriginalText": "広範囲に及ぶ回復剤。\n使用した者と、周囲にいる味方の\nＨＰを大きく回復させる。",
+    "Text": "A wide-ranged recovery item. Allows the\nuser to heal all nearby players.",
+    "Enabled": true
+  },
+  "380007": {
+    "OriginalText": "広範囲に及ぶ完全回復剤。\n使用した者と、周囲にいる味方を\n完全な状態まで回復させる。",
+    "Text": "A wide-ranged full recovery item. Allows\nthe user to heal all nearby players into\nperfect condition.",
+    "Enabled": true
+  },
+  "380008": {
+    "OriginalText": "広範囲に及ぶ攻撃強化剤。\n使用した者と、周囲にいる味方の\n攻撃力を強化する。",
+    "Text": "A wide-ranged attack boosting item.\nAllows the user to boost the attack of\nall nearby players.",
+    "Enabled": true
+  },
+  "380009": {
+    "OriginalText": "広範囲に及ぶ防御強化剤。\n使用した者と、周囲にいる味方の\n防御力を強化する。",
+    "Text": "A wide-ranged defense boosting item.\nAllows the user to boost the defense of\nall nearby players.",
+    "Enabled": true
+  },
+  "380010": {
+    "OriginalText": "グランのエネルギーを蓄えた鉱物結晶。\n未知の惑星マキアにおいて、あらゆる\n物資に加工が可能な唯一の材料となる。",
+    "Text": "A Crystaline Ore that contains Gran\nEnergy. Native to Mahkia, it can be\nprocessed into materials for equipment.",
+    "Enabled": true
+  },
+  "380011": {
+    "OriginalText": "グランのエネルギーを蓄えた鉱物結晶。\n火の粉が舞うような灼熱の環境下で\n炎属性を帯び、赤く輝いている。",
+    "Text": "A Crystaline Ore that contains Gran\nEnergy. When exposed to heat, it shines\nred as it's imbued with the power of\nFire.",
+    "Enabled": true
+  },
+  "380012": {
+    "OriginalText": "グランのエネルギーを蓄えた鉱物結晶。\n氷雪地帯のような極寒の環境下で\n氷属性を帯び、青く輝いている。",
+    "Text": "A Crystaline Ore that contains Gran\nEnergy. When exposed to arctic\nconditions, it shines blue as it's\nimbued with the power of Ice.",
+    "Enabled": true
+  },
+  "380013": {
+    "OriginalText": "グランのエネルギーを蓄えた鉱物結晶。\n落雷の影響を受けやすい降雨時に\n雷属性を帯び、黄色く輝いている。",
+    "Text": "A Crystaline Ore that contains Gran\nEnergy. When exposed to lightning\nstrikes, it shines yellow as it's imbued\nwith the power of Lightning.",
+    "Enabled": true
+  },
+  "380014": {
+    "OriginalText": "グランのエネルギーを蓄えた鉱物結晶。\n砂塵の影響を受けやすい強風時に\n風属性を帯び、緑色に輝いている。",
+    "Text": "A Crystaline Ore that contains Gran\nEnergy. When exposed to strong wind, it\nshines green as it's imbued with the\npower of Wind.",
+    "Enabled": true
+  },
+  "380015": {
+    "OriginalText": "グランのエネルギーを蓄えた鉱物結晶。\n光属性を帯び、橙色に輝いている。\n原生種の蛍の影響らしいが詳細は不明。",
+    "Text": "A Crystaline Ore that contains Gran\nEnergy. The native species seem to be influenced\nby it. It's details are unknown, however\nit glows orange with the power of Light.",
+    "Enabled": true
+  },
+  "380016": {
+    "OriginalText": "グランのエネルギーを蓄えた鉱物結晶。\n闇属性を帯び、紫色に輝いている。\n原生種の蛍の影響らしいが詳細は不明。",
+    "Text": "A Crystaline Ore that contains Gran\nEnergy. The native species seem to be influenced\nby it. It's details are unknown, however\nit glows purple with the power of Dark.",
+    "Enabled": true
+  },
+  "380017": {
+    "OriginalText": "使い捨ての簡易式ヘイロウ。装備を\n変更せずにアイテムとして使用できる。\n足場【リングフィールド】を作成する。",
+    "Text": "A disposable Ring Generator without the\nneed of a Halo. Can be used without\ncharging to create a [Ring Platform].",
+    "Enabled": true
+  }
+}

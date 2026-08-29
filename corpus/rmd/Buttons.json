@@ -1,0 +1,462 @@
+{
+  "430000": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "430001": {
+    "OriginalText": "決定",
+    "Text": "Accept",
+    "Enabled": true
+  },
+  "430002": {
+    "OriginalText": "キャンセル",
+    "Text": "Cancel",
+    "Enabled": true
+  },
+  "430003": {
+    "OriginalText": "ソート",
+    "Text": "Sort",
+    "Enabled": true
+  },
+  "430004": {
+    "OriginalText": "情報切替",
+    "Text": "Switch Info",
+    "Enabled": true
+  },
+  "430005": {
+    "OriginalText": "回転",
+    "Text": "Rotate",
+    "Enabled": true
+  },
+  "430006": {
+    "OriginalText": "ロック",
+    "Text": "Lock",
+    "Enabled": true
+  },
+  "430007": {
+    "OriginalText": "外す",
+    "Text": "Remove",
+    "Enabled": true
+  },
+  "430008": {
+    "OriginalText": "表示/非表示",
+    "Text": "Show/Hide",
+    "Enabled": true
+  },
+  "430009": {
+    "OriginalText": "階層切替",
+    "Text": "Switch Level",
+    "Enabled": true
+  },
+  "430010": {
+    "OriginalText": "破棄",
+    "Text": "Discard",
+    "Enabled": true
+  },
+  "430011": {
+    "OriginalText": "ステータス",
+    "Text": "Status",
+    "Enabled": true
+  },
+  "430012": {
+    "OriginalText": "リーダー",
+    "Text": "Leader",
+    "Enabled": true
+  },
+  "430013": {
+    "OriginalText": "スキル一覧",
+    "Text": "Skills List",
+    "Enabled": true
+  },
+  "430014": {
+    "OriginalText": "ストーリー",
+    "Text": "Story",
+    "Enabled": true
+  },
+  "430015": {
+    "OriginalText": "約束",
+    "Text": "Promise",
+    "Enabled": true
+  },
+  "430016": {
+    "OriginalText": "リスト表示",
+    "Text": "List Display",
+    "Enabled": true
+  },
+  "430017": {
+    "OriginalText": "試着",
+    "Text": "Try On",
+    "Enabled": true
+  },
+  "430018": {
+    "OriginalText": "再生",
+    "Text": "Playback",
+    "Enabled": true
+  },
+  "430019": {
+    "OriginalText": "ボイス再生",
+    "Text": "Voice",
+    "Enabled": true
+  },
+  "430020": {
+    "OriginalText": "編集取消",
+    "Text": "Cancel Edits",
+    "Enabled": true
+  },
+  "430021": {
+    "OriginalText": "瞳選択",
+    "Text": "Eye Selection",
+    "Enabled": true
+  },
+  "430022": {
+    "OriginalText": "瞳カラー設定",
+    "Text": "Set Eye Color",
+    "Enabled": true
+  },
+  "430023": {
+    "OriginalText": "まゆ選択",
+    "Text": "Eyebrow Selection",
+    "Enabled": true
+  },
+  "430024": {
+    "OriginalText": "まゆカラー設定",
+    "Text": "Set Eyebrow Color",
+    "Enabled": true
+  },
+  "430025": {
+    "OriginalText": "ヘアスタイル選択",
+    "Text": "Hairstyle Selection",
+    "Enabled": true
+  },
+  "430026": {
+    "OriginalText": "ヘアカラー設定",
+    "Text": "Set Hair Color",
+    "Enabled": true
+  },
+  "430027": {
+    "OriginalText": "ヘッドパーツ選択",
+    "Text": "Head Part Selection",
+    "Enabled": true
+  },
+  "430028": {
+    "OriginalText": "ヘッドパーツカラー設定",
+    "Text": "Set Head Part Color",
+    "Enabled": true
+  },
+  "430029": {
+    "OriginalText": "コスチューム選択",
+    "Text": "Costume Selection",
+    "Enabled": true
+  },
+  "430030": {
+    "OriginalText": "コスチュームカラー設定",
+    "Text": "Set Costume Color",
+    "Enabled": true
+  },
+  "430031": {
+    "OriginalText": "配置済みリスト",
+    "Text": "Deployed",
+    "Enabled": true
+  },
+  "430032": {
+    "OriginalText": "所有リスト",
+    "Text": "Facilities",
+    "Enabled": true
+  },
+  "430033": {
+    "OriginalText": "戻る",
+    "Text": "Return",
+    "Enabled": true
+  },
+  "430034": {
+    "OriginalText": "選択",
+    "Text": "Select",
+    "Enabled": true
+  },
+  "430035": {
+    "OriginalText": "位置決定",
+    "Text": "Confirm",
+    "Enabled": true
+  },
+  "430036": {
+    "OriginalText": "自動選択",
+    "Text": "Auto Select",
+    "Enabled": true
+  },
+  "430037": {
+    "OriginalText": "詳細表示",
+    "Text": "Detail View",
+    "Enabled": true
+  },
+  "430038": {
+    "OriginalText": "詳細切替",
+    "Text": "Switch Details",
+    "Enabled": true
+  },
+  "430039": {
+    "OriginalText": "詳細消去",
+    "Text": "Clear Details",
+    "Enabled": true
+  },
+  "430040": {
+    "OriginalText": "ソート切替",
+    "Text": "Switch Sorting",
+    "Enabled": true
+  },
+  "430041": {
+    "OriginalText": "移動",
+    "Text": "Move",
+    "Enabled": true
+  },
+  "430042": {
+    "OriginalText": "設定を初期化",
+    "Text": "Default Settings",
+    "Enabled": true
+  },
+  "430043": {
+    "OriginalText": "設定完了",
+    "Text": "Confirm Settings",
+    "Enabled": true
+  },
+  "430044": {
+    "OriginalText": "左右切替",
+    "Text": "Left/Right",
+    "Enabled": true
+  },
+  "430045": {
+    "OriginalText": "ステルス",
+    "Text": "Hide",
+    "Enabled": true
+  },
+  "430046": {
+    "OriginalText": "設置完了",
+    "Text": "Finish",
+    "Enabled": true
+  },
+  "430047": {
+    "OriginalText": "中止",
+    "Text": "Stop",
+    "Enabled": true
+  },
+  "430048": {
+    "OriginalText": "選択",
+    "Text": "Option",
+    "Enabled": true
+  },
+  "430049": {
+    "OriginalText": "情報表示ON/OFF",
+    "Text": "Info ON/OFF",
+    "Enabled": true
+  },
+  "430050": {
+    "OriginalText": "カラー設定",
+    "Text": "Set Color",
+    "Enabled": true
+  },
+  "430051": {
+    "OriginalText": "ビジュアル表示",
+    "Text": "Visual Display",
+    "Enabled": true
+  },
+  "430052": {
+    "OriginalText": "キャラクター表示",
+    "Text": "Character Display",
+    "Enabled": true
+  },
+  "430053": {
+    "OriginalText": "すべて自動選択",
+    "Text": "Auto Select All",
+    "Enabled": true
+  },
+  "430054": {
+    "OriginalText": "情報切替",
+    "Text": "Switch Info",
+    "Enabled": true
+  },
+  "430055": {
+    "OriginalText": "方向キー左右：",
+    "Text": "D-Pad Left/Right",
+    "Enabled": true
+  },
+  "430056": {
+    "OriginalText": "スキルボード切替",
+    "Text": "Switch SB",
+    "Enabled": true
+  },
+  "430057": {
+    "OriginalText": "呼び出す",
+    "Text": "Call",
+    "Enabled": true
+  },
+  "430058": {
+    "OriginalText": "お気に入り",
+    "Text": "Favorite",
+    "Enabled": true
+  },
+  "430059": {
+    "OriginalText": "おすすめ選択",
+    "Text": "Recommended Selection",
+    "Enabled": true
+  },
+  "430060": {
+    "OriginalText": "カメラ初期化",
+    "Text": "Camera Reset",
+    "Enabled": true
+  },
+  "430061": {
+    "OriginalText": "パーツ位置初期化",
+    "Text": "Reset Position",
+    "Enabled": true
+  },
+  "430062": {
+    "OriginalText": "スキル表示",
+    "Text": "Skills",
+    "Enabled": true
+  },
+  "430063": {
+    "OriginalText": "退出",
+    "Text": "Leave",
+    "Enabled": true
+  },
+  "430064": {
+    "OriginalText": "コスチュームON/OFF",
+    "Text": "Costume ON/OFF",
+    "Enabled": true
+  },
+  "430065": {
+    "OriginalText": "燥作説明23",
+    "Text": "Control Guide23",
+    "Enabled": true
+  },
+  "430066": {
+    "OriginalText": "燥作説明24",
+    "Text": "Control Guide24",
+    "Enabled": true
+  },
+  "430067": {
+    "OriginalText": "燥作説明25",
+    "Text": "Control Guide25",
+    "Enabled": true
+  },
+  "430068": {
+    "OriginalText": "燥作説明26",
+    "Text": "Control Guide26",
+    "Enabled": true
+  },
+  "430069": {
+    "OriginalText": "燥作説明27",
+    "Text": "Control Guide27",
+    "Enabled": true
+  },
+  "430070": {
+    "OriginalText": "燥作説明28",
+    "Text": "Control Guide28",
+    "Enabled": true
+  },
+  "430071": {
+    "OriginalText": "燥作説明29",
+    "Text": "Control Guide29",
+    "Enabled": true
+  },
+  "430072": {
+    "OriginalText": "燥作説明30",
+    "Text": "Control Guide30",
+    "Enabled": true
+  },
+  "430073": {
+    "OriginalText": "燥作説明31",
+    "Text": "Control Guide31",
+    "Enabled": true
+  },
+  "430074": {
+    "OriginalText": "燥作説明32",
+    "Text": "Control Guide32",
+    "Enabled": true
+  },
+  "430075": {
+    "OriginalText": "燥作説明33",
+    "Text": "Control Guide33",
+    "Enabled": true
+  },
+  "430076": {
+    "OriginalText": "燥作説明34",
+    "Text": "Control Guide34",
+    "Enabled": true
+  },
+  "430077": {
+    "OriginalText": "燥作説明35",
+    "Text": "Control Guide35",
+    "Enabled": true
+  },
+  "430078": {
+    "OriginalText": "燥作説明36",
+    "Text": "Control Guide36",
+    "Enabled": true
+  },
+  "430079": {
+    "OriginalText": "燥作説明37",
+    "Text": "Control Guide37",
+    "Enabled": true
+  },
+  "430080": {
+    "OriginalText": "燥作説明38",
+    "Text": "Control Guide38",
+    "Enabled": true
+  },
+  "430081": {
+    "OriginalText": "燥作説明39",
+    "Text": "Control Guide39",
+    "Enabled": true
+  },
+  "430082": {
+    "OriginalText": "燥作説明40",
+    "Text": "Control Guide40",
+    "Enabled": true
+  },
+  "430083": {
+    "OriginalText": "燥作説明41",
+    "Text": "Control Guide41",
+    "Enabled": true
+  },
+  "430084": {
+    "OriginalText": "燥作説明42",
+    "Text": "Control Guide42",
+    "Enabled": true
+  },
+  "430085": {
+    "OriginalText": "燥作説明43",
+    "Text": "Control Guide43",
+    "Enabled": true
+  },
+  "430086": {
+    "OriginalText": "燥作説明44",
+    "Text": "Control Guide44",
+    "Enabled": true
+  },
+  "430087": {
+    "OriginalText": "燥作説明45",
+    "Text": "Control Guide45",
+    "Enabled": true
+  },
+  "430088": {
+    "OriginalText": "燥作説明46",
+    "Text": "Control Guide46",
+    "Enabled": true
+  },
+  "430089": {
+    "OriginalText": "燥作説明47",
+    "Text": "Control Guide47",
+    "Enabled": true
+  },
+  "430090": {
+    "OriginalText": "燥作説明48",
+    "Text": "Control Guide48",
+    "Enabled": true
+  },
+  "430091": {
+    "OriginalText": "燥作説明49",
+    "Text": "Control Guide49",
+    "Enabled": true
+  }
+}

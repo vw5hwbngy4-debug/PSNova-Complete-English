@@ -1,0 +1,36 @@
+{
+  "glyph_source": "RECONSTRUCTED_MINIMAL_FROM_KNOWN_PLAINTEXT_RMDS_WITH_VISUAL_ALIASES",
+  "official_glyphs_fetch_status": "BLOCKED_BY_4MB_WEB_FETCH_LIMIT",
+  "glyph_file_sha256": "f478608ee70a5579252fbcffdae8268e49396be8925dd0183d3383d3b909758a",
+  "glyph_file_size": 23454,
+  "basic_charset_entries": 116,
+  "basic_ruby_entries": 26,
+  "required_normal_chars": 116,
+  "mapped_normal_chars": 116,
+  "required_ruby_chars": 26,
+  "mapped_ruby_chars": 26,
+  "unmapped_chars": [],
+  "compile_text_normalizations": 7,
+  "visual_aliases": {
+    "’": {
+      "maps_to": "'",
+      "reason": "VISUAL_ALIAS_STRAIGHT_APOSTROPHE",
+      "code": "0x8d"
+    },
+    "“": {
+      "maps_to": "\"",
+      "reason": "VISUAL_ALIAS_STRAIGHT_DOUBLE_QUOTE",
+      "code": "0x292"
+    },
+    "•": {
+      "maps_to": "*",
+      "reason": "VISUAL_ALIAS_ASTERISK",
+      "code": "0x294"
+    },
+    "☆": {
+      "maps_to": "★",
+      "reason": "VISUAL_ALIAS_BLACK_STAR",
+      "code": "0x2f4"
+    }
+  }
+}

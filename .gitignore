@@ -1,0 +1,10 @@
+# Local build outputs
+_psnova_build_work/
+compiled/
+canonical/
+*.cpk
+*.pkg
+*.vpk
+*.psvimg
+__pycache__/
+*.pyc

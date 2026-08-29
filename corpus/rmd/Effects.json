@@ -1,0 +1,1722 @@
+{
+  "160000": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "160001": {
+    "OriginalText": "ＨＰ",
+    "Text": "HP",
+    "Enabled": true
+  },
+  "160002": {
+    "OriginalText": "ＧＰ",
+    "Text": "GP",
+    "Enabled": true
+  },
+  "160003": {
+    "OriginalText": "打撃力",
+    "Text": "S-ATK",
+    "Enabled": true
+  },
+  "160004": {
+    "OriginalText": "射撃力",
+    "Text": "R-ATK",
+    "Enabled": true
+  },
+  "160005": {
+    "OriginalText": "法撃力",
+    "Text": "T-ATK",
+    "Enabled": true
+  },
+  "160006": {
+    "OriginalText": "技量",
+    "Text": "DEX",
+    "Enabled": true
+  },
+  "160007": {
+    "OriginalText": "打撃防御",
+    "Text": "S-DEF",
+    "Enabled": true
+  },
+  "160008": {
+    "OriginalText": "射撃防御",
+    "Text": "R-DEF",
+    "Enabled": true
+  },
+  "160009": {
+    "OriginalText": "法撃防御",
+    "Text": "T-DEF",
+    "Enabled": true
+  },
+  "160010": {
+    "OriginalText": "残ＨＰ",
+    "Text": "Remaining HP",
+    "Enabled": true
+  },
+  "160011": {
+    "OriginalText": "炎属性攻撃力",
+    "Text": "Fire Damage",
+    "Enabled": true
+  },
+  "160012": {
+    "OriginalText": "劇属性攻撃力",
+    "Text": "Ice Damage",
+    "Enabled": true
+  },
+  "160013": {
+    "OriginalText": "雷属性攻撃力",
+    "Text": "Lightning Damage",
+    "Enabled": true
+  },
+  "160014": {
+    "OriginalText": "風属性攻撃力",
+    "Text": "Wind Damage",
+    "Enabled": true
+  },
+  "160015": {
+    "OriginalText": "光属性攻撃力",
+    "Text": "Light Damage",
+    "Enabled": true
+  },
+  "160016": {
+    "OriginalText": "闇属性攻撃力",
+    "Text": "Dark Damage",
+    "Enabled": true
+  },
+  "160017": {
+    "OriginalText": "ＨＰアップ",
+    "Text": "HP Up",
+    "Enabled": true
+  },
+  "160018": {
+    "OriginalText": "攻撃力アップ",
+    "Text": "Attack",
+    "Enabled": true
+  },
+  "160019": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160020": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160021": {
+    "OriginalText": "防御力アップ",
+    "Text": "Defense",
+    "Enabled": true
+  },
+  "160022": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160023": {
+    "OriginalText": "効果範囲倍率",
+    "Text": "Effect Range",
+    "Enabled": true
+  },
+  "160024": {
+    "OriginalText": "シフタ発生回数加算",
+    "Text": "Shifta Burst",
+    "Enabled": true
+  },
+  "160025": {
+    "OriginalText": "デバンド発生回数加算",
+    "Text": "Deband Burst",
+    "Enabled": true
+  },
+  "160026": {
+    "OriginalText": "ＧＰ回復量アップ",
+    "Text": "GP Recovery Amount Up",
+    "Enabled": true
+  },
+  "160027": {
+    "OriginalText": "リキャスト短温時間補正",
+    "Text": "Shorten Cast Time",
+    "Enabled": true
+  },
+  "160028": {
+    "OriginalText": "GBポイント上昇量",
+    "Text": "GB Rise Amount",
+    "Enabled": true
+  },
+  "160029": {
+    "OriginalText": "消費ＧＰ",
+    "Text": "GP Cost",
+    "Enabled": true
+  },
+  "160030": {
+    "OriginalText": "アイテムドロップ",
+    "Text": "Drop Rate",
+    "Enabled": true
+  },
+  "160031": {
+    "OriginalText": "レアドロップ",
+    "Text": "Rare Drop Rate",
+    "Enabled": true
+  },
+  "160032": {
+    "OriginalText": "経験値",
+    "Text": "EXP",
+    "Enabled": true
+  },
+  "160033": {
+    "OriginalText": "ヘイト上昇率アップ",
+    "Text": "Increased Hate Accum.",
+    "Enabled": true
+  },
+  "160034": {
+    "OriginalText": "ＨＰ吸収比率",
+    "Text": "HP Absorb",
+    "Enabled": true
+  },
+  "160035": {
+    "OriginalText": "アイテム回復量",
+    "Text": "Heal Item Boost",
+    "Enabled": true
+  },
+  "160036": {
+    "OriginalText": "確率でリアクション無効",
+    "Text": "No Knockback Chance",
+    "Enabled": true
+  },
+  "160037": {
+    "OriginalText": "与ダメージ倍率補正",
+    "Text": "Damage Ratio Alter",
+    "Enabled": true
+  },
+  "160038": {
+    "OriginalText": "打撃耐性",
+    "Text": "Blow Resist",
+    "Enabled": true
+  },
+  "160039": {
+    "OriginalText": "属性攻撃力補正",
+    "Text": "Attack Correction",
+    "Enabled": true
+  },
+  "160040": {
+    "OriginalText": "技量補正量",
+    "Text": "Ability Correction",
+    "Enabled": true
+  },
+  "160041": {
+    "OriginalText": "クリティカル率アップ",
+    "Text": "Increased Crit Rate",
+    "Enabled": true
+  },
+  "160042": {
+    "OriginalText": "炎属性ダウン発生率",
+    "Text": "Fire Resist Down",
+    "Enabled": true
+  },
+  "160043": {
+    "OriginalText": "劇属性ダウン発生率",
+    "Text": "Ice Resist Down",
+    "Enabled": true
+  },
+  "160044": {
+    "OriginalText": "雷属性ダウン発生率",
+    "Text": "Ltn. Resist Down",
+    "Enabled": true
+  },
+  "160045": {
+    "OriginalText": "風属性ダウン発生率",
+    "Text": "Wind Resist Down",
+    "Enabled": true
+  },
+  "160046": {
+    "OriginalText": "光属性ダウン発生率",
+    "Text": "Light Resist Down",
+    "Enabled": true
+  },
+  "160047": {
+    "OriginalText": "闇属性ダウン発生率",
+    "Text": "Dark Resist Down",
+    "Enabled": true
+  },
+  "160048": {
+    "OriginalText": "追加：バインド",
+    "Text": "Add: Bind",
+    "Enabled": true
+  },
+  "160049": {
+    "OriginalText": "追加：インフェクション",
+    "Text": "Add: Infection",
+    "Enabled": true
+  },
+  "160050": {
+    "OriginalText": "追加：ブラインド",
+    "Text": "Add: Blind",
+    "Enabled": true
+  },
+  "160051": {
+    "OriginalText": "追加：グラン中毒",
+    "Text": "Add: Gran Poisoning",
+    "Enabled": true
+  },
+  "160052": {
+    "OriginalText": "全属性耐性ダウン発生率",
+    "Text": "All Resist Down",
+    "Enabled": true
+  },
+  "160053": {
+    "OriginalText": "状態異常発生率補正",
+    "Text": "Status Hit Rate",
+    "Enabled": true
+  },
+  "160054": {
+    "OriginalText": "状態異常レベル",
+    "Text": "Status Hit Time",
+    "Enabled": true
+  },
+  "160055": {
+    "OriginalText": "ガード実行",
+    "Text": "Guard Action",
+    "Enabled": true
+  },
+  "160056": {
+    "OriginalText": "スタイリッシュロール実行",
+    "Text": "Stylish Roll Action",
+    "Enabled": true
+  },
+  "160057": {
+    "OriginalText": "スウェー実行",
+    "Text": "Sway Action",
+    "Enabled": true
+  },
+  "160058": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160059": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160060": {
+    "OriginalText": "敵のヘイト値",
+    "Text": "Enemy Hate Value",
+    "Enabled": true
+  },
+  "160061": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160062": {
+    "OriginalText": "自分ＨＰ回復",
+    "Text": "HP Recovery",
+    "Enabled": true
+  },
+  "160063": {
+    "OriginalText": "周囲ＨＰ回復",
+    "Text": "Area HP Recovery",
+    "Enabled": true
+  },
+  "160064": {
+    "OriginalText": "周囲状態異常回復",
+    "Text": "Area Status Recovery",
+    "Enabled": true
+  },
+  "160065": {
+    "OriginalText": "周囲戦闘不能回復",
+    "Text": "Area Revival",
+    "Enabled": true
+  },
+  "160066": {
+    "OriginalText": "効果範囲",
+    "Text": "Effect Range",
+    "Enabled": true
+  },
+  "160067": {
+    "OriginalText": "自分戦闘不能回復",
+    "Text": "Self Revival",
+    "Enabled": true
+  },
+  "160068": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160069": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160070": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160071": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160072": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160073": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160074": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160075": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160076": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160077": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160078": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160079": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160080": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160081": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160082": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160083": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160084": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160085": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160086": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160087": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160088": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160089": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160090": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160091": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160092": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160093": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160094": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160095": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160096": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160097": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160098": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160099": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160100": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160101": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160102": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160103": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160104": {
+    "OriginalText": "ジャストガード使用可能フラグ",
+    "Text": "Just Guard Usability Flag",
+    "Enabled": true
+  },
+  "160105": {
+    "OriginalText": "ステップ使用フラグ",
+    "Text": "Step Usage Flag",
+    "Enabled": true
+  },
+  "160106": {
+    "OriginalText": "ステップアタック使用フラグ",
+    "Text": "Step Attack Usage Flag",
+    "Enabled": true
+  },
+  "160107": {
+    "OriginalText": "ダイブロール使用可能フラグ",
+    "Text": "Dive Roll Usability Flag",
+    "Enabled": true
+  },
+  "160108": {
+    "OriginalText": "ミラージュエスケープ使用可能フラグ",
+    "Text": "Mirage Escape Usability Flag",
+    "Enabled": true
+  },
+  "160109": {
+    "OriginalText": "テクニック使用可能フラグ",
+    "Text": "Tech Usability Flag",
+    "Enabled": true
+  },
+  "160110": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160111": {
+    "OriginalText": "クイック武器変更PA使用可能フラグ",
+    "Text": "Quick Weapon Change PA Usability Flag",
+    "Enabled": true
+  },
+  "160112": {
+    "OriginalText": "JGA有効フラグ",
+    "Text": "JGA Effect Flag",
+    "Enabled": true
+  },
+  "160113": {
+    "OriginalText": "ジャストカウンター使用可能フラグ",
+    "Text": "Just Counter Usability Flag",
+    "Enabled": true
+  },
+  "160114": {
+    "OriginalText": "ガードＧＰ変換有効フラグ",
+    "Text": "Guard GP Change Effect Flag",
+    "Enabled": true
+  },
+  "160115": {
+    "OriginalText": "ダイブロール時の無敵フラグ",
+    "Text": "Dive Roll Invincibility Flag",
+    "Enabled": true
+  },
+  "160116": {
+    "OriginalText": "コンセントレーション有効フラグ",
+    "Text": "Concentration Effect Flag",
+    "Enabled": true
+  },
+  "160117": {
+    "OriginalText": "状態異常お返し",
+    "Text": "Bad Status Revenge",
+    "Enabled": true
+  },
+  "160118": {
+    "OriginalText": "オートメイト発動確率",
+    "Text": "Automation Chance",
+    "Enabled": true
+  },
+  "160119": {
+    "OriginalText": "ソード伝備可能フラグ",
+    "Text": "Sword Advent Chance Flag",
+    "Enabled": true
+  },
+  "160120": {
+    "OriginalText": "パルチザン伝備可能フラグ",
+    "Text": "Partisan Advent Chance Flag",
+    "Enabled": true
+  },
+  "160121": {
+    "OriginalText": "ダブルセイバー伝備可能フラグ",
+    "Text": "Double Saber Advent Chance Flag",
+    "Enabled": true
+  },
+  "160122": {
+    "OriginalText": "アサルトライフル伝備可能フラグ",
+    "Text": "Assault Rifle Advent Chance Flag",
+    "Enabled": true
+  },
+  "160123": {
+    "OriginalText": "ツインマシンガン伝備可能フラグ",
+    "Text": "Twin MG Advent Chance Flag",
+    "Enabled": true
+  },
+  "160124": {
+    "OriginalText": "ロッド伝備可能フラグ",
+    "Text": "Rod Advent Chance Flag",
+    "Enabled": true
+  },
+  "160125": {
+    "OriginalText": "タリス伝備可能フラグ",
+    "Text": "Talis Advent Chance Flag",
+    "Enabled": true
+  },
+  "160126": {
+    "OriginalText": "ウォンド伝備可能フラグ",
+    "Text": "Wand Advent Chance Flag",
+    "Enabled": true
+  },
+  "160127": {
+    "OriginalText": "パイル伝備可能フラグ",
+    "Text": "Pile Advent Chance Flag",
+    "Enabled": true
+  },
+  "160128": {
+    "OriginalText": "ヘイロウ伝備可能フラグ",
+    "Text": "Halo Advent Chance Flag",
+    "Enabled": true
+  },
+  "160129": {
+    "OriginalText": "敵レア出現率",
+    "Text": "Rare Enemy Rate",
+    "Enabled": true
+  },
+  "160130": {
+    "OriginalText": "敵ブースト出現率",
+    "Text": "Enemy Boost",
+    "Enabled": true
+  },
+  "160131": {
+    "OriginalText": "バースト時間延長",
+    "Text": "BURST Time",
+    "Enabled": true
+  },
+  "160132": {
+    "OriginalText": "レベル",
+    "Text": "Level",
+    "Enabled": true
+  },
+  "160133": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160134": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160135": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160136": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160137": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160138": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160139": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160140": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160141": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160142": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160143": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160144": {
+    "OriginalText": "入手グラン量",
+    "Text": "Gran Boost",
+    "Enabled": true
+  },
+  "160145": {
+    "OriginalText": "Gブースター効果",
+    "Text": "G. Booster Effect",
+    "Enabled": true
+  },
+  "160146": {
+    "OriginalText": "Gブースター範囲",
+    "Text": "G. Booster Range",
+    "Enabled": true
+  },
+  "160147": {
+    "OriginalText": "Eレーダー適用地路",
+    "Text": "E. Radar Range",
+    "Enabled": true
+  },
+  "160148": {
+    "OriginalText": "エステ選択項目UP",
+    "Text": "Makeover Items",
+    "Enabled": true
+  },
+  "160149": {
+    "OriginalText": "アイテム探索",
+    "Text": "Item Search",
+    "Enabled": true
+  },
+  "160150": {
+    "OriginalText": "レアアイテム探索",
+    "Text": "Rare Item Search",
+    "Enabled": true
+  },
+  "160151": {
+    "OriginalText": "I探索適用地路",
+    "Text": "Item Search Range",
+    "Enabled": true
+  },
+  "160152": {
+    "OriginalText": "エネミーレーダー",
+    "Text": "Enemy Radar",
+    "Enabled": true
+  },
+  "160153": {
+    "OriginalText": "BURST：経験値UP",
+    "Text": "BURST: EXP Up",
+    "Enabled": true
+  },
+  "160154": {
+    "OriginalText": "BURST：アイテム",
+    "Text": "BURST: Drop Rate",
+    "Enabled": true
+  },
+  "160155": {
+    "OriginalText": "BURST：レアエネミー",
+    "Text": "BURST: Rare Enemy",
+    "Enabled": true
+  },
+  "160156": {
+    "OriginalText": "BURST：レアドロップ",
+    "Text": "BURST: Rare Drop Rate",
+    "Enabled": true
+  },
+  "160157": {
+    "OriginalText": "BURST：原生種",
+    "Text": "BURST: Natives",
+    "Enabled": true
+  },
+  "160158": {
+    "OriginalText": "BURST：ダーカー",
+    "Text": "BURST: Darkers",
+    "Enabled": true
+  },
+  "160159": {
+    "OriginalText": "BURST：ワンモア",
+    "Text": "BURST: One More",
+    "Enabled": true
+  },
+  "160160": {
+    "OriginalText": "BURST：ガッツ",
+    "Text": "BURST: Guts",
+    "Enabled": true
+  },
+  "160161": {
+    "OriginalText": "BURST：ダメージカット",
+    "Text": "BURST: Damage Cut",
+    "Enabled": true
+  },
+  "160162": {
+    "OriginalText": "BURST：コンバージョン",
+    "Text": "BURST: Conversion",
+    "Enabled": true
+  },
+  "160163": {
+    "OriginalText": "BURST：クリティカル",
+    "Text": "BURST: Critical",
+    "Enabled": true
+  },
+  "160164": {
+    "OriginalText": "BURST：モータルブロウ",
+    "Text": "BURST: Mortal Blow",
+    "Enabled": true
+  },
+  "160165": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160166": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160167": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160168": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160169": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160170": {
+    "OriginalText": "探索：疲労防止",
+    "Text": "Search: Anti-ftg.",
+    "Enabled": true
+  },
+  "160171": {
+    "OriginalText": "探索：大成功",
+    "Text": "Search: Success",
+    "Enabled": true
+  },
+  "160172": {
+    "OriginalText": "探索：日数",
+    "Text": "Search: Days",
+    "Enabled": true
+  },
+  "160173": {
+    "OriginalText": "攻撃アタリ拡大率",
+    "Text": "Sequent Attack Rate Multiplier",
+    "Enabled": true
+  },
+  "160174": {
+    "OriginalText": "攻撃アクション再生速度",
+    "Text": "Attack Speed",
+    "Enabled": true
+  },
+  "160175": {
+    "OriginalText": "ＧＰ回復",
+    "Text": "GP Recovery",
+    "Enabled": true
+  },
+  "160176": {
+    "OriginalText": "同箇所ヒット回数",
+    "Text": "Same Place Hits",
+    "Enabled": true
+  },
+  "160177": {
+    "OriginalText": "JA効果時間補正",
+    "Text": "JA Window Time",
+    "Enabled": true
+  },
+  "160178": {
+    "OriginalText": "移動速度アップ",
+    "Text": "Movement Speed",
+    "Enabled": true
+  },
+  "160179": {
+    "OriginalText": "射撃力コンバート",
+    "Text": "R-ATK Convert",
+    "Enabled": true
+  },
+  "160180": {
+    "OriginalText": "打撃力コンバート",
+    "Text": "S-ATK Convert",
+    "Enabled": true
+  },
+  "160181": {
+    "OriginalText": "法撃力コンバート",
+    "Text": "T-ATK Convert",
+    "Enabled": true
+  },
+  "160182": {
+    "OriginalText": "ヒット数増加",
+    "Text": "Hits Increase",
+    "Enabled": true
+  },
+  "160183": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160184": {
+    "OriginalText": "ＧＰアップ",
+    "Text": "GP Up",
+    "Enabled": true
+  },
+  "160185": {
+    "OriginalText": "炎属性ダメージ",
+    "Text": "Fire Damage",
+    "Enabled": true
+  },
+  "160186": {
+    "OriginalText": "劇属性ダメージ",
+    "Text": "Ice Damage",
+    "Enabled": true
+  },
+  "160187": {
+    "OriginalText": "雷属性ダメージ",
+    "Text": "Lightning Damage",
+    "Enabled": true
+  },
+  "160188": {
+    "OriginalText": "風属性ダメージ",
+    "Text": "Wind Damage",
+    "Enabled": true
+  },
+  "160189": {
+    "OriginalText": "光属性ダメージ",
+    "Text": "Light Damage",
+    "Enabled": true
+  },
+  "160190": {
+    "OriginalText": "闇属性ダメージ",
+    "Text": "Dark Damage",
+    "Enabled": true
+  },
+  "160191": {
+    "OriginalText": "炎耐性",
+    "Text": "Fire Resist",
+    "Enabled": true
+  },
+  "160192": {
+    "OriginalText": "劇耐性",
+    "Text": "Ice Resist",
+    "Enabled": true
+  },
+  "160193": {
+    "OriginalText": "雷耐性",
+    "Text": "Lightning Resist",
+    "Enabled": true
+  },
+  "160194": {
+    "OriginalText": "風耐性",
+    "Text": "Wind Resist",
+    "Enabled": true
+  },
+  "160195": {
+    "OriginalText": "光耐性",
+    "Text": "Light Resist",
+    "Enabled": true
+  },
+  "160196": {
+    "OriginalText": "闇耐性",
+    "Text": "Dark Resist",
+    "Enabled": true
+  },
+  "160197": {
+    "OriginalText": "弱点ダメージアップ",
+    "Text": "Weak Pt. Damage",
+    "Enabled": true
+  },
+  "160198": {
+    "OriginalText": "バーストゲージ初期ボーナス",
+    "Text": "Initial GB Bonus",
+    "Enabled": true
+  },
+  "160199": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "160200": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160201": {
+    "OriginalText": "チャージ短温",
+    "Text": "Charge Reduction",
+    "Enabled": true
+  },
+  "160202": {
+    "OriginalText": "怪我率アップ",
+    "Text": "Injury Rate",
+    "Enabled": true
+  },
+  "160203": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160204": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160205": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160206": {
+    "OriginalText": "習得LV1～6の素材滅",
+    "Text": "GA/Tech Lv. 1-6 Reduced Cost",
+    "Enabled": true
+  },
+  "160207": {
+    "OriginalText": "習得LV7～12の素材滅",
+    "Text": "GA/Tech Lv. 7-12 Reduced Cost",
+    "Enabled": true
+  },
+  "160208": {
+    "OriginalText": "習得LV13～19の素材滅",
+    "Text": "GA/Tech Lv. 13-19 Reduced Cost",
+    "Enabled": true
+  },
+  "160209": {
+    "OriginalText": "習得LV20～25の素材滅",
+    "Text": "GA/Tech Lv. 20-25 Reduced Cost",
+    "Enabled": true
+  },
+  "160210": {
+    "OriginalText": "習得LV26～30の素材滅",
+    "Text": "GA/Tech Lv. 26-30 Reduced Cost",
+    "Enabled": true
+  },
+  "160211": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160212": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160213": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160214": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160215": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160216": {
+    "OriginalText": "料理★1の素材滅",
+    "Text": "1★ Dish Reduced Cost",
+    "Enabled": true
+  },
+  "160217": {
+    "OriginalText": "料理★2の素材滅",
+    "Text": "2★ Dish Reduced Cost",
+    "Enabled": true
+  },
+  "160218": {
+    "OriginalText": "料理★3の素材滅",
+    "Text": "3★ Dish Reduced Cost",
+    "Enabled": true
+  },
+  "160219": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160220": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160221": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160222": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160223": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160224": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160225": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160226": {
+    "OriginalText": "武器★5の素材滅",
+    "Text": "5★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160227": {
+    "OriginalText": "武器★6の素材滅",
+    "Text": "6★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160228": {
+    "OriginalText": "武器★7の素材滅",
+    "Text": "7★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160229": {
+    "OriginalText": "武器★8の素材滅",
+    "Text": "8★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160230": {
+    "OriginalText": "武器★9の素材滅",
+    "Text": "9★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160231": {
+    "OriginalText": "武器★10の素材滅",
+    "Text": "10★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160232": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160233": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160234": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160235": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160236": {
+    "OriginalText": "防具★5の素材滅",
+    "Text": "5★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160237": {
+    "OriginalText": "防具★6の素材滅",
+    "Text": "6★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160238": {
+    "OriginalText": "防具★7の素材滅",
+    "Text": "7★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160239": {
+    "OriginalText": "防具★8の素材滅",
+    "Text": "8★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160240": {
+    "OriginalText": "防具★9の素材滅",
+    "Text": "9★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160241": {
+    "OriginalText": "防具★10の素材滅",
+    "Text": "10★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160242": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160243": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160244": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160245": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160246": {
+    "OriginalText": "道具★1の素材滅",
+    "Text": "1★ Item Reduced Cost",
+    "Enabled": true
+  },
+  "160247": {
+    "OriginalText": "道具★2の素材滅",
+    "Text": "2★ Item Reduced Cost",
+    "Enabled": true
+  },
+  "160248": {
+    "OriginalText": "道具★3の素材滅",
+    "Text": "3★ Item Reduced Cost",
+    "Enabled": true
+  },
+  "160249": {
+    "OriginalText": "道具★4の素材滅",
+    "Text": "4★ Item Reduced Cost",
+    "Enabled": true
+  },
+  "160250": {
+    "OriginalText": "道具★5の素材滅",
+    "Text": "5★ Item Reduced Cost",
+    "Enabled": true
+  },
+  "160251": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160252": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160253": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160254": {
+    "OriginalText": "保留",
+    "Text": "Reserved",
+    "Enabled": true
+  },
+  "160255": {
+    "OriginalText": "衣伝★5の素材滅",
+    "Text": "5★ Costume Reduced Cost",
+    "Enabled": true
+  },
+  "160256": {
+    "OriginalText": "衣伝★6の素材滅",
+    "Text": "6★ Costume Reduced Cost",
+    "Enabled": true
+  },
+  "160257": {
+    "OriginalText": "衣伝★7の素材滅",
+    "Text": "7★ Costume Reduced Cost",
+    "Enabled": true
+  },
+  "160258": {
+    "OriginalText": "衣伝★8の素材滅",
+    "Text": "8★ Costume Reduced Cost",
+    "Enabled": true
+  },
+  "160259": {
+    "OriginalText": "衣伝★9の素材滅",
+    "Text": "9★ Costume Reduced Cost",
+    "Enabled": true
+  },
+  "160260": {
+    "OriginalText": "衣伝★10の素材滅",
+    "Text": "10★ Costume Reduced Cost",
+    "Enabled": true
+  },
+  "160261": {
+    "OriginalText": "[a 07]経験値      +100%[b]",
+    "Text": "[a 07]EXP                +100%[b]",
+    "Enabled": true
+  },
+  "160262": {
+    "OriginalText": "[a 07]経験値      +200%[b]",
+    "Text": "[a 07]EXP                +200%[b]",
+    "Enabled": true
+  },
+  "160263": {
+    "OriginalText": "精錬所エナジー滅",
+    "Text": "Core Ref. Cost",
+    "Enabled": true
+  },
+  "160264": {
+    "OriginalText": "武器★11の素材滅",
+    "Text": "11★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160265": {
+    "OriginalText": "武器★12の素材滅",
+    "Text": "12★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160266": {
+    "OriginalText": "武器★13の素材滅",
+    "Text": "13★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160267": {
+    "OriginalText": "武器★14の素材滅",
+    "Text": "14★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160268": {
+    "OriginalText": "武器★15の素材滅",
+    "Text": "15★ Weapon Reduced Cost",
+    "Enabled": true
+  },
+  "160269": {
+    "OriginalText": "防具★11の素材滅",
+    "Text": "11★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160270": {
+    "OriginalText": "防具★12の素材滅",
+    "Text": "12★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160271": {
+    "OriginalText": "防具★13の素材滅",
+    "Text": "13★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160272": {
+    "OriginalText": "防具★14の素材滅",
+    "Text": "14★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160273": {
+    "OriginalText": "防具★15の素材滅",
+    "Text": "15★ Shield Reduced Cost",
+    "Enabled": true
+  },
+  "160274": {
+    "OriginalText": "弱点部位ダメージアップ",
+    "Text": "Increased Weak Point/Part Damage",
+    "Enabled": true
+  },
+  "160275": {
+    "OriginalText": "弱点属性ダメージアップ",
+    "Text": "Increased Weak Attribute Damage",
+    "Enabled": true
+  },
+  "160276": {
+    "OriginalText": "エクステンド素材滅",
+    "Text": "More Materials",
+    "Enabled": true
+  },
+  "160277": {
+    "OriginalText": "精錬所機能拡張",
+    "Text": "Core Refinary Expansion",
+    "Enabled": true
+  },
+  "160278": {
+    "OriginalText": "バーストゲージ上昇",
+    "Text": "BURST Gauge Boost",
+    "Enabled": true
+  },
+  "160501": {
+    "OriginalText": "射撃耐性",
+    "Text": "Shot Resist",
+    "Enabled": true
+  },
+  "160502": {
+    "OriginalText": "法撃耐性",
+    "Text": "Tech Resist",
+    "Enabled": true
+  },
+  "160503": {
+    "OriginalText": "炎属性攻撃力アップ",
+    "Text": "Fire Attack",
+    "Enabled": true
+  },
+  "160504": {
+    "OriginalText": "劇属性攻撃力アップ",
+    "Text": "Ice Attack",
+    "Enabled": true
+  },
+  "160505": {
+    "OriginalText": "雷属性攻撃力アップ",
+    "Text": "Lightning Attack",
+    "Enabled": true
+  },
+  "160506": {
+    "OriginalText": "風属性攻撃力アップ",
+    "Text": "Wind Attack",
+    "Enabled": true
+  },
+  "160507": {
+    "OriginalText": "光属性攻撃力アップ",
+    "Text": "Light Attack",
+    "Enabled": true
+  },
+  "160508": {
+    "OriginalText": "闇属性攻撃力アップ",
+    "Text": "Dark Attack",
+    "Enabled": true
+  },
+  "160509": {
+    "OriginalText": "全属性耐性",
+    "Text": "All Resist",
+    "Enabled": true
+  },
+  "160510": {
+    "OriginalText": "確率でダメージ無効",
+    "Text": "No Damage Chance",
+    "Enabled": true
+  },
+  "160511": {
+    "OriginalText": "ＨＰ低下で防御力アップ",
+    "Text": "Lower HP Raises Defense",
+    "Enabled": true
+  },
+  "160512": {
+    "OriginalText": "ＨＰ低下で防御力ダウン",
+    "Text": "Lower HP Lowers Defense",
+    "Enabled": true
+  },
+  "160513": {
+    "OriginalText": "ヘイト上昇率ダウン",
+    "Text": "Decreased Hate Accum.",
+    "Enabled": true
+  },
+  "160514": {
+    "OriginalText": "原生種に有利",
+    "Text": "Native Enemy Affinity",
+    "Enabled": true
+  },
+  "160515": {
+    "OriginalText": "模族に有利",
+    "Text": "Large Enemy Affinity",
+    "Enabled": true
+  },
+  "160516": {
+    "OriginalText": "機甲種に有利",
+    "Text": "Armored Enemy Affinity",
+    "Enabled": true
+  },
+  "160517": {
+    "OriginalText": "ヒューマンがいると有利",
+    "Text": "Human Affinity",
+    "Enabled": true
+  },
+  "160518": {
+    "OriginalText": "ニューマンがいると有利",
+    "Text": "Newman Affinity",
+    "Enabled": true
+  },
+  "160519": {
+    "OriginalText": "キャストがいると有利",
+    "Text": "Cast Affinity",
+    "Enabled": true
+  },
+  "160520": {
+    "OriginalText": "ハンターがいると有利",
+    "Text": "Hunter Affinity",
+    "Enabled": true
+  },
+  "160521": {
+    "OriginalText": "フォースがいると有利",
+    "Text": "Force Affinity",
+    "Enabled": true
+  },
+  "160522": {
+    "OriginalText": "レンジャーがいると有利",
+    "Text": "Ranger Affinity",
+    "Enabled": true
+  },
+  "160523": {
+    "OriginalText": "バスターがいると有利",
+    "Text": "Buster Affinity",
+    "Enabled": true
+  },
+  "160524": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160525": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160526": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160527": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160528": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160529": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160530": {
+    "OriginalText": "ヒューマンがいると不利",
+    "Text": "Human Aversion",
+    "Enabled": true
+  },
+  "160531": {
+    "OriginalText": "ニューマンがいると不利",
+    "Text": "Newman Aversion",
+    "Enabled": true
+  },
+  "160532": {
+    "OriginalText": "キャストがいると不利",
+    "Text": "Cast Aversion",
+    "Enabled": true
+  },
+  "160533": {
+    "OriginalText": "確率でダメージアップ",
+    "Text": "Damage Increase Chance",
+    "Enabled": true
+  },
+  "160534": {
+    "OriginalText": "ＨＰ低下で攻撃力アップ",
+    "Text": "Lower HP Raises Attack",
+    "Enabled": true
+  },
+  "160535": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160536": {
+    "OriginalText": "ＨＰ低下で攻撃力ダウン",
+    "Text": "Lower HP Lowers Attack",
+    "Enabled": true
+  },
+  "160537": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160538": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160539": {
+    "OriginalText": "ダーカーに有利",
+    "Text": "Darker Enemy Affinity",
+    "Enabled": true
+  },
+  "160540": {
+    "OriginalText": "ギガンテスに有利",
+    "Text": "Gigantes Enemy Affinity",
+    "Enabled": true
+  },
+  "160541": {
+    "OriginalText": "男がいると有利",
+    "Text": "Male Affinity",
+    "Enabled": true
+  },
+  "160542": {
+    "OriginalText": "女がいると有利",
+    "Text": "Female Affinity",
+    "Enabled": true
+  },
+  "160543": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160544": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160545": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160546": {
+    "OriginalText": "ＨＰ低下で攻撃力アップ",
+    "Text": "Lower HP Raises Attack",
+    "Enabled": true
+  },
+  "160547": {
+    "OriginalText": "ＨＰ低下で防御力ダウン",
+    "Text": "Lower HP Lowers Attack",
+    "Enabled": true
+  },
+  "160548": {
+    "OriginalText": "ＨＰ低下で防御力アップ",
+    "Text": "Lower HP Raises Defense",
+    "Enabled": true
+  },
+  "160549": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "160550": {
+    "OriginalText": "時間経過で攻撃力アップ",
+    "Text": "Increased Attack Over Time",
+    "Enabled": true
+  },
+  "160551": {
+    "OriginalText": "時間経過で防御力アップ",
+    "Text": "Increased Defense Over Time",
+    "Enabled": true
+  },
+  "160552": {
+    "OriginalText": "時間経過で攻撃力ダウン",
+    "Text": "Decreased Attack Over Time",
+    "Enabled": true
+  },
+  "160553": {
+    "OriginalText": "時間経過で防御力ダウン",
+    "Text": "Decreased Defense Over Time",
+    "Enabled": true
+  },
+  "160554": {
+    "OriginalText": "追加：炎属性ダウン",
+    "Text": "Add: Fire Resist Down",
+    "Enabled": true
+  },
+  "160555": {
+    "OriginalText": "追加：劇属性ダウン",
+    "Text": "Add: Ice Resist Down",
+    "Enabled": true
+  },
+  "160556": {
+    "OriginalText": "追加：雷属性ダウン",
+    "Text": "Add: Ltn. Resist Down",
+    "Enabled": true
+  },
+  "160557": {
+    "OriginalText": "追加：風属性ダウン",
+    "Text": "Add: Wind Resist Down",
+    "Enabled": true
+  },
+  "160558": {
+    "OriginalText": "追加：光属性ダウン",
+    "Text": "Add: Light Resist Down",
+    "Enabled": true
+  },
+  "160559": {
+    "OriginalText": "追加：闇属性ダウン",
+    "Text": "Add: Dark Resist Down",
+    "Enabled": true
+  },
+  "160560": {
+    "OriginalText": "追加：全属性ダウン",
+    "Text": "Add: All Resist Down",
+    "Enabled": true
+  },
+  "160561": {
+    "OriginalText": "攻撃速度",
+    "Text": "Attack Speed",
+    "Enabled": true
+  },
+  "160562": {
+    "OriginalText": "状態異常耐性アップ",
+    "Text": "Status Effect Resist",
+    "Enabled": true
+  },
+  "160563": {
+    "OriginalText": "補助テクニック範囲",
+    "Text": "Supp. Tech Range",
+    "Enabled": true
+  },
+  "160564": {
+    "OriginalText": "劇属性テクニックアップ",
+    "Text": "Large Tech Attrib. Up",
+    "Enabled": true
+  },
+  "160700": {
+    "OriginalText": "探索：日数軽滅",
+    "Text": "Search: Less Days",
+    "Enabled": true
+  }
+}

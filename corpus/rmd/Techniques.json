@@ -1,0 +1,312 @@
+{
+  "580000": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "580001": {
+    "OriginalText": "フォイエ",
+    "Text": "Foie",
+    "Enabled": true
+  },
+  "580002": {
+    "OriginalText": "ギ・フォイエ",
+    "Text": "Gifoie",
+    "Enabled": true
+  },
+  "580003": {
+    "OriginalText": "ラ・フォイエ",
+    "Text": "Rafoie",
+    "Enabled": true
+  },
+  "580004": {
+    "OriginalText": "サ・フォイエ",
+    "Text": "Safoie",
+    "Enabled": true
+  },
+  "580005": {
+    "OriginalText": "シフタ",
+    "Text": "Shifta",
+    "Enabled": true
+  },
+  "580006": {
+    "OriginalText": "バータ",
+    "Text": "Barta",
+    "Enabled": true
+  },
+  "580007": {
+    "OriginalText": "ギ・バータ",
+    "Text": "Gibarta",
+    "Enabled": true
+  },
+  "580008": {
+    "OriginalText": "ラ・バータ",
+    "Text": "Rabarta",
+    "Enabled": true
+  },
+  "580009": {
+    "OriginalText": "サ・バータ",
+    "Text": "Sabarta",
+    "Enabled": true
+  },
+  "580010": {
+    "OriginalText": "デバンド",
+    "Text": "Deband",
+    "Enabled": true
+  },
+  "580011": {
+    "OriginalText": "ゾンデ",
+    "Text": "Zonde",
+    "Enabled": true
+  },
+  "580012": {
+    "OriginalText": "ギ・ゾンデ",
+    "Text": "Gizonde",
+    "Enabled": true
+  },
+  "580013": {
+    "OriginalText": "ラ・ゾンデ",
+    "Text": "Razonde",
+    "Enabled": true
+  },
+  "580014": {
+    "OriginalText": "サ・ゾンデ",
+    "Text": "Sazonde",
+    "Enabled": true
+  },
+  "580015": {
+    "OriginalText": "ゾンディール",
+    "Text": "Zondeel",
+    "Enabled": true
+  },
+  "580016": {
+    "OriginalText": "ザン",
+    "Text": "Zan",
+    "Enabled": true
+  },
+  "580017": {
+    "OriginalText": "ギ・ザン",
+    "Text": "Gizan",
+    "Enabled": true
+  },
+  "580018": {
+    "OriginalText": "ラ・ザン",
+    "Text": "Razan",
+    "Enabled": true
+  },
+  "580019": {
+    "OriginalText": "サ・ザン",
+    "Text": "Sazan",
+    "Enabled": true
+  },
+  "580020": {
+    "OriginalText": "ナ・ザン",
+    "Text": "Nazan",
+    "Enabled": true
+  },
+  "580021": {
+    "OriginalText": "グランツ",
+    "Text": "Grants",
+    "Enabled": true
+  },
+  "580022": {
+    "OriginalText": "ギ・グランツ",
+    "Text": "Gigrants",
+    "Enabled": true
+  },
+  "580023": {
+    "OriginalText": "ラ・グランツ",
+    "Text": "Ragrants",
+    "Enabled": true
+  },
+  "580024": {
+    "OriginalText": "レスタ",
+    "Text": "Resta",
+    "Enabled": true
+  },
+  "580025": {
+    "OriginalText": "アンティ",
+    "Text": "Anti",
+    "Enabled": true
+  },
+  "580026": {
+    "OriginalText": "メギド",
+    "Text": "Megid",
+    "Enabled": true
+  },
+  "580027": {
+    "OriginalText": "ギ・メギド",
+    "Text": "Gimegid",
+    "Enabled": true
+  },
+  "580028": {
+    "OriginalText": "ラ・メギド",
+    "Text": "Ramegid",
+    "Enabled": true
+  },
+  "580029": {
+    "OriginalText": "メギバース",
+    "Text": "Megiverse",
+    "Enabled": true
+  },
+  "580030": {
+    "OriginalText": "サ・メギド",
+    "Text": "Samegid",
+    "Enabled": true
+  },
+  "590000": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "590001": {
+    "OriginalText": "照準のある位置へ向けて直線的に飛行する火の玉を\n打ち出す。",
+    "Text": "Shoots a fireball directy in front of\nyou.",
+    "Enabled": true
+  },
+  "590002": {
+    "OriginalText": "自身またはタリスのある地点を中心に螺旋状の\n火の玉を発生させる。",
+    "Text": "Generates a spiral of fire that engulfs\nyour surroundings.",
+    "Enabled": true
+  },
+  "590003": {
+    "OriginalText": "照準のある位置に即座に爆発を発生させる。",
+    "Text": "Causes an immediate fire detonation\nwithin your targeted area.",
+    "Enabled": true
+  },
+  "590004": {
+    "OriginalText": "前方扇状の範囲に炎の波を発生させる。",
+    "Text": "Generates a wide arc of fire in front of\nyou.",
+    "Enabled": true
+  },
+  "590005": {
+    "OriginalText": "自身と周囲のプレイヤーキャラクターの打撃力・射撃力・\n法撃力を上昇させる。",
+    "Text": "Generates an active offensive field\nwhich raises attack for players within\nthe field.",
+    "Enabled": true
+  },
+  "590006": {
+    "OriginalText": "照準の位置へ向けて敵を貴通する劇柱を放つ。",
+    "Text": "Shoots a line of icicles towards your\ntarget.",
+    "Enabled": true
+  },
+  "590007": {
+    "OriginalText": "自身またはタリスの前方に無数の劇の矢を出現させ、\n前方扇状の範囲内にいる対象に断続的にダメージを\n与える。",
+    "Text": "Produces sharp icicles that shoot in\nfront of you.",
+    "Enabled": true
+  },
+  "590008": {
+    "OriginalText": "自身またはタリスを中心とした円筒状に吹雪を\n発生させる。",
+    "Text": "Generates a blizzard that engulfs your\nsurroundings.",
+    "Enabled": true
+  },
+  "590009": {
+    "OriginalText": "目標地点に対し、劇柱を落とす。",
+    "Text": "Drops condensed icicles on top of your\ntarget.",
+    "Enabled": true
+  },
+  "590010": {
+    "OriginalText": "自身と周囲のプレイヤーキャラクターの打撃防御力・\n射撃防御力・法撃防御力を上昇させる。",
+    "Text": "Generates an active defensive field\nwhich raises defense for players within\nthe field.",
+    "Enabled": true
+  },
+  "590011": {
+    "OriginalText": "照準の地点またはロックオンした敵が居る地点に\n稲妻を落とす。",
+    "Text": "Summons lightning at your targeted area\nor enemy.",
+    "Enabled": true
+  },
+  "590012": {
+    "OriginalText": "自身またはタリスから照準の位置へ直線軌道の\n電撃を放つ。",
+    "Text": "Fires a lightning attack in a straight\nline from yourself or Talis' aiming\nposition.",
+    "Enabled": true
+  },
+  "590013": {
+    "OriginalText": "放電球体を生成。電気体は周囲を巻き込む放電を\n起こす。",
+    "Text": "Generates a lightning orb that\ndischarges lightning to its surroundings.",
+    "Enabled": true
+  },
+  "590014": {
+    "OriginalText": "他の電撃で攻撃を誘発させる雷の球を目標に\n植え付ける。",
+    "Text": "Plant a lightning ball that triggers\nwhen hit with another lightning attack.",
+    "Enabled": true
+  },
+  "590015": {
+    "OriginalText": "目標を吸い寄せる電磁場を発生させる。",
+    "Text": "Generates a electromagnetic field that\nsucks the target.",
+    "Enabled": true
+  },
+  "590016": {
+    "OriginalText": "目標に向けてかまいたちのブーメランを発射する。",
+    "Text": "Fires a boomerang of windblades toward\nthe target.",
+    "Enabled": true
+  },
+  "590017": {
+    "OriginalText": "自身またはタリスのある地点を中心にかまいたちを\n発生させる。",
+    "Text": "Creates windblades around you or\nthe Talis.",
+    "Enabled": true
+  },
+  "590018": {
+    "OriginalText": "照準の位置に打ち上げ効果のある竜巻を発生させる。",
+    "Text": "Creates a tornado with a launching\neffect at the aiming position.",
+    "Enabled": true
+  },
+  "590019": {
+    "OriginalText": "照準の位置に吸い込み効果のある竜巻を発生させる。",
+    "Text": "Creates a tornado with a suction effect\nat the aiming position.",
+    "Enabled": true
+  },
+  "590020": {
+    "OriginalText": "自分の目前に強烈な風の衝撃波を発生させる。",
+    "Text": "Creates a strong wind shockwave in\nfront of you.",
+    "Enabled": true
+  },
+  "590021": {
+    "OriginalText": "光の矢を生成。照準の地点または\nロックオンした敵が居る地点に矢を落とす。",
+    "Text": "Creates an arrow of light and drops it\nonto the location of the locked-on enemy.",
+    "Enabled": true
+  },
+  "590022": {
+    "OriginalText": "光の剣を展開。そのまま周囲の敵をなぎ払う。",
+    "Text": "Produces a sword of light to wipe out\nsurrounding enemies.",
+    "Enabled": true
+  },
+  "590023": {
+    "OriginalText": "光の槍を生成。前方に向かって発射する。",
+    "Text": "Creates a spear of light that fires\nin front of you or the Talis.",
+    "Enabled": true
+  },
+  "590024": {
+    "OriginalText": "自身またはタリスを中心に周囲の味方のHPを回復する\n光を発生させる。",
+    "Text": "Creates light that restores the HP of\nallies around you or the Talis.",
+    "Enabled": true
+  },
+  "590025": {
+    "OriginalText": "自身またはタリスを中心に周囲の味方の状態異常を\n解除する光を発生させる。",
+    "Text": "Creates light that clears the abnormal\nstatus of allies around you or the\nTalis.",
+    "Enabled": true
+  },
+  "590026": {
+    "OriginalText": "照準のある地点または敵に向けて追尾する闇属性の\n球体を発射する。",
+    "Text": "Fire a dark orb that tracks the aim\npoint or an enemy.",
+    "Enabled": true
+  },
+  "590027": {
+    "OriginalText": "照準のある地点の上空に黒い球を発生し、ビームを\n降らせる。",
+    "Text": "Creates a dark orb above the aim point\nthat fires a beam.",
+    "Enabled": true
+  },
+  "590028": {
+    "OriginalText": "自身またはタリスの位置の周囲に炸裂する闇の弾を\n降り注がせる。",
+    "Text": "Showers exploding dark balls around\nyou or the Talis.",
+    "Enabled": true
+  },
+  "590029": {
+    "OriginalText": "鉤温グランを広げ自身に有利な領域を生み出す。",
+    "Text": "Spreads Gran and creates an area that is\nadvantageous to you.",
+    "Enabled": true
+  },
+  "590030": {
+    "OriginalText": "3方向に大きく広がり目標を執拗に追尾する、闇の弾を\n発射する。",
+    "Text": "Fires a dark ball that spreads widely in\n3 directions and relentlessly tracks\nthe target.",
+    "Enabled": true
+  }
+}

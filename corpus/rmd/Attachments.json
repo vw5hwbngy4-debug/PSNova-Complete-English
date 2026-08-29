@@ -1,0 +1,2532 @@
+{
+  "130000": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "130001": {
+    "OriginalText": "エッジ",
+    "Text": "Edge",
+    "Enabled": true
+  },
+  "130002": {
+    "OriginalText": "アルバエッジ",
+    "Text": "Alva Edge",
+    "Enabled": true
+  },
+  "130003": {
+    "OriginalText": "ヴィタエッジ",
+    "Text": "Vita Edge",
+    "Enabled": true
+  },
+  "130004": {
+    "OriginalText": "ネイル",
+    "Text": "Nail",
+    "Enabled": true
+  },
+  "130005": {
+    "OriginalText": "アルバネイル",
+    "Text": "Alva Nail",
+    "Enabled": true
+  },
+  "130006": {
+    "OriginalText": "ヴィタネイル",
+    "Text": "Vita Nail",
+    "Enabled": true
+  },
+  "130007": {
+    "OriginalText": "ピック",
+    "Text": "Pick",
+    "Enabled": true
+  },
+  "130008": {
+    "OriginalText": "アルバピック",
+    "Text": "Alva Pick",
+    "Enabled": true
+  },
+  "130009": {
+    "OriginalText": "ヴィタピック",
+    "Text": "Vita Pick",
+    "Enabled": true
+  },
+  "130010": {
+    "OriginalText": "シザー",
+    "Text": "Scissor",
+    "Enabled": true
+  },
+  "130011": {
+    "OriginalText": "アルバシザー",
+    "Text": "Alva Scissor",
+    "Enabled": true
+  },
+  "130012": {
+    "OriginalText": "ヴィタシザー",
+    "Text": "Vita Scissor",
+    "Enabled": true
+  },
+  "130013": {
+    "OriginalText": "ウェッジ",
+    "Text": "Wedge",
+    "Enabled": true
+  },
+  "130014": {
+    "OriginalText": "アルバウェッジ",
+    "Text": "Alva Wedge",
+    "Enabled": true
+  },
+  "130015": {
+    "OriginalText": "ヴィタウェッジ",
+    "Text": "Vita Wedge",
+    "Enabled": true
+  },
+  "130016": {
+    "OriginalText": "スティール",
+    "Text": "Steel",
+    "Enabled": true
+  },
+  "130017": {
+    "OriginalText": "アルバスティール",
+    "Text": "Alva Steel",
+    "Enabled": true
+  },
+  "130018": {
+    "OriginalText": "ヴィタスティール",
+    "Text": "Vita Steel",
+    "Enabled": true
+  },
+  "130019": {
+    "OriginalText": "リング",
+    "Text": "Ring",
+    "Enabled": true
+  },
+  "130020": {
+    "OriginalText": "アルバリング",
+    "Text": "Alva Ring",
+    "Enabled": true
+  },
+  "130021": {
+    "OriginalText": "ヴィタリング",
+    "Text": "Vita Ring",
+    "Enabled": true
+  },
+  "130022": {
+    "OriginalText": "キクロス",
+    "Text": "Kyklos",
+    "Enabled": true
+  },
+  "130023": {
+    "OriginalText": "アルバキクロス",
+    "Text": "Alva Kyklos",
+    "Enabled": true
+  },
+  "130024": {
+    "OriginalText": "ヴィタキクロス",
+    "Text": "Vita Kyklos",
+    "Enabled": true
+  },
+  "130025": {
+    "OriginalText": "カリツォー",
+    "Text": "Calypso",
+    "Enabled": true
+  },
+  "130026": {
+    "OriginalText": "アルバカリツォー",
+    "Text": "Alva Calypso",
+    "Enabled": true
+  },
+  "130027": {
+    "OriginalText": "ヴィタカリツォー",
+    "Text": "Vita Calypso",
+    "Enabled": true
+  },
+  "130028": {
+    "OriginalText": "カッター",
+    "Text": "Cutter",
+    "Enabled": true
+  },
+  "130029": {
+    "OriginalText": "アルバカッター",
+    "Text": "Alva Cutter",
+    "Enabled": true
+  },
+  "130030": {
+    "OriginalText": "ヴィタカッター",
+    "Text": "Vita Cutter",
+    "Enabled": true
+  },
+  "130031": {
+    "OriginalText": "レイザ",
+    "Text": "Raiser",
+    "Enabled": true
+  },
+  "130032": {
+    "OriginalText": "アルバレイザ",
+    "Text": "Alva Raiser",
+    "Enabled": true
+  },
+  "130033": {
+    "OriginalText": "ヴィタレイザ",
+    "Text": "Vita Raiser",
+    "Enabled": true
+  },
+  "130034": {
+    "OriginalText": "スカルペル",
+    "Text": "Scalpel",
+    "Enabled": true
+  },
+  "130035": {
+    "OriginalText": "アルバスカルペル",
+    "Text": "Alva Scalpel",
+    "Enabled": true
+  },
+  "130036": {
+    "OriginalText": "ヴィタスカルペル",
+    "Text": "Vita Scalpel",
+    "Enabled": true
+  },
+  "130037": {
+    "OriginalText": "シェイプ",
+    "Text": "Shape",
+    "Enabled": true
+  },
+  "130038": {
+    "OriginalText": "アルバシェイプ",
+    "Text": "Alva Shape",
+    "Enabled": true
+  },
+  "130039": {
+    "OriginalText": "ヴィタシェイプ",
+    "Text": "Vita Shape",
+    "Enabled": true
+  },
+  "130040": {
+    "OriginalText": "バレット",
+    "Text": "Barett",
+    "Enabled": true
+  },
+  "130041": {
+    "OriginalText": "アルババレット",
+    "Text": "Alva Barett",
+    "Enabled": true
+  },
+  "130042": {
+    "OriginalText": "ヴィタバレット",
+    "Text": "Vita Barett",
+    "Enabled": true
+  },
+  "130043": {
+    "OriginalText": "シェル",
+    "Text": "Shell",
+    "Enabled": true
+  },
+  "130044": {
+    "OriginalText": "アルバシェル",
+    "Text": "Alva Shell",
+    "Enabled": true
+  },
+  "130045": {
+    "OriginalText": "ヴィタシェル",
+    "Text": "Vita Shell",
+    "Enabled": true
+  },
+  "130046": {
+    "OriginalText": "グランブレードＡ",
+    "Text": "Gran Blade A",
+    "Enabled": true
+  },
+  "130047": {
+    "OriginalText": "グランブレードＢ",
+    "Text": "Gran Blade B",
+    "Enabled": true
+  },
+  "130048": {
+    "OriginalText": "グランブレードＣ",
+    "Text": "Gran Blade G",
+    "Enabled": true
+  },
+  "130049": {
+    "OriginalText": "グランブレードＤ",
+    "Text": "Gran Blade D",
+    "Enabled": true
+  },
+  "130050": {
+    "OriginalText": "グランブレードＥ",
+    "Text": "Gran Blade E",
+    "Enabled": true
+  },
+  "130051": {
+    "OriginalText": "グランブレードＦ",
+    "Text": "Gran Blade F",
+    "Enabled": true
+  },
+  "130052": {
+    "OriginalText": "グランブレードＧ",
+    "Text": "Gran Blade G",
+    "Enabled": true
+  },
+  "130053": {
+    "OriginalText": "グランブレードＨ",
+    "Text": "Gran Blade H",
+    "Enabled": true
+  },
+  "130054": {
+    "OriginalText": "グランブレードＩ",
+    "Text": "Gran Blade I",
+    "Enabled": true
+  },
+  "130055": {
+    "OriginalText": "ケース",
+    "Text": "Case",
+    "Enabled": true
+  },
+  "130056": {
+    "OriginalText": "アルバケース",
+    "Text": "Alva Case",
+    "Enabled": true
+  },
+  "130057": {
+    "OriginalText": "ヴィタケース",
+    "Text": "Vita Case",
+    "Enabled": true
+  },
+  "130058": {
+    "OriginalText": "シース",
+    "Text": "Sheath",
+    "Enabled": true
+  },
+  "130059": {
+    "OriginalText": "アルバシース",
+    "Text": "Alva Sheath",
+    "Enabled": true
+  },
+  "130060": {
+    "OriginalText": "ヴィタシース",
+    "Text": "Vita Sheath",
+    "Enabled": true
+  },
+  "130061": {
+    "OriginalText": "カバー",
+    "Text": "Cover",
+    "Enabled": true
+  },
+  "130062": {
+    "OriginalText": "アルバカバー",
+    "Text": "Alva Cover",
+    "Enabled": true
+  },
+  "130063": {
+    "OriginalText": "ヴィタカバー",
+    "Text": "Vita Cover",
+    "Enabled": true
+  },
+  "130064": {
+    "OriginalText": "ラップ",
+    "Text": "Wrap",
+    "Enabled": true
+  },
+  "130065": {
+    "OriginalText": "アルバラップ",
+    "Text": "Alva Wrap",
+    "Enabled": true
+  },
+  "130066": {
+    "OriginalText": "ヴィタラップ",
+    "Text": "Vita Wrap",
+    "Enabled": true
+  },
+  "130067": {
+    "OriginalText": "スクリーン",
+    "Text": "Screen",
+    "Enabled": true
+  },
+  "130068": {
+    "OriginalText": "アルバスクリーン",
+    "Text": "Alva Screen",
+    "Enabled": true
+  },
+  "130069": {
+    "OriginalText": "ヴィタスクリーン",
+    "Text": "Vita Screen",
+    "Enabled": true
+  },
+  "130070": {
+    "OriginalText": "エンベロール",
+    "Text": "Enveroll",
+    "Enabled": true
+  },
+  "130071": {
+    "OriginalText": "アルバエンベロール",
+    "Text": "Alva Enveroll",
+    "Enabled": true
+  },
+  "130072": {
+    "OriginalText": "ヴィタエンベロール",
+    "Text": "Vita Enveroll",
+    "Enabled": true
+  },
+  "130073": {
+    "OriginalText": "リボン",
+    "Text": "Ribbon",
+    "Enabled": true
+  },
+  "130074": {
+    "OriginalText": "アルバリボン",
+    "Text": "Alva Ribbon",
+    "Enabled": true
+  },
+  "130075": {
+    "OriginalText": "ヴィタリボン",
+    "Text": "Vita Ribbon",
+    "Enabled": true
+  },
+  "130076": {
+    "OriginalText": "バタフライ",
+    "Text": "Butterfly",
+    "Enabled": true
+  },
+  "130077": {
+    "OriginalText": "アルババタフライ",
+    "Text": "Alva Butterfly",
+    "Enabled": true
+  },
+  "130078": {
+    "OriginalText": "ヴィタバタフライ",
+    "Text": "Vita Butterfly",
+    "Enabled": true
+  },
+  "130079": {
+    "OriginalText": "バンド",
+    "Text": "Band",
+    "Enabled": true
+  },
+  "130080": {
+    "OriginalText": "アルババンド",
+    "Text": "Alva Band",
+    "Enabled": true
+  },
+  "130081": {
+    "OriginalText": "ヴィタバンド",
+    "Text": "Vita Band",
+    "Enabled": true
+  },
+  "130082": {
+    "OriginalText": "クリスタ",
+    "Text": "Chrysta",
+    "Enabled": true
+  },
+  "130083": {
+    "OriginalText": "アルバクリスタ",
+    "Text": "Alva Chrysta",
+    "Enabled": true
+  },
+  "130084": {
+    "OriginalText": "ヴィタクリスタ",
+    "Text": "Vita Chrysta",
+    "Enabled": true
+  },
+  "130085": {
+    "OriginalText": "クォーツ",
+    "Text": "Quartz",
+    "Enabled": true
+  },
+  "130086": {
+    "OriginalText": "アルバクォーツ",
+    "Text": "Alva Quartz",
+    "Enabled": true
+  },
+  "130087": {
+    "OriginalText": "ヴィタクォーツ",
+    "Text": "Vita Quartz",
+    "Enabled": true
+  },
+  "130088": {
+    "OriginalText": "プレート",
+    "Text": "Plate",
+    "Enabled": true
+  },
+  "130089": {
+    "OriginalText": "アルバプレート",
+    "Text": "Alva Plate",
+    "Enabled": true
+  },
+  "130090": {
+    "OriginalText": "ヴィタプレート",
+    "Text": "Vita Plate",
+    "Enabled": true
+  },
+  "130091": {
+    "OriginalText": "グリップ",
+    "Text": "Grip",
+    "Enabled": true
+  },
+  "130092": {
+    "OriginalText": "アルバグリップ",
+    "Text": "Alva Grip",
+    "Enabled": true
+  },
+  "130093": {
+    "OriginalText": "ヴィタグリップ",
+    "Text": "Vita Grip",
+    "Enabled": true
+  },
+  "130094": {
+    "OriginalText": "ハンドル",
+    "Text": "Handle",
+    "Enabled": true
+  },
+  "130095": {
+    "OriginalText": "アルバハンドル",
+    "Text": "Alva Handle",
+    "Enabled": true
+  },
+  "130096": {
+    "OriginalText": "ヴィタハンドル",
+    "Text": "Vita Handle",
+    "Enabled": true
+  },
+  "130097": {
+    "OriginalText": "ノヴ",
+    "Text": "Knob",
+    "Enabled": true
+  },
+  "130098": {
+    "OriginalText": "アルバノヴ",
+    "Text": "Alva Knob",
+    "Enabled": true
+  },
+  "130099": {
+    "OriginalText": "ヴィタノヴ",
+    "Text": "Vita Knob",
+    "Enabled": true
+  },
+  "130100": {
+    "OriginalText": "チャネコグリップ",
+    "Text": "Havana Cat Grip",
+    "Enabled": true
+  },
+  "130101": {
+    "OriginalText": "ブチネコグリップ",
+    "Text": "Petit Cat Grip",
+    "Enabled": true
+  },
+  "130102": {
+    "OriginalText": "シロネコグリップ",
+    "Text": "White Cat Grip",
+    "Enabled": true
+  },
+  "130103": {
+    "OriginalText": "サバトラネコグリップ",
+    "Text": "Mackarel Cat Grip",
+    "Enabled": true
+  },
+  "130104": {
+    "OriginalText": "ヘッド",
+    "Text": "Head",
+    "Enabled": true
+  },
+  "130105": {
+    "OriginalText": "アルバヘッド",
+    "Text": "Alva Head",
+    "Enabled": true
+  },
+  "130106": {
+    "OriginalText": "ヴィタヘッド",
+    "Text": "Vita Head",
+    "Enabled": true
+  },
+  "130107": {
+    "OriginalText": "リーディング",
+    "Text": "Reading",
+    "Enabled": true
+  },
+  "130108": {
+    "OriginalText": "アルバリーディング",
+    "Text": "Alva Reading",
+    "Enabled": true
+  },
+  "130109": {
+    "OriginalText": "ヴィタリーディング",
+    "Text": "Vita Reading",
+    "Enabled": true
+  },
+  "130110": {
+    "OriginalText": "ファウスト",
+    "Text": "Facts",
+    "Enabled": true
+  },
+  "130111": {
+    "OriginalText": "アルバファウスト",
+    "Text": "Alva Facts",
+    "Enabled": true
+  },
+  "130112": {
+    "OriginalText": "ヴィタファウスト",
+    "Text": "Vita Facts",
+    "Enabled": true
+  },
+  "130113": {
+    "OriginalText": "ダウン",
+    "Text": "Down",
+    "Enabled": true
+  },
+  "130114": {
+    "OriginalText": "アルバダウン",
+    "Text": "Alva Down",
+    "Enabled": true
+  },
+  "130115": {
+    "OriginalText": "ヴィタダウン",
+    "Text": "Vita Down",
+    "Enabled": true
+  },
+  "130116": {
+    "OriginalText": "プレイン",
+    "Text": "Plain",
+    "Enabled": true
+  },
+  "130117": {
+    "OriginalText": "アルバプレイン",
+    "Text": "Alva Plain",
+    "Enabled": true
+  },
+  "130118": {
+    "OriginalText": "ヴィタプレイン",
+    "Text": "Vita Plain",
+    "Enabled": true
+  },
+  "130119": {
+    "OriginalText": "ショウ",
+    "Text": "Shock",
+    "Enabled": true
+  },
+  "130120": {
+    "OriginalText": "アルバショウ",
+    "Text": "Alva Shock",
+    "Enabled": true
+  },
+  "130121": {
+    "OriginalText": "ヴィタショウ",
+    "Text": "Vita Shock",
+    "Enabled": true
+  },
+  "130122": {
+    "OriginalText": "チャネコヘッド",
+    "Text": "Havana Cat Head",
+    "Enabled": true
+  },
+  "130123": {
+    "OriginalText": "ブチネコヘッド",
+    "Text": "Petit Cat Head",
+    "Enabled": true
+  },
+  "130124": {
+    "OriginalText": "シロネコヘッド",
+    "Text": "White Cat Head",
+    "Enabled": true
+  },
+  "130125": {
+    "OriginalText": "サバトラネコヘッド",
+    "Text": "Mackarel Cat Head",
+    "Enabled": true
+  },
+  "130126": {
+    "OriginalText": "ヒルト",
+    "Text": "Hilt",
+    "Enabled": true
+  },
+  "130127": {
+    "OriginalText": "アルバヒルト",
+    "Text": "Alva Hilt",
+    "Enabled": true
+  },
+  "130128": {
+    "OriginalText": "ヴィタヒルト",
+    "Text": "Vita Hilt",
+    "Enabled": true
+  },
+  "130129": {
+    "OriginalText": "ラグ",
+    "Text": "Rug",
+    "Enabled": true
+  },
+  "130130": {
+    "OriginalText": "アルバラグ",
+    "Text": "Alva Rug",
+    "Enabled": true
+  },
+  "130131": {
+    "OriginalText": "ヴィタラグ",
+    "Text": "Vita Rug",
+    "Enabled": true
+  },
+  "130132": {
+    "OriginalText": "シャフト",
+    "Text": "Shaft",
+    "Enabled": true
+  },
+  "130133": {
+    "OriginalText": "アルバシャフト",
+    "Text": "Alva Shaft",
+    "Enabled": true
+  },
+  "130134": {
+    "OriginalText": "ヴィタシャフト",
+    "Text": "Vita Shaft",
+    "Enabled": true
+  },
+  "130135": {
+    "OriginalText": "プラム",
+    "Text": "Plum",
+    "Enabled": true
+  },
+  "130136": {
+    "OriginalText": "アルバプラム",
+    "Text": "Alva Plum",
+    "Enabled": true
+  },
+  "130137": {
+    "OriginalText": "ヴィタプラム",
+    "Text": "Vita Plum",
+    "Enabled": true
+  },
+  "130138": {
+    "OriginalText": "ウィング",
+    "Text": "Wing",
+    "Enabled": true
+  },
+  "130139": {
+    "OriginalText": "アルバウィング",
+    "Text": "Alva Wing",
+    "Enabled": true
+  },
+  "130140": {
+    "OriginalText": "ヴィタウィング",
+    "Text": "Vita Wing",
+    "Enabled": true
+  },
+  "130141": {
+    "OriginalText": "フェザー",
+    "Text": "Feather",
+    "Enabled": true
+  },
+  "130142": {
+    "OriginalText": "アルバフェザー",
+    "Text": "Alva Feather",
+    "Enabled": true
+  },
+  "130143": {
+    "OriginalText": "ヴィタフェザー",
+    "Text": "Vita Feather",
+    "Enabled": true
+  },
+  "130144": {
+    "OriginalText": "プロペラ",
+    "Text": "Propeller",
+    "Enabled": true
+  },
+  "130145": {
+    "OriginalText": "アルバプロペラ",
+    "Text": "Alva Propeller",
+    "Enabled": true
+  },
+  "130146": {
+    "OriginalText": "ヴィタプロペラ",
+    "Text": "Vita Propeller",
+    "Enabled": true
+  },
+  "130147": {
+    "OriginalText": "ファン",
+    "Text": "Fan",
+    "Enabled": true
+  },
+  "130148": {
+    "OriginalText": "アルバファン",
+    "Text": "Alva Fan",
+    "Enabled": true
+  },
+  "130149": {
+    "OriginalText": "ヴィタファン",
+    "Text": "Vita Fan",
+    "Enabled": true
+  },
+  "130150": {
+    "OriginalText": "ヴェイン",
+    "Text": "Vein",
+    "Enabled": true
+  },
+  "130151": {
+    "OriginalText": "アルバヴェイン",
+    "Text": "Alva Vein",
+    "Enabled": true
+  },
+  "130152": {
+    "OriginalText": "ヴィタヴェイン",
+    "Text": "Vita Vein",
+    "Enabled": true
+  },
+  "130153": {
+    "OriginalText": "ブースター",
+    "Text": "Booster",
+    "Enabled": true
+  },
+  "130154": {
+    "OriginalText": "アルバブースター",
+    "Text": "Alva Booster",
+    "Enabled": true
+  },
+  "130155": {
+    "OriginalText": "ヴィタブースター",
+    "Text": "Vita Booster",
+    "Enabled": true
+  },
+  "130156": {
+    "OriginalText": "ターヴィン",
+    "Text": "Turbine",
+    "Enabled": true
+  },
+  "130157": {
+    "OriginalText": "アルバターヴィン",
+    "Text": "Alva Turbine",
+    "Enabled": true
+  },
+  "130158": {
+    "OriginalText": "ヴィタターヴィン",
+    "Text": "Vita Turbine",
+    "Enabled": true
+  },
+  "130159": {
+    "OriginalText": "クロックアップ",
+    "Text": "Clock Up",
+    "Enabled": true
+  },
+  "130160": {
+    "OriginalText": "アルバクロックアップ",
+    "Text": "Alva Clock Up",
+    "Enabled": true
+  },
+  "130161": {
+    "OriginalText": "ヴィタクロックアップ",
+    "Text": "Vita Clock Up",
+    "Enabled": true
+  },
+  "130162": {
+    "OriginalText": "アンプ",
+    "Text": "Amp",
+    "Enabled": true
+  },
+  "130163": {
+    "OriginalText": "アルバアンプ",
+    "Text": "Alva Amp",
+    "Enabled": true
+  },
+  "130164": {
+    "OriginalText": "ヴィタアンプ",
+    "Text": "Vita Amp",
+    "Enabled": true
+  },
+  "130165": {
+    "OriginalText": "フィルター",
+    "Text": "Filter",
+    "Enabled": true
+  },
+  "130166": {
+    "OriginalText": "アルバフィルター",
+    "Text": "Alva Filter",
+    "Enabled": true
+  },
+  "130167": {
+    "OriginalText": "ヴィタフィルター",
+    "Text": "Vita Filter",
+    "Enabled": true
+  },
+  "130168": {
+    "OriginalText": "アクセラレータ",
+    "Text": "Accelerator",
+    "Enabled": true
+  },
+  "130169": {
+    "OriginalText": "アルバアクセラレータ",
+    "Text": "Alva Accelerator",
+    "Enabled": true
+  },
+  "130170": {
+    "OriginalText": "ヴィタアクセラレータ",
+    "Text": "Vita Accelerator",
+    "Enabled": true
+  },
+  "130171": {
+    "OriginalText": "アダプター",
+    "Text": "Adapter",
+    "Enabled": true
+  },
+  "130172": {
+    "OriginalText": "アルバアダプター",
+    "Text": "Alva Adapter",
+    "Enabled": true
+  },
+  "130173": {
+    "OriginalText": "ヴィタアダプター",
+    "Text": "Vita Adapter",
+    "Enabled": true
+  },
+  "130174": {
+    "OriginalText": "ギア",
+    "Text": "Gear",
+    "Enabled": true
+  },
+  "130175": {
+    "OriginalText": "アルバギア",
+    "Text": "Alva Gear",
+    "Enabled": true
+  },
+  "130176": {
+    "OriginalText": "ヴィタギア",
+    "Text": "Vita Gear",
+    "Enabled": true
+  },
+  "130177": {
+    "OriginalText": "モーター",
+    "Text": "Motor",
+    "Enabled": true
+  },
+  "130178": {
+    "OriginalText": "アルバモーター",
+    "Text": "Alva Motor",
+    "Enabled": true
+  },
+  "130179": {
+    "OriginalText": "ヴィタモーター",
+    "Text": "Vita Motor",
+    "Enabled": true
+  },
+  "130180": {
+    "OriginalText": "デヴァイス",
+    "Text": "Device",
+    "Enabled": true
+  },
+  "130181": {
+    "OriginalText": "アルバデヴァイス",
+    "Text": "Alva Device",
+    "Enabled": true
+  },
+  "130182": {
+    "OriginalText": "ヴィタデヴァイス",
+    "Text": "Vita Device",
+    "Enabled": true
+  },
+  "130183": {
+    "OriginalText": "チャネコアダプター",
+    "Text": "Havana Cat Adapter",
+    "Enabled": true
+  },
+  "130184": {
+    "OriginalText": "ブチネコアダプター",
+    "Text": "Petit Cat Adapter",
+    "Enabled": true
+  },
+  "130185": {
+    "OriginalText": "シロネコアダプター",
+    "Text": "White Cat Adapter",
+    "Enabled": true
+  },
+  "130186": {
+    "OriginalText": "サバトラネコアダプター",
+    "Text": "Mackarel Cat Adapter",
+    "Enabled": true
+  },
+  "130187": {
+    "OriginalText": "エイム",
+    "Text": "Aim",
+    "Enabled": true
+  },
+  "130188": {
+    "OriginalText": "エクスエイム",
+    "Text": "Ex Aim",
+    "Enabled": true
+  },
+  "130189": {
+    "OriginalText": "ターゲット",
+    "Text": "Target",
+    "Enabled": true
+  },
+  "130190": {
+    "OriginalText": "エクスターゲット",
+    "Text": "Ex Target",
+    "Enabled": true
+  },
+  "130191": {
+    "OriginalText": "マーカー",
+    "Text": "Marker",
+    "Enabled": true
+  },
+  "130192": {
+    "OriginalText": "エクスマーカー",
+    "Text": "Ex Marker",
+    "Enabled": true
+  },
+  "130193": {
+    "OriginalText": "サイト",
+    "Text": "Site",
+    "Enabled": true
+  },
+  "130194": {
+    "OriginalText": "エクスサイト",
+    "Text": "Ex Site",
+    "Enabled": true
+  },
+  "130195": {
+    "OriginalText": "スコープ",
+    "Text": "Scope",
+    "Enabled": true
+  },
+  "130196": {
+    "OriginalText": "エクススコープ",
+    "Text": "Ex Scope",
+    "Enabled": true
+  },
+  "130197": {
+    "OriginalText": "ピンポイント",
+    "Text": "Pinpoint",
+    "Enabled": true
+  },
+  "130198": {
+    "OriginalText": "エクスピンポイント",
+    "Text": "Ex Pinpoint",
+    "Enabled": true
+  },
+  "130199": {
+    "OriginalText": "プリシジェン",
+    "Text": "Precision",
+    "Enabled": true
+  },
+  "130200": {
+    "OriginalText": "エクスプリシジェン",
+    "Text": "Ex Precision",
+    "Enabled": true
+  },
+  "130201": {
+    "OriginalText": "サイン",
+    "Text": "Sign",
+    "Enabled": true
+  },
+  "130202": {
+    "OriginalText": "エクスサイン",
+    "Text": "Ex Sign",
+    "Enabled": true
+  },
+  "130203": {
+    "OriginalText": "アプローチ",
+    "Text": "Approach",
+    "Enabled": true
+  },
+  "130204": {
+    "OriginalText": "エクスアプローチ",
+    "Text": "Ex Approach",
+    "Enabled": true
+  },
+  "130205": {
+    "OriginalText": "炎ジェムⅠ",
+    "Text": "Fire Gem I",
+    "Enabled": true
+  },
+  "130206": {
+    "OriginalText": "炎ジェムⅡ",
+    "Text": "Fire Gem II",
+    "Enabled": true
+  },
+  "130207": {
+    "OriginalText": "炎ジェムⅢ",
+    "Text": "Fire Gem III",
+    "Enabled": true
+  },
+  "130208": {
+    "OriginalText": "劇ジェムⅠ",
+    "Text": "Water Gem I",
+    "Enabled": true
+  },
+  "130209": {
+    "OriginalText": "劇ジェムⅡ",
+    "Text": "Water Gem II",
+    "Enabled": true
+  },
+  "130210": {
+    "OriginalText": "劇ジェムⅢ",
+    "Text": "Water Gem III",
+    "Enabled": true
+  },
+  "130211": {
+    "OriginalText": "雷ジェムⅠ",
+    "Text": "Thunder Gem I",
+    "Enabled": true
+  },
+  "130212": {
+    "OriginalText": "雷ジェムⅡ",
+    "Text": "Thunder Gem II",
+    "Enabled": true
+  },
+  "130213": {
+    "OriginalText": "雷ジェムⅢ",
+    "Text": "Thunder Gem III",
+    "Enabled": true
+  },
+  "130214": {
+    "OriginalText": "風ジェムⅠ",
+    "Text": "Wind Gem I",
+    "Enabled": true
+  },
+  "130215": {
+    "OriginalText": "風ジェムⅡ",
+    "Text": "Wind Gem II",
+    "Enabled": true
+  },
+  "130216": {
+    "OriginalText": "風ジェムⅢ",
+    "Text": "Wind Gem III",
+    "Enabled": true
+  },
+  "130217": {
+    "OriginalText": "光ジェムⅠ",
+    "Text": "Light Gem I",
+    "Enabled": true
+  },
+  "130218": {
+    "OriginalText": "光ジェムⅡ",
+    "Text": "Light Gem II",
+    "Enabled": true
+  },
+  "130219": {
+    "OriginalText": "光ジェムⅢ",
+    "Text": "Light Gem III",
+    "Enabled": true
+  },
+  "130220": {
+    "OriginalText": "闇ジェムⅠ",
+    "Text": "Dark Gem I",
+    "Enabled": true
+  },
+  "130221": {
+    "OriginalText": "闇ジェムⅡ",
+    "Text": "Dark Gem II",
+    "Enabled": true
+  },
+  "130222": {
+    "OriginalText": "闇ジェムⅢ",
+    "Text": "Dark Gem III",
+    "Enabled": true
+  },
+  "130223": {
+    "OriginalText": "フォイエ・エフェクト",
+    "Text": "Foie Attach",
+    "Enabled": true
+  },
+  "130224": {
+    "OriginalText": "ゾンデ・エフェクト",
+    "Text": "Zonde Attach",
+    "Enabled": true
+  },
+  "130225": {
+    "OriginalText": "バータ・エフェクト",
+    "Text": "Barta Attach",
+    "Enabled": true
+  },
+  "130226": {
+    "OriginalText": "ザン・エフェクト",
+    "Text": "Zan Attach",
+    "Enabled": true
+  },
+  "130227": {
+    "OriginalText": "グランツ・エフェクト",
+    "Text": "Gran Attach",
+    "Enabled": true
+  },
+  "130228": {
+    "OriginalText": "メギド・エフェクト",
+    "Text": "Megin Attach",
+    "Enabled": true
+  },
+  "130229": {
+    "OriginalText": "ラッピー・エフェクト",
+    "Text": "Rappy Attach",
+    "Enabled": true
+  },
+  "130230": {
+    "OriginalText": "フェザー・エフェクト",
+    "Text": "Feather Attach",
+    "Enabled": true
+  },
+  "130231": {
+    "OriginalText": "フォレスト・エフェクト",
+    "Text": "Forest Attach",
+    "Enabled": true
+  },
+  "130232": {
+    "OriginalText": "チャージ・エフェクト",
+    "Text": "Charge Attach",
+    "Enabled": true
+  },
+  "130233": {
+    "OriginalText": "フラワー・エフェクト",
+    "Text": "Flower Attach",
+    "Enabled": true
+  },
+  "130234": {
+    "OriginalText": "リリース・エフェクト",
+    "Text": "Release Attach",
+    "Enabled": true
+  },
+  "130235": {
+    "OriginalText": "炎ジェムⅣ",
+    "Text": "Fire Gem IV",
+    "Enabled": true
+  },
+  "130236": {
+    "OriginalText": "劇ジェムⅣ",
+    "Text": "Water Gem IV",
+    "Enabled": true
+  },
+  "130237": {
+    "OriginalText": "雷ジェムⅣ",
+    "Text": "Thunder Gem IV",
+    "Enabled": true
+  },
+  "130238": {
+    "OriginalText": "風ジェムⅣ",
+    "Text": "Wind Gem IV",
+    "Enabled": true
+  },
+  "130239": {
+    "OriginalText": "光ジェムⅣ",
+    "Text": "Light Gem IV",
+    "Enabled": true
+  },
+  "130240": {
+    "OriginalText": "闇ジェムⅣ",
+    "Text": "Dark Gem IV",
+    "Enabled": true
+  },
+  "130241": {
+    "OriginalText": "ネギアタッチ",
+    "Text": "Spring Onion Attach",
+    "Enabled": true
+  },
+  "130242": {
+    "OriginalText": "肉アタッチ",
+    "Text": "Meat Attach",
+    "Enabled": true
+  },
+  "130243": {
+    "OriginalText": "Sアタッチ",
+    "Text": "S Attach",
+    "Enabled": true
+  },
+  "130244": {
+    "OriginalText": "Eアタッチ",
+    "Text": "E Attach",
+    "Enabled": true
+  },
+  "130245": {
+    "OriginalText": "Gアタッチ",
+    "Text": "G Attach",
+    "Enabled": true
+  },
+  "130246": {
+    "OriginalText": "Aアタッチ",
+    "Text": "A Attach",
+    "Enabled": true
+  },
+  "130247": {
+    "OriginalText": "赤ぷよ",
+    "Text": "Red Puyo",
+    "Enabled": true
+  },
+  "130248": {
+    "OriginalText": "青ぷよ",
+    "Text": "Blue Puyo",
+    "Enabled": true
+  },
+  "130249": {
+    "OriginalText": "緑ぷよ",
+    "Text": "Green Puyo",
+    "Enabled": true
+  },
+  "130250": {
+    "OriginalText": "紫ぷよ",
+    "Text": "Purple Puyo",
+    "Enabled": true
+  },
+  "130251": {
+    "OriginalText": "黄ぷよ",
+    "Text": "Yellow Puyo",
+    "Enabled": true
+  },
+  "130252": {
+    "OriginalText": "リング",
+    "Text": "Ring",
+    "Enabled": true
+  },
+  "140000": {
+    "OriginalText": "なし の解説文",
+    "Text": "Comment on None",
+    "Enabled": true
+  },
+  "140001": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nブレード形状の基礎的なモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nBasic blade-shape model.",
+    "Enabled": true
+  },
+  "140002": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nブレード部分を強化したモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nModel with a reinforced blade section.",
+    "Enabled": true
+  },
+  "140003": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nブレード出力を最大化させたモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nModel with maximized blade output.",
+    "Enabled": true
+  },
+  "140004": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nブレード形状のカスタマイズモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nCustomized blade-shape model.",
+    "Enabled": true
+  },
+  "140005": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nブレード部分を強化した\nカスタマイズモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nReinforced blade section,\ncustomized model.",
+    "Enabled": true
+  },
+  "140006": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nブレード出力を最大化させた\nカスタマイズモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nMaximized blade output,\ncustomized model.",
+    "Enabled": true
+  },
+  "140007": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nブレード形状の特殊モデル。",
+    "Text": "Blade-tip reinforcement attachment.\nSpecial blade-shape model.",
+    "Enabled": true
+  },
+  "140008": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nブレード部分を強化した特殊モデル。",
+    "Text": "Blade-tip reinforcement attachment.\nSpecial model with reinforced blade.",
+    "Enabled": true
+  },
+  "140009": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nブレード出力を最大化させた\n特殊モデル。",
+    "Text": "Blade-tip reinforcement attachment.\nMaximized blade output,\nspecial model.",
+    "Enabled": true
+  },
+  "140010": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n幅広の刃を持つ基礎的なモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nBasic model with a wide blade.",
+    "Enabled": true
+  },
+  "140011": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n幅広の刃を先端に広げたモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nModel with a widened blade tip.",
+    "Enabled": true
+  },
+  "140012": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n幅広の刃の出力を増したモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nModel with boosted wide-blade output.",
+    "Enabled": true
+  },
+  "140013": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n幅広の刃を持つカスタマイズモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nCustom model with a wide blade.",
+    "Enabled": true
+  },
+  "140014": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n幅広の刃を先端に広げた\nカスタマイズモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nWidened blade tip,\ncustomized model.",
+    "Enabled": true
+  },
+  "140015": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n幅広の刃の出力を増した\nカスタマイズモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nBoosted wide-blade output,\ncustomized model.",
+    "Enabled": true
+  },
+  "140016": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n幅広の刃を持つ特殊モデル。",
+    "Text": "Blade-tip reinforcement attachment.\nSpecial model with a wide blade.",
+    "Enabled": true
+  },
+  "140017": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n幅広の刃を先端に広げた\n特殊モデル。",
+    "Text": "Blade-tip reinforcement attachment.\nWidened blade tip,\nspecial model.",
+    "Enabled": true
+  },
+  "140018": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n幅広の刃の出力を増した\n特殊モデル。",
+    "Text": "Blade-tip reinforcement attachment.\nBoosted wide-blade output,\nspecial model.",
+    "Enabled": true
+  },
+  "140019": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nエネルギーを円状に出力する\n基礎的なモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nOutputs energy in a ring,\nbasic model.",
+    "Enabled": true
+  },
+  "140020": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n出力を増し二重の円形を持つモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nHigher output with double energy rings.",
+    "Enabled": true
+  },
+  "140021": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n出力を最大化し、三重の円形で強化する\nモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nMaximum output, strengthened by\ntriple energy rings.",
+    "Enabled": true
+  },
+  "140022": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nエネルギーを円状に出力する\nカスタマイズモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nOutputs energy in a ring,\ncustomized model.",
+    "Enabled": true
+  },
+  "140023": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n出力を増し二重の円形を持つ\nカスタマイズモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nHigher output with double rings,\ncustomized model.",
+    "Enabled": true
+  },
+  "140024": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n出力を最大化し、三重の円形で強化する\nカスタマイズモデル。",
+    "Text": "Blade-tip reinforcement attachment.\nMaximum output with triple rings,\ncustomized model.",
+    "Enabled": true
+  },
+  "140025": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\nエネルギーを円状に出力する\n特殊モデル。",
+    "Text": "Blade-tip reinforcement attachment.\nOutputs energy in a ring,\nspecial model.",
+    "Enabled": true
+  },
+  "140026": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n出力を増し二重の円形を持つ\n特殊モデル。",
+    "Text": "Blade-tip reinforcement attachment.\nHigher output with double rings,\nspecial model.",
+    "Enabled": true
+  },
+  "140027": {
+    "OriginalText": "刃先を強化するアタッチパーツ。\n出力を最大化し、三重の円形で強化する\n特殊モデル。",
+    "Text": "Blade-tip reinforcement attachment.\nMaximum output with triple rings,\nspecial model.",
+    "Enabled": true
+  },
+  "140028": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n軽量小型の刃を追加する基礎的モデル。",
+    "Text": "Blade-adding attachment.\nBasic model adding a small light blade.",
+    "Enabled": true
+  },
+  "140029": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n小型の刃を連ね、強化したモデル。",
+    "Text": "Blade-adding attachment.\nReinforced model linking small blades.",
+    "Enabled": true
+  },
+  "140030": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n小型の刃を重ねて、櫛状の峰を作り\n応用性を高めたモデル。",
+    "Text": "Blade-adding attachment.\nLayered small blades form a comb-like ridge,\nimproving versatility.",
+    "Enabled": true
+  },
+  "140031": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n軽量小型の刃を追加する\nカスタマイズモデル。",
+    "Text": "Blade-adding attachment.\nAdds a small light blade,\ncustomized model.",
+    "Enabled": true
+  },
+  "140032": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n小型の刃を連ね、強化した\nカスタマイズモデル。",
+    "Text": "Blade-adding attachment.\nLinked small blades, reinforced,\ncustomized model.",
+    "Enabled": true
+  },
+  "140033": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n小型の刃を重ねて、櫛状の峰を作り\n応用性を高めたカスタマイズモデル。",
+    "Text": "Blade-adding attachment.\nLayered small blades form a comb ridge,\nversatile customized model.",
+    "Enabled": true
+  },
+  "140034": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n軽量小型の刃を追加する\n特殊モデル。",
+    "Text": "Blade-adding attachment.\nAdds a small light blade,\nspecial model.",
+    "Enabled": true
+  },
+  "140035": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n小型の刃を連ね、強化した特殊モデル。",
+    "Text": "Blade-adding attachment.\nSpecial model with linked reinforced blades.",
+    "Enabled": true
+  },
+  "140036": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n小型の刃を重ねて、櫛状の峰を作り\n応用性を高めた特殊モデル。",
+    "Text": "Blade-adding attachment.\nLayered small blades form a comb ridge,\nversatile special model.",
+    "Enabled": true
+  },
+  "140037": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n扇形状の刃で本体をサポートする。",
+    "Text": "Blade-adding attachment.\nFan-shaped blade supports the weapon.",
+    "Enabled": true
+  },
+  "140038": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n改良された扇形状の刃で\n本体をサポートする。",
+    "Text": "Blade-adding attachment.\nImproved fan-shaped blade\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140039": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n大型化した扇形状の刃を追加して、\nさらなる効果上昇が見込まれる。",
+    "Text": "Blade-adding attachment.\nLarger fan-shaped blade provides\neven greater support.",
+    "Enabled": true
+  },
+  "140040": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n扇形状の刃で本体をサポートする\nカスタマイズモデル。",
+    "Text": "Blade-adding attachment.\nFan-shaped blade supports the weapon,\ncustomized model.",
+    "Enabled": true
+  },
+  "140041": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n改良された扇形状の刃で本体をサポート\nするカスタマイズモデル。",
+    "Text": "Blade-adding attachment.\nImproved fan-shaped blade supports it,\ncustomized model.",
+    "Enabled": true
+  },
+  "140042": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n大型化した扇形状の刃でさらなる効果\n上昇が見込まれるカスタマイズモデル。",
+    "Text": "Blade-adding attachment.\nLarge fan-shaped blade boosts support,\ncustomized model.",
+    "Enabled": true
+  },
+  "140043": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n扇形状の刃で本体をサポートする\n特殊モデル。",
+    "Text": "Blade-adding attachment.\nFan-shaped blade supports the weapon,\nspecial model.",
+    "Enabled": true
+  },
+  "140044": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n改良された扇形状の刃で本体をサポート\nする特殊モデル。",
+    "Text": "Blade-adding attachment.\nImproved fan-shaped blade supports it,\nspecial model.",
+    "Enabled": true
+  },
+  "140045": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n大型化した扇形状の刃でさらなる効果\n上昇が見込まれる特殊モデル。",
+    "Text": "Blade-adding attachment.\nLarge fan-shaped blade boosts support,\nspecial model.",
+    "Enabled": true
+  },
+  "140046": {
+    "OriginalText": "刃を追加するアタッチパーツ。\nパラレログラム形状のブレードで本体を\nサポートする。",
+    "Text": "Blade-adding attachment.\nParallelogram-shaped blade\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140047": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n３分割されたパラレログラムブレードで\n本体をサポートする。",
+    "Text": "Blade-adding attachment.\nThree-part parallelogram blade\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140048": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n凹凸のついたブレードは殺傷力を高める\n効果が期待できる。",
+    "Text": "Blade-adding attachment.\nRidged blade is expected to increase\nlethality.",
+    "Enabled": true
+  },
+  "140049": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n刺突形状のブレードで\n本体をサポートする。",
+    "Text": "Blade-adding attachment.\nThrust-shaped blade\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140050": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n薙刀状のブレードで\n本体をサポートする。",
+    "Text": "Blade-adding attachment.\nNaginata-shaped blade\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140051": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n扇形状のブレードで\n本体をサポートする。",
+    "Text": "Blade-adding attachment.\nFan-shaped blade\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140052": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n並列に４個並べたヘキサブレードで\n本体をサポートする。",
+    "Text": "Blade-adding attachment.\nFour parallel hexa-blades\nsupport the weapon.",
+    "Enabled": true
+  },
+  "140053": {
+    "OriginalText": "刃を追加するアタッチパーツ。\n大型化した３つのブレードで\n本体をサポートする。",
+    "Text": "Blade-adding attachment.\nThree enlarged blades\nsupport the weapon.",
+    "Enabled": true
+  },
+  "140054": {
+    "OriginalText": "刃を追加するアタッチパーツ。\nとある人洋のワンオフオーダー品が\n量汎化された特殊モデル。",
+    "Text": "Blade-adding attachment.\nMass-produced version of a custom\none-off order.",
+    "Enabled": true
+  },
+  "140055": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n外観だけではなく補強の効果も\n兼ねている。",
+    "Text": "Handle-decoration attachment.\nDecorates while also reinforcing\nthe handle.",
+    "Enabled": true
+  },
+  "140056": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n効果の更なる上昇とともに外観の\nクォリティも上げたモデル。",
+    "Text": "Handle-decoration attachment.\nImproves both performance and\nappearance quality.",
+    "Enabled": true
+  },
+  "140057": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n過度に綺羅びやかな伝飾が目につくが、\n効果上昇も保証付きのモデル。",
+    "Text": "Handle-decoration attachment.\nVery flashy decoration, but the\nperformance boost is guaranteed.",
+    "Enabled": true
+  },
+  "140058": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n外観だけではなく補強の効果も\n兼ねている限定ブラックモデル。",
+    "Text": "Handle-decoration attachment.\nDecorative and reinforcing,\nlimited black model.",
+    "Enabled": true
+  },
+  "140059": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n効果の更なる上昇とともに外観の\nクォリティも上げた限定モデル。",
+    "Text": "Handle-decoration attachment.\nImproved performance and appearance,\nlimited model.",
+    "Enabled": true
+  },
+  "140060": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n過度に綺羅びやかな伝飾が目につくが、\n効果上昇も保証付きの限定人気モデル。",
+    "Text": "Handle-decoration attachment.\nExtremely flashy but effective,\npopular limited model.",
+    "Enabled": true
+  },
+  "140061": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n外観だけではなく補強の効果も\n兼ねている特殊コートモデル。",
+    "Text": "Handle-decoration attachment.\nDecorative and reinforcing,\nspecial-coated model.",
+    "Enabled": true
+  },
+  "140062": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n効果の更なる上昇とともに外観の\nクォリティも上げた特殊コートモデル。",
+    "Text": "Handle-decoration attachment.\nImproved performance and appearance,\nspecial-coated model.",
+    "Enabled": true
+  },
+  "140063": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n過度に綺羅びやかな伝飾が目につくが、\n効果上昇も保証付き特殊コートモデル。",
+    "Text": "Handle-decoration attachment.\nVery flashy with guaranteed boost,\nspecial-coated model.",
+    "Enabled": true
+  },
+  "140064": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\nウェーブ形状のデザインは外観と効果を\n両立させる。",
+    "Text": "Handle-decoration attachment.\nWave design balances looks and\nperformance.",
+    "Enabled": true
+  },
+  "140065": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n２重のウェーブはデザインよりも効果を\n優先した結果となる。",
+    "Text": "Handle-decoration attachment.\nDouble wave prioritizes performance\nover design.",
+    "Enabled": true
+  },
+  "140066": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n効果を追求したウェーブデザインは\n外観にも個性をもたらす結果になった。",
+    "Text": "Handle-decoration attachment.\nPerformance-focused wave design\nalso gives it individuality.",
+    "Enabled": true
+  },
+  "140067": {
+    "OriginalText": "柄の伝飾用特殊アタッチパーツ。\nウェーブ形状のデザインは外観と効果を\n両立させる。",
+    "Text": "Special handle-decoration attachment.\nWave design balances looks and\nperformance.",
+    "Enabled": true
+  },
+  "140068": {
+    "OriginalText": "柄の伝飾用特殊アタッチパーツ。\n２重のウェーブはデザインよりも効果を\n優先した結果となる。",
+    "Text": "Special handle-decoration attachment.\nDouble wave prioritizes performance\nover design.",
+    "Enabled": true
+  },
+  "140069": {
+    "OriginalText": "柄の伝飾用特殊アタッチパーツ。\n効果を追求したウェーブデザインは\n外観にも個性をもたらす結果になった。",
+    "Text": "Special handle-decoration attachment.\nPerformance-focused wave design\nalso gives it individuality.",
+    "Enabled": true
+  },
+  "140070": {
+    "OriginalText": "柄の伝飾用限定アタッチパーツ。\nウェーブ形状のデザインは外観と効果を\n両立させる。",
+    "Text": "Limited handle-decoration attachment.\nWave design balances looks and\nperformance.",
+    "Enabled": true
+  },
+  "140071": {
+    "OriginalText": "柄の伝飾用限定アタッチパーツ。\n２重のウェーブはデザインよりも効果を\n優先した結果となる。",
+    "Text": "Limited handle-decoration attachment.\nDouble wave prioritizes performance\nover design.",
+    "Enabled": true
+  },
+  "140072": {
+    "OriginalText": "柄の伝飾用限定アタッチパーツ。\n効果を追求したウェーブデザインは\n外観にも個性をもたらす結果になった。",
+    "Text": "Limited handle-decoration attachment.\nPerformance-focused wave design\nalso gives it individuality.",
+    "Enabled": true
+  },
+  "140073": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\nシンプルなリボン形状で\n可愛らしさがアップ。",
+    "Text": "Handle-decoration attachment.\nSimple ribbon shape\nadds cuteness.",
+    "Enabled": true
+  },
+  "140074": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n女性的なデザインになるが効果も\nそれなりに期待できる。",
+    "Text": "Handle-decoration attachment.\nFeminine design with a decent\nperformance boost.",
+    "Enabled": true
+  },
+  "140075": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n伝飾過多だが効果も\n大きくなったモデル。",
+    "Text": "Handle-decoration attachment.\nOverdecorated, but with a\nlarge performance boost.",
+    "Enabled": true
+  },
+  "140076": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n清楚なブルーのリボン形状で\n深窓の令嬢らしさがアップ。",
+    "Text": "Handle-decoration attachment.\nNeat blue ribbon shape\nadds a refined-lady look.",
+    "Enabled": true
+  },
+  "140077": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\nブルーのリボンで女性的なデザインに\nなるが効果もそれなりに期待できる。",
+    "Text": "Handle-decoration attachment.\nBlue ribbon gives a feminine look\nand a decent boost.",
+    "Enabled": true
+  },
+  "140078": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n伝飾過多だが効果も大きくなった\nストライプのリボンが特微的なモデル。",
+    "Text": "Handle-decoration attachment.\nOverdecorated but effective,\nnotable striped ribbon model.",
+    "Enabled": true
+  },
+  "140079": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n艶めかしいブラックのリボン形状で\n大人の女性らしさがアップ。",
+    "Text": "Handle-decoration attachment.\nGlossy black ribbon shape\nadds mature femininity.",
+    "Enabled": true
+  },
+  "140080": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\nブラックのリボンで女性的なデザインに\nなるが効果もそれなりに期待できる。",
+    "Text": "Handle-decoration attachment.\nBlack ribbon gives a feminine look\nand a decent boost.",
+    "Enabled": true
+  },
+  "140081": {
+    "OriginalText": "柄に伝飾をするアタッチパーツ。\n伝飾過多だが効果も大きくなった\nブラックストライプが特微的なモデル。",
+    "Text": "Handle-decoration attachment.\nOverdecorated but effective,\nnotable black-striped model.",
+    "Enabled": true
+  },
+  "140082": {
+    "OriginalText": "握り部分の強化をする\nアタッチパーツ。\nトライヘキサが本体をサポートする。",
+    "Text": "Grip reinforcement\nattachment.\nTri-Hexa supports the weapon.",
+    "Enabled": true
+  },
+  "140083": {
+    "OriginalText": "握り部分の強化をする\nアタッチパーツ。\nフィフスヘキサが本体をサポートする。",
+    "Text": "Grip reinforcement\nattachment.\nFifth-Hexa supports the weapon.",
+    "Enabled": true
+  },
+  "140084": {
+    "OriginalText": "握り部分の強化をする\nアタッチパーツ。\nリングヘキサが本体をサポートする。",
+    "Text": "Grip reinforcement\nattachment.\nRing-Hexa supports the weapon.",
+    "Enabled": true
+  },
+  "140085": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\nトライヘキサに力が蓄えられ\n本体をサポートする。",
+    "Text": "Grip reinforcement attachment.\nPower stored in the Tri-Hexa\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140086": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\nフィフスヘキサに力が蓄えられ\n本体をサポートする。",
+    "Text": "Grip reinforcement attachment.\nPower stored in the Fifth-Hexa\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140087": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\nリングヘキサに力が蓄えられ\n本体をサポートする。",
+    "Text": "Grip reinforcement attachment.\nPower stored in the Ring-Hexa\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140088": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n黄金色に染められたトライヘキサが\n本体をサポートする。",
+    "Text": "Grip reinforcement attachment.\nGold-colored Tri-Hexa\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140089": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n黄金色に染められたフィフスヘキサが\n本体をサポートする。",
+    "Text": "Grip reinforcement attachment.\nGold-colored Fifth-Hexa\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140090": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n黄金色に染められたリングヘキサが\n本体をサポートする。",
+    "Text": "Grip reinforcement attachment.\nGold-colored Ring-Hexa\nsupports the weapon.",
+    "Enabled": true
+  },
+  "140091": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\nグリップ力を高めて本来の性能を\n引き出す。",
+    "Text": "Grip reinforcement attachment.\nImproves grip to draw out\nfull performance.",
+    "Enabled": true
+  },
+  "140092": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n２重のサポートブレードが本体の性能を\nサポートする。",
+    "Text": "Grip reinforcement attachment.\nDouble support blades enhance\nweapon performance.",
+    "Enabled": true
+  },
+  "140093": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n全体的に洗練され外観も性能も上昇した\n完成度の高いモデル。",
+    "Text": "Grip reinforcement attachment.\nHighly refined in looks and performance,\na polished model.",
+    "Enabled": true
+  },
+  "140094": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\nグリップ力を高めて本来の性能を\n引き出すカスタマイズモデル。",
+    "Text": "Grip reinforcement attachment.\nImproves grip to draw out\nfull performance, custom model.",
+    "Enabled": true
+  },
+  "140095": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n２重のサポートブレードが本体の性能を\nサポートするカスタマイズモデル。",
+    "Text": "Grip reinforcement attachment.\nDouble support blades enhance performance,\ncustom model.",
+    "Enabled": true
+  },
+  "140096": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n全体的に洗練され外観も性能も上昇した\n完成度の高いカスタマイズモデル。",
+    "Text": "Grip reinforcement attachment.\nRefined looks and performance,\nhigh-grade custom model.",
+    "Enabled": true
+  },
+  "140097": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\nグリップ力を高めて本来の性能を\n引き出す特殊コートモデル。",
+    "Text": "Grip reinforcement attachment.\nImproves grip to draw out\nfull performance, special coat.",
+    "Enabled": true
+  },
+  "140098": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n２重のサポートブレードが本体の性能を\nサポートする特殊コートモデル。",
+    "Text": "Grip reinforcement attachment.\nDouble support blades enhance performance,\nspecial coat.",
+    "Enabled": true
+  },
+  "140099": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n全体的に洗練され外観も性能も上昇した\n完成度の高い特殊コートモデル。",
+    "Text": "Grip reinforcement attachment.\nRefined looks and performance,\nhigh-grade special-coat model.",
+    "Enabled": true
+  },
+  "140100": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n犬派には耐え難い\n踏み絵的チャトライズム伝飾が人気。",
+    "Text": "Grip reinforcement attachment.\nA cat-themed decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140101": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n犬派には耐え難い\n踏み絵的ブチリッシュ伝飾が人気。",
+    "Text": "Grip reinforcement attachment.\nA spotted-cat decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140102": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n犬派には耐え難い\n踏み絵的純白ましろ伝飾が人気。",
+    "Text": "Grip reinforcement attachment.\nA pure-white cat decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140103": {
+    "OriginalText": "握り部分の強化用アタッチパーツ。\n犬派には耐え難い\n踏み絵的サバトラージュ伝飾が人気。",
+    "Text": "Grip reinforcement attachment.\nA mackerel-tabby decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140104": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n工事現場的と言われデザイナーが\n撃怒したいわくつきモデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nDesigner was furious when it was called\n\"construction-site style.\"",
+    "Enabled": true
+  },
+  "140105": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\nダブルスパイクで\n本体の性能を引き出す。",
+    "Text": "Weapon-tip reinforcement attachment.\nDouble spikes draw out\nweapon performance.",
+    "Enabled": true
+  },
+  "140106": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\nトリプルスパイクで本体の性能を更に\n引き出す。",
+    "Text": "Weapon-tip reinforcement attachment.\nTriple spikes draw out even more\nweapon performance.",
+    "Enabled": true
+  },
+  "140107": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n工事現場的と言われデザイナーが\n撃怒したいわくつきモデルの限定版。",
+    "Text": "Weapon-tip reinforcement attachment.\nLimited version of the infamous\n\"construction-site\" model.",
+    "Enabled": true
+  },
+  "140108": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n限定ブラックのダブルスパイクで\n本体の性能を引き出す。",
+    "Text": "Weapon-tip reinforcement attachment.\nLimited black double spikes\ndraw out weapon performance.",
+    "Enabled": true
+  },
+  "140109": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n限定ブラックのトリプルスパイクで\n本体の性能を更に引き出す。",
+    "Text": "Weapon-tip reinforcement attachment.\nLimited black triple spikes\ndraw out more performance.",
+    "Enabled": true
+  },
+  "140110": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n工事現場的と言われデザイナーが\n撃怒したいわくつきモデルの決定版。",
+    "Text": "Weapon-tip reinforcement attachment.\nDefinitive version of the infamous\n\"construction-site\" model.",
+    "Enabled": true
+  },
+  "140111": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n限定クリムゾンのダブルスパイクで\n本体の性能を引き出す。",
+    "Text": "Weapon-tip reinforcement attachment.\nLimited crimson double spikes\ndraw out weapon performance.",
+    "Enabled": true
+  },
+  "140112": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n限定クリムゾンのトリプルスパイクで\n本体の性能を冷限まで引き出す。",
+    "Text": "Weapon-tip reinforcement attachment.\nLimited crimson triple spikes\ndraw out maximum performance.",
+    "Enabled": true
+  },
+  "140113": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n出力を増幅させるウィングがついた\n基礎的なモデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nBasic model with wings that\namplify output.",
+    "Enabled": true
+  },
+  "140114": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\nウィングの外郭を強化して出力を\n増幅させたモデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nReinforced wing frame\namplifies output.",
+    "Enabled": true
+  },
+  "140115": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\nウィングの外郭を最大まで広げて\n出力を増幅させたモデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nMaximum wing span\namplifies output.",
+    "Enabled": true
+  },
+  "140116": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n出力を増幅させるウィングがついた\nカスタマイズモデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nWings amplify output,\ncustomized model.",
+    "Enabled": true
+  },
+  "140117": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\nウィングの外郭を強化して出力を\n増幅させたカスタマイズモデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nReinforced wing frame boosts output,\ncustomized model.",
+    "Enabled": true
+  },
+  "140118": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\nウィングの外郭を最大まで広げて\n出力を増幅させたカスタマイズモデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nMaximum wing span boosts output,\ncustomized model.",
+    "Enabled": true
+  },
+  "140119": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n出力を増幅させるウィングがついた\n特殊モデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nWings amplify output,\nspecial model.",
+    "Enabled": true
+  },
+  "140120": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\nウィングの外郭を強化して出力を\n増幅させた特殊モデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nReinforced wing frame boosts output,\nspecial model.",
+    "Enabled": true
+  },
+  "140121": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\nウィングの外郭を最大まで広げて\n出力を増幅させた特殊モデル。",
+    "Text": "Weapon-tip reinforcement attachment.\nMaximum wing span boosts output,\nspecial model.",
+    "Enabled": true
+  },
+  "140122": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n肉球を物した犬派には耐え難い\n踏み絵的チャトライズム伝飾が人気。",
+    "Text": "Weapon-tip reinforcement attachment.\nPaw-themed cat decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140123": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n肉球を物した犬派には耐え難い\n踏み絵的ブチリッシュ伝飾が人気。",
+    "Text": "Weapon-tip reinforcement attachment.\nPaw-themed spotted-cat decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140124": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n肉球を物した犬派には耐え難い\n踏み絵的純白ましろ伝飾が人気。",
+    "Text": "Weapon-tip reinforcement attachment.\nPaw-themed pure-white cat decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140125": {
+    "OriginalText": "武器の先端強化用アタッチパーツ。\n肉球を物した犬派には耐え難い\n踏み絵的サバトラージュ伝飾が人気。",
+    "Text": "Weapon-tip reinforcement attachment.\nPaw-themed mackerel-tabby decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140126": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n先端部分に軽量素村を用いて\n扱い易くした基礎的なモデル。",
+    "Text": "Handle reinforcement attachment.\nLight material at the tip makes it\neasy to handle, basic model.",
+    "Enabled": true
+  },
+  "140127": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n先端部分に高強度な軽量素村を用いて\n扱い易くしたモデル。",
+    "Text": "Handle reinforcement attachment.\nStrong lightweight tip material makes it\neasy to handle.",
+    "Enabled": true
+  },
+  "140128": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n先端部分に高強度な超軽量素村を用いて\n扱い易くしたモデル。",
+    "Text": "Handle reinforcement attachment.\nStrong ultralight tip material makes it\neasy to handle.",
+    "Enabled": true
+  },
+  "140129": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n先端部分に軽量素村を用いて\n扱い易くしたカスタマイズモデル。",
+    "Text": "Handle reinforcement attachment.\nLight tip material makes it easy\nto handle, custom model.",
+    "Enabled": true
+  },
+  "140130": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n先端部分に高強度な軽量素村を用いて\n扱い易くしたカスタマイズモデル。",
+    "Text": "Handle reinforcement attachment.\nStrong lightweight tip material,\neasy-handling custom model.",
+    "Enabled": true
+  },
+  "140131": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n先端部分に高強度な超軽量素村を用いて\n扱い易くしたカスタマイズモデル。",
+    "Text": "Handle reinforcement attachment.\nStrong ultralight tip material,\neasy-handling custom model.",
+    "Enabled": true
+  },
+  "140132": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n先端部分に軽量素村を用いて\n扱い易くした特殊モデル。",
+    "Text": "Handle reinforcement attachment.\nLight tip material makes it easy\nto handle, special model.",
+    "Enabled": true
+  },
+  "140133": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n先端部分に高強度な軽量素村を用いて\n扱い易くした特殊モデル。",
+    "Text": "Handle reinforcement attachment.\nStrong lightweight tip material,\neasy-handling special model.",
+    "Enabled": true
+  },
+  "140134": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n先端部分に高強度な超軽量素村を用いて\n扱い易くした特殊モデル。",
+    "Text": "Handle reinforcement attachment.\nStrong ultralight tip material,\neasy-handling special model.",
+    "Enabled": true
+  },
+  "140135": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nエネルギー出力を強化するパネルを\n付与する基礎的なモデル。",
+    "Text": "Handle reinforcement attachment.\nBasic model adding panels\nthat boost energy output.",
+    "Enabled": true
+  },
+  "140136": {
+    "OriginalText": "柄を強化するアタッチパーツ\nパネルを扇状に並べてエネルギー出力を\n高めたモデル。",
+    "Text": "Handle reinforcement attachment.\nFan-arranged panels raise\nenergy output.",
+    "Enabled": true
+  },
+  "140137": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nパネルを二重扇にしてエネルギー出力を\n冷度に高めたモデル。",
+    "Text": "Handle reinforcement attachment.\nDouble-fan panels raise\nenergy output greatly.",
+    "Enabled": true
+  },
+  "140138": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nエネルギー出力を強化するパネルを\n付与するカスタマイズモデル。",
+    "Text": "Handle reinforcement attachment.\nPanels boost energy output,\ncustomized model.",
+    "Enabled": true
+  },
+  "140139": {
+    "OriginalText": "柄を強化するアタッチパーツ\nパネルを扇状に並べてエネルギー出力を\n高めたカスタマイズモデル。",
+    "Text": "Handle reinforcement attachment.\nFan-arranged panels raise output,\ncustomized model.",
+    "Enabled": true
+  },
+  "140140": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nパネルを二重扇にしてエネルギー出力を\n冷度に高めたカスタマイズモデル。",
+    "Text": "Handle reinforcement attachment.\nDouble-fan panels raise output greatly,\ncustomized model.",
+    "Enabled": true
+  },
+  "140141": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nエネルギー出力を強化するパネルを\n付与する特殊モデル。",
+    "Text": "Handle reinforcement attachment.\nPanels boost energy output,\nspecial model.",
+    "Enabled": true
+  },
+  "140142": {
+    "OriginalText": "柄を強化するアタッチパーツ\nパネルを扇状に並べてエネルギー出力を\n高めた特殊モデル。",
+    "Text": "Handle reinforcement attachment.\nFan-arranged panels raise output,\nspecial model.",
+    "Enabled": true
+  },
+  "140143": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nパネルを二重扇にしてエネルギー出力を\n冷度に高めた特殊モデル。",
+    "Text": "Handle reinforcement attachment.\nDouble-fan panels raise output greatly,\nspecial model.",
+    "Enabled": true
+  },
+  "140144": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n機動性を高める軽量ブレードを\nプロペラ形状にした基礎的なモデル。",
+    "Text": "Handle reinforcement attachment.\nBasic model with light blades in\na propeller shape for mobility.",
+    "Enabled": true
+  },
+  "140145": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nプロペラを六角形の外郭で固定して\n安定性を高めたモデル。",
+    "Text": "Handle reinforcement attachment.\nHexagonal frame secures the propeller\nfor greater stability.",
+    "Enabled": true
+  },
+  "140146": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nプロペラ形状のパーツを二段に重ねて\n応用性を高めたモデル。",
+    "Text": "Handle reinforcement attachment.\nTwo stacked propeller parts\nimprove versatility.",
+    "Enabled": true
+  },
+  "140147": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n機動性を高める軽量ブレードを\nプロペラ形状にしたカスタムモデル。",
+    "Text": "Handle reinforcement attachment.\nLight propeller-shaped blades improve\nmobility, custom model.",
+    "Enabled": true
+  },
+  "140148": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nプロペラを六角形の外郭で固定して\n安定性を高めたカスタマイズモデル。",
+    "Text": "Handle reinforcement attachment.\nHexagonal frame improves stability,\ncustomized model.",
+    "Enabled": true
+  },
+  "140149": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nプロペラ形状のパーツを二段に重ねて\n応用性を高めたカスタマイズモデル。",
+    "Text": "Handle reinforcement attachment.\nTwo stacked propeller parts improve\nversatility, custom model.",
+    "Enabled": true
+  },
+  "140150": {
+    "OriginalText": "柄を強化するアタッチパーツ。\n機動性を高める軽量ブレードを\nプロペラ形状にした特殊モデル。",
+    "Text": "Handle reinforcement attachment.\nLight propeller-shaped blades improve\nmobility, special model.",
+    "Enabled": true
+  },
+  "140151": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nプロペラを六角形の外郭で固定して\n安定性を高めた特殊モデル。",
+    "Text": "Handle reinforcement attachment.\nHexagonal frame improves stability,\nspecial model.",
+    "Enabled": true
+  },
+  "140152": {
+    "OriginalText": "柄を強化するアタッチパーツ。\nプロペラ形状のパーツを二段に重ねて\n応用性を高めた特殊モデル。",
+    "Text": "Handle reinforcement attachment.\nTwo stacked propeller parts improve\nversatility, special model.",
+    "Enabled": true
+  },
+  "140153": {
+    "OriginalText": "ブースターアタッチパーツ。\nエネルギー龍達力を増幅する光を放つ\n基礎的なモデル。",
+    "Text": "Booster attachment.\nBasic model emitting light that\namplifies energy transmission.",
+    "Enabled": true
+  },
+  "140154": {
+    "OriginalText": "ブースターアタッチパーツ。\n光の屈折率を変える塗伝を施し龍達力を\n強化したモデル。",
+    "Text": "Booster attachment.\nCoating changes light refraction\nto improve transmission.",
+    "Enabled": true
+  },
+  "140155": {
+    "OriginalText": "ブースターアタッチパーツ。\nエネルギー龍達力を増幅する光を放つ\nカスタマイズモデル。",
+    "Text": "Booster attachment.\nLight amplifies energy transmission,\ncustomized model.",
+    "Enabled": true
+  },
+  "140156": {
+    "OriginalText": "ブースターアタッチパーツ。\n光の屈折率を変える塗伝を施し龍達力を\n強化したカスタマイズモデル。",
+    "Text": "Booster attachment.\nRefraction coating improves transmission,\ncustomized model.",
+    "Enabled": true
+  },
+  "140157": {
+    "OriginalText": "ブースターアタッチパーツ。\nエネルギー龍達力を増幅する光を放つ\n特殊モデル。",
+    "Text": "Booster attachment.\nLight amplifies energy transmission,\nspecial model.",
+    "Enabled": true
+  },
+  "140158": {
+    "OriginalText": "ブースターアタッチパーツ。\n光の屈折率を変える塗伝を施し龍達力を\n強化した特殊モデル。",
+    "Text": "Booster attachment.\nRefraction coating improves transmission,\nspecial model.",
+    "Enabled": true
+  },
+  "140159": {
+    "OriginalText": "ブースターアタッチパーツ。\n円筒状の増幅器で粒子を加速させ\n出力に転換する基礎的なモデル。",
+    "Text": "Booster attachment.\nBasic cylindrical amplifier accelerates\nparticles into output.",
+    "Enabled": true
+  },
+  "140160": {
+    "OriginalText": "ブースターアタッチパーツ。\n増幅器を改良して出力への転換率を\n上げたモデル。",
+    "Text": "Booster attachment.\nImproved amplifier raises\noutput conversion efficiency.",
+    "Enabled": true
+  },
+  "140161": {
+    "OriginalText": "ブースターアタッチパーツ。\n円筒状の増幅器で粒子を加速させ\n出力に転換するカスタマイズモデル。",
+    "Text": "Booster attachment.\nCylindrical amplifier converts particles\nto output, custom model.",
+    "Enabled": true
+  },
+  "140162": {
+    "OriginalText": "ブースターアタッチパーツ。\n増幅器を改良して出力への転換率を\n上げたカスタマイズモデル。",
+    "Text": "Booster attachment.\nImproved conversion efficiency,\ncustomized model.",
+    "Enabled": true
+  },
+  "140163": {
+    "OriginalText": "ブースターアタッチパーツ。\n円筒状の増幅器で粒子を加速させ\n出力に転換する特殊モデル。",
+    "Text": "Booster attachment.\nCylindrical amplifier converts particles\nto output, special model.",
+    "Enabled": true
+  },
+  "140164": {
+    "OriginalText": "ブースターアタッチパーツ。\n増幅器を改良して出力への転換率を\n上げた特殊モデル。",
+    "Text": "Booster attachment.\nImproved conversion efficiency,\nspecial model.",
+    "Enabled": true
+  },
+  "140165": {
+    "OriginalText": "ブースターアタッチパーツ。\n接続した本体のエネルギーを円形状に\n循環させ増幅する基礎的なモデル。",
+    "Text": "Booster attachment.\nBasic model circulates weapon energy\nin a ring to amplify it.",
+    "Enabled": true
+  },
+  "140166": {
+    "OriginalText": "ブースターアタッチパーツ。\nエネルギー循環時のロスを軽滅して\n増幅力を高めたモデル。",
+    "Text": "Booster attachment.\nReduced circulation loss\nincreases amplification.",
+    "Enabled": true
+  },
+  "140167": {
+    "OriginalText": "ブースターアタッチパーツ。\n接続した本体のエネルギーを円形状に\n循環させ増幅するカスタマイズモデル。",
+    "Text": "Booster attachment.\nCirculates weapon energy in a ring,\ncustomized model.",
+    "Enabled": true
+  },
+  "140168": {
+    "OriginalText": "ブースターアタッチパーツ。\nエネルギー循環時のロスを軽滅して\n増幅力を高めたカスタマイズモデル。",
+    "Text": "Booster attachment.\nReduced circulation loss boosts power,\ncustomized model.",
+    "Enabled": true
+  },
+  "140169": {
+    "OriginalText": "ブースターアタッチパーツ。\n接続した本体のエネルギーを円形状に\n循環させ増幅する特殊モデル。",
+    "Text": "Booster attachment.\nCirculates weapon energy in a ring,\nspecial model.",
+    "Enabled": true
+  },
+  "140170": {
+    "OriginalText": "ブースターアタッチパーツ。\nエネルギー循環時のロスを軽滅して\n増幅力を高めた特殊モデル。",
+    "Text": "Booster attachment.\nReduced circulation loss boosts power,\nspecial model.",
+    "Enabled": true
+  },
+  "140171": {
+    "OriginalText": "銃の安定感強化用アタッチパーツ。\nグリップ形状の基礎的なモデル。",
+    "Text": "Gun-stability attachment.\nBasic grip-shaped model.",
+    "Enabled": true
+  },
+  "140172": {
+    "OriginalText": "銃の安定感強化用アタッチパーツ。\nグリップ形状を強化したモデル。",
+    "Text": "Gun-stability attachment.\nReinforced grip-shaped model.",
+    "Enabled": true
+  },
+  "140173": {
+    "OriginalText": "銃の安定感強化用アタッチパーツ。\nグリップ形状の基礎的な\nカスタマイズモデル。",
+    "Text": "Gun-stability attachment.\nBasic grip-shaped\ncustomized model.",
+    "Enabled": true
+  },
+  "140174": {
+    "OriginalText": "銃の安定感強化用アタッチパーツ。\nグリップ形状を\n強化したカスタマイズモデル。",
+    "Text": "Gun-stability attachment.\nReinforced grip-shaped\ncustomized model.",
+    "Enabled": true
+  },
+  "140175": {
+    "OriginalText": "銃の安定感強化用アタッチパーツ。\nグリップ形状の基礎的な\nカスタマイズモデル。",
+    "Text": "Gun-stability attachment.\nBasic grip-shaped\ncustomized model.",
+    "Enabled": true
+  },
+  "140176": {
+    "OriginalText": "銃の安定感強化用アタッチパーツ。\nグリップ形状を強化した\nカスタマイズモデル。",
+    "Text": "Gun-stability attachment.\nReinforced grip shape,\ncustomized model.",
+    "Enabled": true
+  },
+  "140177": {
+    "OriginalText": "アダプター強化用アタッチパーツ。\nシールド状の基礎的なモデル。",
+    "Text": "Adapter reinforcement attachment.\nBasic shield-shaped model.",
+    "Enabled": true
+  },
+  "140178": {
+    "OriginalText": "アダプター強化用アタッチパーツ。\nシールド状の強化型モデル。",
+    "Text": "Adapter reinforcement attachment.\nReinforced shield-shaped model.",
+    "Enabled": true
+  },
+  "140179": {
+    "OriginalText": "アダプター強化用アタッチパーツ。\nシールド状の基礎的な\nカスタマイズモデル。",
+    "Text": "Adapter reinforcement attachment.\nBasic shield-shaped\ncustomized model.",
+    "Enabled": true
+  },
+  "140180": {
+    "OriginalText": "アダプター強化用アタッチパーツ。\nシールド状の強化型\nカスタマイズモデル。",
+    "Text": "Adapter reinforcement attachment.\nReinforced shield-shaped\ncustomized model.",
+    "Enabled": true
+  },
+  "140181": {
+    "OriginalText": "アダプター強化用アタッチパーツ。\nシールド状の基礎的な\nカスタマイズモデル。",
+    "Text": "Adapter reinforcement attachment.\nBasic shield-shaped\ncustomized model.",
+    "Enabled": true
+  },
+  "140182": {
+    "OriginalText": "アダプター強化用アタッチパーツ。\nシールド状の強化型\nカスタマイズモデル。",
+    "Text": "Adapter reinforcement attachment.\nReinforced shield-shaped\ncustomized model.",
+    "Enabled": true
+  },
+  "140183": {
+    "OriginalText": "武器を強化するアタッチパーツ。\n犬派には耐え難い\n踏み絵的チャトライズム伝飾が人気。",
+    "Text": "Weapon reinforcement attachment.\nA cat-themed decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140184": {
+    "OriginalText": "武器を強化するアタッチパーツ。\n犬派には耐え難い\n踏み絵的ブチリッシュ伝飾が人気。",
+    "Text": "Weapon reinforcement attachment.\nA spotted-cat decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140185": {
+    "OriginalText": "武器を強化するアタッチパーツ。\n犬派には耐え難い\n踏み絵的純白ましろ伝飾が人気。",
+    "Text": "Weapon reinforcement attachment.\nA pure-white cat decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140186": {
+    "OriginalText": "武器を強化するアタッチパーツ。\n犬派には耐え難い\n踏み絵的サバトラージュ伝飾が人気。",
+    "Text": "Weapon reinforcement attachment.\nA mackerel-tabby decoration\ndog lovers may find unbearable.",
+    "Enabled": true
+  },
+  "140187": {
+    "OriginalText": "照準を強化するアタッチパーツ。\nサークル状の基礎的なモデル。",
+    "Text": "Aiming enhancement attachment.\nBasic circular model.",
+    "Enabled": true
+  },
+  "140188": {
+    "OriginalText": "照準を強化するアタッチパーツ。\nサークル状の強化型モデル。",
+    "Text": "Aiming enhancement attachment.\nReinforced circular model.",
+    "Enabled": true
+  },
+  "140189": {
+    "OriginalText": "照準を強化するアタッチパーツ。\nサークル状の基礎的な\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nBasic circular\ncustomized model.",
+    "Enabled": true
+  },
+  "140190": {
+    "OriginalText": "照準を強化するアタッチパーツ。\nサークル状の強化型\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nReinforced circular\ncustomized model.",
+    "Enabled": true
+  },
+  "140191": {
+    "OriginalText": "照準を強化するアタッチパーツ。\nサークル状の基礎的な\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nBasic circular\ncustomized model.",
+    "Enabled": true
+  },
+  "140192": {
+    "OriginalText": "照準を強化するアタッチパーツ。\nサークル状の強化型\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nReinforced circular\ncustomized model.",
+    "Enabled": true
+  },
+  "140193": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n長距離スコープ状の基礎的なモデル。",
+    "Text": "Aiming enhancement attachment.\nBasic long-range scope model.",
+    "Enabled": true
+  },
+  "140194": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n長距離スコープ状の強化型モデル。",
+    "Text": "Aiming enhancement attachment.\nReinforced long-range scope model.",
+    "Enabled": true
+  },
+  "140195": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n長距離スコープ状の基礎的な\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nBasic long-range scope\ncustomized model.",
+    "Enabled": true
+  },
+  "140196": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n長距離スコープ状の強化型\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nReinforced long-range scope\ncustomized model.",
+    "Enabled": true
+  },
+  "140197": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n長距離スコープ状の基礎的な\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nBasic long-range scope\ncustomized model.",
+    "Enabled": true
+  },
+  "140198": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n長距離スコープ状の強化型\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nReinforced long-range scope\ncustomized model.",
+    "Enabled": true
+  },
+  "140199": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n短距離スコープ状の基礎的なモデル。",
+    "Text": "Aiming enhancement attachment.\nBasic short-range scope model.",
+    "Enabled": true
+  },
+  "140200": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n短距離スコープ状の強化型モデル。",
+    "Text": "Aiming enhancement attachment.\nReinforced short-range scope model.",
+    "Enabled": true
+  },
+  "140201": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n短距離スコープ状の基礎的な\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nBasic short-range scope\ncustomized model.",
+    "Enabled": true
+  },
+  "140202": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n短距離スコープ状の強化型\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nReinforced short-range scope\ncustomized model.",
+    "Enabled": true
+  },
+  "140203": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n短距離スコープ状の基礎的な\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nBasic short-range scope\ncustomized model.",
+    "Enabled": true
+  },
+  "140204": {
+    "OriginalText": "照準を強化するアタッチパーツ。\n短距離スコープ状の強化型\nカスタマイズモデル。",
+    "Text": "Aiming enhancement attachment.\nReinforced short-range scope\ncustomized model.",
+    "Enabled": true
+  },
+  "140205": {
+    "OriginalText": "炎の輝きを秘めるアタッチパーツ\n宝石形状の基礎的なモデル。",
+    "Text": "Attachment holding a fire glow.\nBasic jewel-shaped model.",
+    "Enabled": true
+  },
+  "140206": {
+    "OriginalText": "炎の輝きを秘めるアタッチパーツ\n宝石形状の１段階強化されたモデル。",
+    "Text": "Attachment holding a fire glow.\nJewel model, enhancement level 1.",
+    "Enabled": true
+  },
+  "140207": {
+    "OriginalText": "炎の輝きを秘めるアタッチパーツ\n宝石形状の２段階強化されたモデル。",
+    "Text": "Attachment holding a fire glow.\nJewel model, enhancement level 2.",
+    "Enabled": true
+  },
+  "140208": {
+    "OriginalText": "劇の輝きを秘めるアタッチパーツ\n宝石形状の基礎的なモデル。",
+    "Text": "Attachment holding an ice glow.\nBasic jewel-shaped model.",
+    "Enabled": true
+  },
+  "140209": {
+    "OriginalText": "劇の輝きを秘めるアタッチパーツ\n宝石形状の１段階強化されたモデル。",
+    "Text": "Attachment holding an ice glow.\nJewel model, enhancement level 1.",
+    "Enabled": true
+  },
+  "140210": {
+    "OriginalText": "劇の輝きを秘めるアタッチパーツ\n宝石形状の２段階強化されたモデル。",
+    "Text": "Attachment holding an ice glow.\nJewel model, enhancement level 2.",
+    "Enabled": true
+  },
+  "140211": {
+    "OriginalText": "雷の輝きを秘めるアタッチパーツ\n宝石形状の基礎的なモデル。",
+    "Text": "Attachment holding a lightning glow.\nBasic jewel-shaped model.",
+    "Enabled": true
+  },
+  "140212": {
+    "OriginalText": "雷の輝きを秘めるアタッチパーツ\n宝石形状の１段階強化されたモデル。",
+    "Text": "Attachment holding a lightning glow.\nJewel model, enhancement level 1.",
+    "Enabled": true
+  },
+  "140213": {
+    "OriginalText": "雷の輝きを秘めるアタッチパーツ\n宝石形状の２段階強化されたモデル。",
+    "Text": "Attachment holding a lightning glow.\nJewel model, enhancement level 2.",
+    "Enabled": true
+  },
+  "140214": {
+    "OriginalText": "風の輝きを秘めるアタッチパーツ\n宝石形状の基礎的なモデル。",
+    "Text": "Attachment holding a wind glow.\nBasic jewel-shaped model.",
+    "Enabled": true
+  },
+  "140215": {
+    "OriginalText": "風の輝きを秘めるアタッチパーツ\n宝石形状の１段階強化されたモデル。",
+    "Text": "Attachment holding a wind glow.\nJewel model, enhancement level 1.",
+    "Enabled": true
+  },
+  "140216": {
+    "OriginalText": "風の輝きを秘めるアタッチパーツ\n宝石形状の２段階強化されたモデル。",
+    "Text": "Attachment holding a wind glow.\nJewel model, enhancement level 2.",
+    "Enabled": true
+  },
+  "140217": {
+    "OriginalText": "光の輝きを秘めるアタッチパーツ\n宝石形状の基礎的なモデル。",
+    "Text": "Attachment holding a light glow.\nBasic jewel-shaped model.",
+    "Enabled": true
+  },
+  "140218": {
+    "OriginalText": "光の輝きを秘めるアタッチパーツ\n宝石形状の１段階強化されたモデル。",
+    "Text": "Attachment holding a light glow.\nJewel model, enhancement level 1.",
+    "Enabled": true
+  },
+  "140219": {
+    "OriginalText": "光の輝きを秘めるアタッチパーツ\n宝石形状の２段階強化されたモデル。",
+    "Text": "Attachment holding a light glow.\nJewel model, enhancement level 2.",
+    "Enabled": true
+  },
+  "140220": {
+    "OriginalText": "深い闇を秘めるアタッチパーツ\n宝石形状の基礎的なモデル。",
+    "Text": "Attachment holding deep darkness.\nBasic jewel-shaped model.",
+    "Enabled": true
+  },
+  "140221": {
+    "OriginalText": "深い闇を秘めるアタッチパーツ\n宝石形状の１段階強化されたモデル。",
+    "Text": "Attachment holding deep darkness.\nJewel model, enhancement level 1.",
+    "Enabled": true
+  },
+  "140222": {
+    "OriginalText": "深い闇を秘めるアタッチパーツ\n宝石形状の２段階強化されたモデル。",
+    "Text": "Attachment holding deep darkness.\nJewel model, enhancement level 2.",
+    "Enabled": true
+  },
+  "140223": {
+    "OriginalText": "華やかな火炎表現を付ける\nアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds a vivid flame effect\nto the weapon.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140224": {
+    "OriginalText": "撃しい電撃が迸る表現をつける\nアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds a fierce electric effect\nto the weapon.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140225": {
+    "OriginalText": "鋭い氷気が溢れる表現をつける\nアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds a sharp icy effect\nto the weapon.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140226": {
+    "OriginalText": "砂が舞い散る表現をつける\nアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds a scattering sand effect\nto the weapon.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140227": {
+    "OriginalText": "煌めきが舞う表現をつける\nアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds a sparkling effect\nto the weapon.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140228": {
+    "OriginalText": "暗い霧が覆う表現をつける\nアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds a dark mist effect\nto the weapon.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140229": {
+    "OriginalText": "ラッピーの羽が舞う表現をつける\nアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds a Rappy-feather effect\nto the weapon.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140230": {
+    "OriginalText": "武器に清き白い羽が舞う表現をつける\nビジュアル派向けアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds clean white feathers to the weapon,\nfor visual-style fans.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140231": {
+    "OriginalText": "若葉が舞い新緑のさわやか表現をつける\n草食派向けアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds fresh green leaves to the weapon,\nfor nature-style fans.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140232": {
+    "OriginalText": "エネルギーが充填される\n表現をつけるアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds an energy-charging\nvisual effect.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140233": {
+    "OriginalText": "花が舞い春を感じる表現をつける\n乙女派向けアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds fluttering flowers and spring mood,\nfor maiden-style fans.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140234": {
+    "OriginalText": "破片が舞いワイルド感覚の表現を\nつける暑苦しいアタッチパーツ。\n[a 03]エフェクト系アタッチパーツの表示は\n１つのみ（他はステルスになる）[b]",
+    "Text": "Adds flying fragments for a wild look,\nan aggressively flashy attachment.\n[a 03]Only one effect attachment is shown;\nothers become hidden.[b]",
+    "Enabled": true
+  },
+  "140235": {
+    "OriginalText": "炎の輝きを秘めるアタッチパーツ。\n宝石形状の最大強化モデル。",
+    "Text": "Attachment holding a fire glow.\nMaximum-enhanced jewel model.",
+    "Enabled": true
+  },
+  "140236": {
+    "OriginalText": "劇の輝きを秘めるアタッチパーツ。\n宝石形状の最大強化モデル。",
+    "Text": "Attachment holding an ice glow.\nMaximum-enhanced jewel model.",
+    "Enabled": true
+  },
+  "140237": {
+    "OriginalText": "雷の輝きを秘めるアタッチパーツ。\n宝石形状の最大強化モデル。",
+    "Text": "Attachment holding a lightning glow.\nMaximum-enhanced jewel model.",
+    "Enabled": true
+  },
+  "140238": {
+    "OriginalText": "風の輝きを秘めるアタッチパーツ。\n宝石形状の最大強化モデル。",
+    "Text": "Attachment holding a wind glow.\nMaximum-enhanced jewel model.",
+    "Enabled": true
+  },
+  "140239": {
+    "OriginalText": "光の輝きを秘めるアタッチパーツ。\n宝石形状の最大強化モデル。",
+    "Text": "Attachment holding a light glow.\nMaximum-enhanced jewel model.",
+    "Enabled": true
+  },
+  "140240": {
+    "OriginalText": "深い闇を秘めるアタッチパーツ。\n宝石形状の最大強化モデル。",
+    "Text": "Attachment holding deep darkness.\nMaximum-enhanced jewel model.",
+    "Enabled": true
+  },
+  "140241": {
+    "OriginalText": "デルタ・ヴァリアントの氷蔵庫奥深くに\n放置されていた野菜を焼いた洋。\n塩・たれ・味噌など色んな味付けがある。",
+    "Text": "Grilled vegetables found deep in\nDelta Valiant's freezer. Comes in\nsalt, sauce, miso, and other flavors.",
+    "Enabled": true
+  },
+  "140242": {
+    "OriginalText": "デルタ・ヴァリアントの氷蔵庫奥深くに\n隠されていたお肉を焼いた洋。味付けは\nシンプルに塩。ネギと一緒に食すと美味しい。",
+    "Text": "Grilled meat hidden deep in\nDelta Valiant's freezer. Simply salted;\ndelicious with green onion.",
+    "Enabled": true
+  },
+  "140243": {
+    "OriginalText": "いつのまにかポケットの中に入っていたもの。\n他にも片割れがありそうだ。",
+    "Text": "Something that somehow ended up in your pocket.\nThere may be another half somewhere.",
+    "Enabled": true
+  },
+  "140244": {
+    "OriginalText": "戦艦内に落ちていたもの。\n１文字だけではないと思う。",
+    "Text": "Something found inside the battleship.\nIt probably isn't just one character.",
+    "Enabled": true
+  },
+  "140245": {
+    "OriginalText": "拠点キャンプ内で拾ったもの。\n着陸の際に船外から放り出されたのであろう。\n他にもありそうだ。",
+    "Text": "Something picked up in base camp.\nLikely thrown outside during landing.\nThere may be more.",
+    "Enabled": true
+  },
+  "140246": {
+    "OriginalText": "クエストゲートに引っかかっていたもの。\nちょっと汚れていたけど気にしない。\n何となく締めにふさわしい文字に感じる。",
+    "Text": "Something caught on the Quest Gate.\nA little dirty, but never mind.\nFeels like a fitting final character.",
+    "Enabled": true
+  },
+  "140247": {
+    "OriginalText": "ぷよぷよしていそうなおもちゃ。\nコールドスリープのカプセルの中に入っていた。",
+    "Text": "A toy that looks soft and squishy.\nFound inside a cold-sleep capsule.",
+    "Enabled": true
+  },
+  "140248": {
+    "OriginalText": "ぷよぷよしていそうなおもちゃ。\n濯の間に狭まれていた。",
+    "Text": "A toy that looks soft and squishy.\nWedged in a gap.",
+    "Enabled": true
+  },
+  "140249": {
+    "OriginalText": "ぷよぷよしていそうなおもちゃ。\nボールと間違って拾った。",
+    "Text": "A toy that looks soft and squishy.\nPicked up by mistake for a ball.",
+    "Enabled": true
+  },
+  "140250": {
+    "OriginalText": "ぷよぷよしていそうなおもちゃ。\n部屋の隅に落ちていた。",
+    "Text": "A toy that looks soft and squishy.\nFound in the corner of a room.",
+    "Enabled": true
+  },
+  "140251": {
+    "OriginalText": "ぷよぷよしていそうなおもちゃ。\n触りごこちが今にも消えそうな位に柔らかい。",
+    "Text": "A toy that looks soft and squishy.\nSo soft it feels ready to vanish.",
+    "Enabled": true
+  },
+  "140252": {
+    "OriginalText": "黄金のリング。\nいっぱい集めたくなる不思議な輝きがある。",
+    "Text": "A golden ring.\nIts strange shine makes you want to collect more.",
+    "Enabled": true
+  }
+}

@@ -1,0 +1,4712 @@
+{
+  "30000": {
+    "OriginalText": "---",
+    "Text": "",
+    "Enabled": false
+  },
+  "30001": {
+    "OriginalText": "ルティナ",
+    "Text": "Lutina",
+    "Enabled": true
+  },
+  "30002": {
+    "OriginalText": "セイル",
+    "Text": "Sail",
+    "Enabled": true
+  },
+  "30003": {
+    "OriginalText": "イズナ",
+    "Text": "Izuna",
+    "Enabled": true
+  },
+  "30004": {
+    "OriginalText": "フィルディア",
+    "Text": "Fildia",
+    "Enabled": true
+  },
+  "30005": {
+    "OriginalText": "レイヴァン",
+    "Text": "Raven",
+    "Enabled": true
+  },
+  "30006": {
+    "OriginalText": "カリスト",
+    "Text": "Callisto",
+    "Enabled": true
+  },
+  "30007": {
+    "OriginalText": "キサラ",
+    "Text": "Kisara",
+    "Enabled": true
+  },
+  "30008": {
+    "OriginalText": "リーティア",
+    "Text": "Rietheia",
+    "Enabled": true
+  },
+  "30009": {
+    "OriginalText": "ヨミ",
+    "Text": "Yomi",
+    "Enabled": true
+  },
+  "30010": {
+    "OriginalText": "オルクス",
+    "Text": "Orcus",
+    "Enabled": true
+  },
+  "30011": {
+    "OriginalText": "ヒュペリオン",
+    "Text": "Hyperion",
+    "Enabled": true
+  },
+  "30012": {
+    "OriginalText": "シャロン",
+    "Text": "Sharon",
+    "Enabled": true
+  },
+  "30013": {
+    "OriginalText": "ユノ",
+    "Text": "Juno",
+    "Enabled": true
+  },
+  "30014": {
+    "OriginalText": "マグナス",
+    "Text": "Magnus",
+    "Enabled": true
+  },
+  "30019": {
+    "OriginalText": "？？？",
+    "Text": "???",
+    "Enabled": true
+  },
+  "30020": {
+    "OriginalText": "一同",
+    "Text": "Everyone",
+    "Enabled": true
+  },
+  "30022": {
+    "OriginalText": "ルティナ＆セイル",
+    "Text": "Lutina ＆ Sail",
+    "Enabled": true
+  },
+  "30030": {
+    "OriginalText": "ガーネット",
+    "Text": "Garnet",
+    "Enabled": true
+  },
+  "30031": {
+    "OriginalText": "サンシャウト",
+    "Text": "Sunshout",
+    "Enabled": true
+  },
+  "30032": {
+    "OriginalText": "グラバー",
+    "Text": "Glover",
+    "Enabled": true
+  },
+  "30033": {
+    "OriginalText": "コウエン",
+    "Text": "Cohen",
+    "Enabled": true
+  },
+  "30034": {
+    "OriginalText": "ズック",
+    "Text": "Zukku",
+    "Enabled": true
+  },
+  "30050": {
+    "OriginalText": "ブリッジクルー",
+    "Text": "Bridge Crew",
+    "Enabled": true
+  },
+  "30051": {
+    "OriginalText": "先遣隊員",
+    "Text": "Advanced Personnel",
+    "Enabled": true
+  },
+  "30052": {
+    "OriginalText": "男兵土Ａ",
+    "Text": "Soldier A",
+    "Enabled": true
+  },
+  "30053": {
+    "OriginalText": "男兵土Ｂ",
+    "Text": "Soldier B",
+    "Enabled": true
+  },
+  "30054": {
+    "OriginalText": "男兵土Ｃ",
+    "Text": "Soldier C",
+    "Enabled": true
+  },
+  "30055": {
+    "OriginalText": "男兵土Ｄ",
+    "Text": "Soldier D",
+    "Enabled": true
+  },
+  "30056": {
+    "OriginalText": "男兵土Ｅ",
+    "Text": "Soldier E",
+    "Enabled": true
+  },
+  "30057": {
+    "OriginalText": "女兵土Ａ",
+    "Text": "Soldier F",
+    "Enabled": true
+  },
+  "30058": {
+    "OriginalText": "女兵土Ｂ",
+    "Text": "Soldier G",
+    "Enabled": true
+  },
+  "30059": {
+    "OriginalText": "古代人の意志",
+    "Text": "Will of The Ancients",
+    "Enabled": true
+  },
+  "30060": {
+    "OriginalText": "ノヴァ",
+    "Text": "Nova",
+    "Enabled": true
+  },
+  "30061": {
+    "OriginalText": "通信土",
+    "Text": "Comms. Sat",
+    "Enabled": true
+  },
+  "35166": {
+    "OriginalText": "リョーマ",
+    "Text": "Ryoma",
+    "Enabled": true
+  },
+  "35167": {
+    "OriginalText": "イルゲート",
+    "Text": "Illgate",
+    "Enabled": true
+  },
+  "35168": {
+    "OriginalText": "ブラック",
+    "Text": "Black",
+    "Enabled": true
+  },
+  "35169": {
+    "OriginalText": "ディーヴァス",
+    "Text": "Divas",
+    "Enabled": true
+  },
+  "35170": {
+    "OriginalText": "ディーヴァス",
+    "Text": "Divas",
+    "Enabled": true
+  },
+  "35350": {
+    "OriginalText": "レーヴァル",
+    "Text": "Rayvar",
+    "Enabled": true
+  },
+  "35351": {
+    "OriginalText": "アーシェル",
+    "Text": "Ashelle",
+    "Enabled": true
+  },
+  "35353": {
+    "OriginalText": "ディレッド",
+    "Text": "Diredd",
+    "Enabled": true
+  },
+  "35354": {
+    "OriginalText": "ヴァルメン",
+    "Text": "Varmen",
+    "Enabled": true
+  },
+  "35499": {
+    "OriginalText": "デスマスク",
+    "Text": "Death Mask",
+    "Enabled": true
+  },
+  "35500": {
+    "OriginalText": "セガエイギョーマン",
+    "Text": "Sega Eigyou Man",
+    "Enabled": true
+  },
+  "35501": {
+    "OriginalText": "３Ｚー１０３",
+    "Text": "3Z-103",
+    "Enabled": true
+  },
+  "35502": {
+    "OriginalText": "ハルライン",
+    "Text": "Halline",
+    "Enabled": true
+  },
+  "35503": {
+    "OriginalText": "セスバルド",
+    "Text": "Sethbard",
+    "Enabled": true
+  },
+  "35504": {
+    "OriginalText": "シショウ",
+    "Text": "Shishou",
+    "Enabled": true
+  },
+  "35505": {
+    "OriginalText": "ヒーベスト",
+    "Text": "Hibest",
+    "Enabled": true
+  },
+  "35665": {
+    "OriginalText": "ファティ",
+    "Text": "Fatih",
+    "Enabled": true
+  },
+  "35666": {
+    "OriginalText": "キャサリン",
+    "Text": "Catherine",
+    "Enabled": true
+  },
+  "35667": {
+    "OriginalText": "ルーティ",
+    "Text": "Ruthie",
+    "Enabled": true
+  },
+  "35668": {
+    "OriginalText": "ミリザ",
+    "Text": "Miriza",
+    "Enabled": true
+  },
+  "35669": {
+    "OriginalText": "リーア",
+    "Text": "Lea",
+    "Enabled": true
+  },
+  "35850": {
+    "OriginalText": "でんげきエレナ",
+    "Text": "Dengeki Erena",
+    "Enabled": true
+  },
+  "35851": {
+    "OriginalText": "でんげきのおねえさん",
+    "Text": "Dengeki Sister",
+    "Enabled": true
+  },
+  "35852": {
+    "OriginalText": "ステラ",
+    "Text": "Stella",
+    "Enabled": true
+  },
+  "35853": {
+    "OriginalText": "セイナ",
+    "Text": "Seina",
+    "Enabled": true
+  },
+  "35854": {
+    "OriginalText": "ターシャ",
+    "Text": "Tasha",
+    "Enabled": true
+  },
+  "35855": {
+    "OriginalText": "ラティス",
+    "Text": "Lattice",
+    "Enabled": true
+  },
+  "35856": {
+    "OriginalText": "リヴィ",
+    "Text": "Rivi",
+    "Enabled": true
+  },
+  "35857": {
+    "OriginalText": "サリュー",
+    "Text": "Salyu",
+    "Enabled": true
+  },
+  "35858": {
+    "OriginalText": "ネキコ",
+    "Text": "Nekiko",
+    "Enabled": true
+  },
+  "35859": {
+    "OriginalText": "ネキミ",
+    "Text": "Nekimi",
+    "Enabled": true
+  },
+  "35999": {
+    "OriginalText": "デンゲキばず～こ",
+    "Text": "Dengeki Bazooko",
+    "Enabled": true
+  },
+  "36000": {
+    "OriginalText": "スプリットコロナ",
+    "Text": "Spirit Corona",
+    "Enabled": true
+  },
+  "36001": {
+    "OriginalText": "ティセリア",
+    "Text": "Tiseria",
+    "Enabled": true
+  },
+  "36003": {
+    "OriginalText": "リューフィ",
+    "Text": "Ryufie",
+    "Enabled": true
+  },
+  "36004": {
+    "OriginalText": "テニア",
+    "Text": "Taenia",
+    "Enabled": true
+  },
+  "510000": {
+    "OriginalText": "熱血倣",
+    "Text": "Hot-blooded Imitator",
+    "Enabled": true
+  },
+  "510028": {
+    "OriginalText": "格闘系ガール",
+    "Text": "Battling Girl",
+    "Enabled": true
+  },
+  "510029": {
+    "OriginalText": "モノメイト男",
+    "Text": "Monomate Man",
+    "Enabled": true
+  },
+  "510030": {
+    "OriginalText": "知られる天才",
+    "Text": "Well Known Prodigy",
+    "Enabled": true
+  },
+  "510031": {
+    "OriginalText": "暁紅の英雄",
+    "Text": "Hero of Gyoukou",
+    "Enabled": true
+  },
+  "510032": {
+    "OriginalText": "あくなき研究者",
+    "Text": "Persistent Researcher",
+    "Enabled": true
+  },
+  "510033": {
+    "OriginalText": "インカムの女神",
+    "Text": "Goddess of Income",
+    "Enabled": true
+  },
+  "510034": {
+    "OriginalText": "天然缶護娘",
+    "Text": "Natural Guardian Girl",
+    "Enabled": true
+  },
+  "510035": {
+    "OriginalText": "天才発明家",
+    "Text": "Genius Inventor",
+    "Enabled": true
+  },
+  "510036": {
+    "OriginalText": "経歴不明のシェフ",
+    "Text": "Sketchy Chef",
+    "Enabled": true
+  },
+  "510037": {
+    "OriginalText": "仕事が恋人",
+    "Text": "Lover For Hire",
+    "Enabled": true
+  },
+  "510038": {
+    "OriginalText": "生意気職人",
+    "Text": "Saucy Mechanic",
+    "Enabled": true
+  },
+  "510039": {
+    "OriginalText": "歴戦の老兵",
+    "Text": "Old Soldier",
+    "Enabled": true
+  },
+  "510040": {
+    "OriginalText": "命運託されし姫",
+    "Text": "Princess Entrusted with Fate",
+    "Enabled": true
+  },
+  "510041": {
+    "OriginalText": "時の旅人",
+    "Text": "Time Traveler",
+    "Enabled": true
+  },
+  "510042": {
+    "OriginalText": "風の戦土",
+    "Text": "Warrior of Wind",
+    "Enabled": true
+  },
+  "510043": {
+    "OriginalText": "蒼い彗星",
+    "Text": "Blue Comet",
+    "Enabled": true
+  },
+  "510044": {
+    "OriginalText": "一匹狼",
+    "Text": "Lone Wolf",
+    "Enabled": true
+  },
+  "510045": {
+    "OriginalText": "お風呂好き",
+    "Text": "Loves Baths",
+    "Enabled": true
+  },
+  "510046": {
+    "OriginalText": "用心棒",
+    "Text": "Bodyguard",
+    "Enabled": true
+  },
+  "510047": {
+    "OriginalText": "ナイスミドル",
+    "Text": "Attractive Man",
+    "Enabled": true
+  },
+  "510048": {
+    "OriginalText": "悲源のヒロイン",
+    "Text": "Heroine of Grief",
+    "Enabled": true
+  },
+  "510049": {
+    "OriginalText": "狐独のヒーロー",
+    "Text": "Lonesome Hero",
+    "Enabled": true
+  },
+  "510050": {
+    "OriginalText": "とっちゃん坊や",
+    "Text": "Daddy's Boy",
+    "Enabled": true
+  },
+  "510051": {
+    "OriginalText": "チョビひげ",
+    "Text": "Small Mustache",
+    "Enabled": true
+  },
+  "510052": {
+    "OriginalText": "メガネ",
+    "Text": "Glasses",
+    "Enabled": true
+  },
+  "510053": {
+    "OriginalText": "社長",
+    "Text": "Manager",
+    "Enabled": true
+  },
+  "510054": {
+    "OriginalText": "マシュマロ",
+    "Text": "Marshmallow",
+    "Enabled": true
+  },
+  "510055": {
+    "OriginalText": "ピザ",
+    "Text": "Pizza",
+    "Enabled": true
+  },
+  "510056": {
+    "OriginalText": "ジャンボ",
+    "Text": "Jumbo",
+    "Enabled": true
+  },
+  "510057": {
+    "OriginalText": "リーダー",
+    "Text": "Leader",
+    "Enabled": true
+  },
+  "510058": {
+    "OriginalText": "サブリーダー",
+    "Text": "Vice Leader",
+    "Enabled": true
+  },
+  "510059": {
+    "OriginalText": "チームリーダー",
+    "Text": "Team Leader",
+    "Enabled": true
+  },
+  "510060": {
+    "OriginalText": "あばれんぼう",
+    "Text": "Wild Child",
+    "Enabled": true
+  },
+  "510061": {
+    "OriginalText": "ベジタリアン",
+    "Text": "Vegetarian",
+    "Enabled": true
+  },
+  "510062": {
+    "OriginalText": "女たらし",
+    "Text": "Lady-killer",
+    "Enabled": true
+  },
+  "510063": {
+    "OriginalText": "そっくりさん",
+    "Text": "Look-alike",
+    "Enabled": true
+  },
+  "510064": {
+    "OriginalText": "大富豪",
+    "Text": "Multi-millionaire",
+    "Enabled": true
+  },
+  "510065": {
+    "OriginalText": "ボンボン",
+    "Text": "Bonbon",
+    "Enabled": true
+  },
+  "510066": {
+    "OriginalText": "プチブルジョワ",
+    "Text": "Petit Bourgeois",
+    "Enabled": true
+  },
+  "510067": {
+    "OriginalText": "貯金好き",
+    "Text": "Savings Lover",
+    "Enabled": true
+  },
+  "510068": {
+    "OriginalText": "フィクサー",
+    "Text": "Fixer",
+    "Enabled": true
+  },
+  "510069": {
+    "OriginalText": "叙父貴",
+    "Text": "Noble Gentleman",
+    "Enabled": true
+  },
+  "510070": {
+    "OriginalText": "女将",
+    "Text": "Mistress",
+    "Enabled": true
+  },
+  "510071": {
+    "OriginalText": "王将",
+    "Text": "King",
+    "Enabled": true
+  },
+  "510072": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "510073": {
+    "OriginalText": "賞金稼ぎ",
+    "Text": "Bounty Hunter",
+    "Enabled": true
+  },
+  "510074": {
+    "OriginalText": "フレッシュマン",
+    "Text": "Freshman",
+    "Enabled": true
+  },
+  "510075": {
+    "OriginalText": "仕事大好き",
+    "Text": "Loves Work",
+    "Enabled": true
+  },
+  "510076": {
+    "OriginalText": "運動神経抜群",
+    "Text": "Outstanding Reflexes",
+    "Enabled": true
+  },
+  "510077": {
+    "OriginalText": "子供好き",
+    "Text": "Likes Children",
+    "Enabled": true
+  },
+  "510078": {
+    "OriginalText": "鉤り性",
+    "Text": "Hooked on It",
+    "Enabled": true
+  },
+  "510079": {
+    "OriginalText": "タンクトップ",
+    "Text": "Tank Top",
+    "Enabled": true
+  },
+  "510080": {
+    "OriginalText": "バンダナ",
+    "Text": "Bandana",
+    "Enabled": true
+  },
+  "510081": {
+    "OriginalText": "肩パッド",
+    "Text": "Shoulder Pad",
+    "Enabled": true
+  },
+  "510082": {
+    "OriginalText": "突撃気質",
+    "Text": "Fighting Spirit",
+    "Enabled": true
+  },
+  "510083": {
+    "OriginalText": "プラズマ",
+    "Text": "Plasma",
+    "Enabled": true
+  },
+  "510084": {
+    "OriginalText": "缶板娘",
+    "Text": "Show Girl",
+    "Enabled": true
+  },
+  "510085": {
+    "OriginalText": "魔法使い",
+    "Text": "Magic User",
+    "Enabled": true
+  },
+  "510086": {
+    "OriginalText": "スペースデブリ",
+    "Text": "Space Debris",
+    "Enabled": true
+  },
+  "510087": {
+    "OriginalText": "ダークマター",
+    "Text": "Dark Matter",
+    "Enabled": true
+  },
+  "510088": {
+    "OriginalText": "チャンピオン",
+    "Text": "Champion",
+    "Enabled": true
+  },
+  "510089": {
+    "OriginalText": "アークス侍",
+    "Text": "ARKS Samurai",
+    "Enabled": true
+  },
+  "510090": {
+    "OriginalText": "アークス撫子",
+    "Text": "ARKS Darling",
+    "Enabled": true
+  },
+  "510091": {
+    "OriginalText": "アークスおじさん",
+    "Text": "ARKS Uncle",
+    "Enabled": true
+  },
+  "510092": {
+    "OriginalText": "永久機関",
+    "Text": "Perpetual Motion Engine",
+    "Enabled": true
+  },
+  "510093": {
+    "OriginalText": "バトル好き",
+    "Text": "Likes Battles",
+    "Enabled": true
+  },
+  "510094": {
+    "OriginalText": "鎧好き",
+    "Text": "Likes Armor",
+    "Enabled": true
+  },
+  "510095": {
+    "OriginalText": "ロボット好き",
+    "Text": "Likes Robots",
+    "Enabled": true
+  },
+  "510096": {
+    "OriginalText": "陰陽師",
+    "Text": "Exorcist",
+    "Enabled": true
+  },
+  "510097": {
+    "OriginalText": "闇の処刑人",
+    "Text": "Dark Executioner",
+    "Enabled": true
+  },
+  "510098": {
+    "OriginalText": "地元では有名人",
+    "Text": "Famous in Home Town",
+    "Enabled": true
+  },
+  "510099": {
+    "OriginalText": "近所の大学生",
+    "Text": "Neighborhood College Student",
+    "Enabled": true
+  },
+  "510100": {
+    "OriginalText": "となりのお姉さん",
+    "Text": "Neighborhood Girl",
+    "Enabled": true
+  },
+  "510101": {
+    "OriginalText": "頑固職人",
+    "Text": "Stubborn Worker",
+    "Enabled": true
+  },
+  "510102": {
+    "OriginalText": "ジャッジメント",
+    "Text": "Judgemental",
+    "Enabled": true
+  },
+  "510103": {
+    "OriginalText": "男爵",
+    "Text": "Baron",
+    "Enabled": true
+  },
+  "510104": {
+    "OriginalText": "将軍",
+    "Text": "Shogun",
+    "Enabled": true
+  },
+  "510105": {
+    "OriginalText": "女帝",
+    "Text": "Empress",
+    "Enabled": true
+  },
+  "510106": {
+    "OriginalText": "姫属性",
+    "Text": "Princess-like",
+    "Enabled": true
+  },
+  "510107": {
+    "OriginalText": "サブカル好き",
+    "Text": "Likes Subculture",
+    "Enabled": true
+  },
+  "510108": {
+    "OriginalText": "ディベーター",
+    "Text": "Debater",
+    "Enabled": true
+  },
+  "510109": {
+    "OriginalText": "本職",
+    "Text": "Specialist",
+    "Enabled": true
+  },
+  "510110": {
+    "OriginalText": "議長",
+    "Text": "Chairman",
+    "Enabled": true
+  },
+  "510111": {
+    "OriginalText": "弔人",
+    "Text": "Mourner",
+    "Enabled": true
+  },
+  "510112": {
+    "OriginalText": "プロデューサー",
+    "Text": "Producer",
+    "Enabled": true
+  },
+  "510113": {
+    "OriginalText": "美熟女",
+    "Text": "Milf",
+    "Enabled": true
+  },
+  "510114": {
+    "OriginalText": "婦女子",
+    "Text": "Grown Woman",
+    "Enabled": true
+  },
+  "510115": {
+    "OriginalText": "判定勝ち",
+    "Text": "Always Wins",
+    "Enabled": true
+  },
+  "510116": {
+    "OriginalText": "日焼けサロン好き",
+    "Text": "Likes Tanning Salons",
+    "Enabled": true
+  },
+  "510117": {
+    "OriginalText": "カメラ小僧",
+    "Text": "Camera Boy",
+    "Enabled": true
+  },
+  "510118": {
+    "OriginalText": "貴婦人",
+    "Text": "Lady",
+    "Enabled": true
+  },
+  "510119": {
+    "OriginalText": "レタッチャー",
+    "Text": "Retoucher",
+    "Enabled": true
+  },
+  "510120": {
+    "OriginalText": "絵師",
+    "Text": "Artist",
+    "Enabled": true
+  },
+  "510121": {
+    "OriginalText": "熱血倣",
+    "Text": "Hot-blooded",
+    "Enabled": true
+  },
+  "510122": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "510123": {
+    "OriginalText": "なし",
+    "Text": "None",
+    "Enabled": true
+  },
+  "510124": {
+    "OriginalText": "アークスおねえさん",
+    "Text": "ARKS Sister",
+    "Enabled": true
+  },
+  "510125": {
+    "OriginalText": "アルファブロガー",
+    "Text": "Alpha Blogger",
+    "Enabled": true
+  },
+  "510126": {
+    "OriginalText": "テレビっ子",
+    "Text": "TV Addict Kid",
+    "Enabled": true
+  },
+  "510127": {
+    "OriginalText": "キュレーター",
+    "Text": "Curator",
+    "Enabled": true
+  },
+  "510128": {
+    "OriginalText": "男大好き",
+    "Text": "Loves Men",
+    "Enabled": true
+  },
+  "510129": {
+    "OriginalText": "薄幸少女",
+    "Text": "Sad Little Girl",
+    "Enabled": true
+  },
+  "510130": {
+    "OriginalText": "深窓の令嬢",
+    "Text": "Secluded Girl",
+    "Enabled": true
+  },
+  "510131": {
+    "OriginalText": "無口キャラ",
+    "Text": "Silent Character",
+    "Enabled": true
+  },
+  "510132": {
+    "OriginalText": "素直クール",
+    "Text": "Chill",
+    "Enabled": true
+  },
+  "510133": {
+    "OriginalText": "ツンデレ",
+    "Text": "Tsundere",
+    "Enabled": true
+  },
+  "510134": {
+    "OriginalText": "ブシドー",
+    "Text": "Bushido",
+    "Enabled": true
+  },
+  "510135": {
+    "OriginalText": "姉御肌",
+    "Text": "Big Sister Character",
+    "Enabled": true
+  },
+  "510136": {
+    "OriginalText": "執事風",
+    "Text": "Serious Business",
+    "Enabled": true
+  },
+  "510137": {
+    "OriginalText": "子分肌",
+    "Text": "Born Sidekick",
+    "Enabled": true
+  },
+  "510138": {
+    "OriginalText": "おっかけファン",
+    "Text": "Groupie",
+    "Enabled": true
+  },
+  "510139": {
+    "OriginalText": "エスパー",
+    "Text": "Esper",
+    "Enabled": true
+  },
+  "510140": {
+    "OriginalText": "体育会系",
+    "Text": "Sports-minded",
+    "Enabled": true
+  },
+  "510141": {
+    "OriginalText": "アークスの生字引",
+    "Text": "ARKS Walking Dictionary",
+    "Enabled": true
+  },
+  "510142": {
+    "OriginalText": "アークスの知恵麦",
+    "Text": "ARKS Bag of Wisdom",
+    "Enabled": true
+  },
+  "510143": {
+    "OriginalText": "戦闘狂",
+    "Text": "Crazy Fighter",
+    "Enabled": true
+  },
+  "510144": {
+    "OriginalText": "リーサルウェポン",
+    "Text": "Lethal Weapon",
+    "Enabled": true
+  },
+  "510145": {
+    "OriginalText": "狩人",
+    "Text": "Hunter",
+    "Enabled": true
+  },
+  "510146": {
+    "OriginalText": "明朗快活",
+    "Text": "Cheerful",
+    "Enabled": true
+  },
+  "510147": {
+    "OriginalText": "七転八起",
+    "Text": "Never Gives Up",
+    "Enabled": true
+  },
+  "510148": {
+    "OriginalText": "一騎当千",
+    "Text": "Mighty Warrior",
+    "Enabled": true
+  },
+  "510149": {
+    "OriginalText": "高嶺之花",
+    "Text": "Unattainable",
+    "Enabled": true
+  },
+  "510150": {
+    "OriginalText": "一所懸命",
+    "Text": "Sticks to Their Guns",
+    "Enabled": true
+  },
+  "510151": {
+    "OriginalText": "有言実行",
+    "Text": "Makes Good on Promises",
+    "Enabled": true
+  },
+  "510152": {
+    "OriginalText": "文武両道",
+    "Text": "Military Bookworm",
+    "Enabled": true
+  },
+  "510153": {
+    "OriginalText": "純真無垢",
+    "Text": "Pure",
+    "Enabled": true
+  },
+  "510154": {
+    "OriginalText": "新進気鋭",
+    "Text": "Up-and-coming",
+    "Enabled": true
+  },
+  "510155": {
+    "OriginalText": "頁戦錬磨",
+    "Text": "Battle-Hardened Veteran",
+    "Enabled": true
+  },
+  "510156": {
+    "OriginalText": "質実剛健",
+    "Text": "Sincere",
+    "Enabled": true
+  },
+  "510157": {
+    "OriginalText": "七転八倒",
+    "Text": "Masochist",
+    "Enabled": true
+  },
+  "510158": {
+    "OriginalText": "聖人君子",
+    "Text": "Saintly",
+    "Enabled": true
+  },
+  "510159": {
+    "OriginalText": "猪突猛進",
+    "Text": "Reckless",
+    "Enabled": true
+  },
+  "510160": {
+    "OriginalText": "氷静沈着",
+    "Text": "Level Headed",
+    "Enabled": true
+  },
+  "510161": {
+    "OriginalText": "快刀乱麻",
+    "Text": "Problem Solver",
+    "Enabled": true
+  },
+  "510162": {
+    "OriginalText": "完全無欠",
+    "Text": "Completely Flawless",
+    "Enabled": true
+  },
+  "510163": {
+    "OriginalText": "鑽動不審",
+    "Text": "Suspicious Behavior",
+    "Enabled": true
+  },
+  "510164": {
+    "OriginalText": "才色兼備",
+    "Text": "Witty and Pretty",
+    "Enabled": true
+  },
+  "510165": {
+    "OriginalText": "自由殿達",
+    "Text": "Free and Easy",
+    "Enabled": true
+  },
+  "510166": {
+    "OriginalText": "純情可憐",
+    "Text": "Pure and Beautiful",
+    "Enabled": true
+  },
+  "510167": {
+    "OriginalText": "初志貴徹",
+    "Text": "True to the Original Goal",
+    "Enabled": true
+  },
+  "510168": {
+    "OriginalText": "神出鬼没",
+    "Text": "Elusive",
+    "Enabled": true
+  },
+  "510169": {
+    "OriginalText": "正々堂々",
+    "Text": "Fair and Square",
+    "Enabled": true
+  },
+  "510170": {
+    "OriginalText": "清廉潔白",
+    "Text": "Upright",
+    "Enabled": true
+  },
+  "510171": {
+    "OriginalText": "大頬不敵",
+    "Text": "Daredevil",
+    "Enabled": true
+  },
+  "510172": {
+    "OriginalText": "天下無双",
+    "Text": "Unequaled",
+    "Enabled": true
+  },
+  "510173": {
+    "OriginalText": "難攻不落",
+    "Text": "Impregnable",
+    "Enabled": true
+  },
+  "510174": {
+    "OriginalText": "博識多才",
+    "Text": "Eccentric Learner",
+    "Enabled": true
+  },
+  "510175": {
+    "OriginalText": "飼目秀魅",
+    "Text": "Handsome",
+    "Enabled": true
+  },
+  "510176": {
+    "OriginalText": "粉骨砕身",
+    "Text": "Working to the Bone",
+    "Enabled": true
+  },
+  "510177": {
+    "OriginalText": "勇猛果敢",
+    "Text": "Dauntless",
+    "Enabled": true
+  },
+  "510178": {
+    "OriginalText": "暴走超特急",
+    "Text": "Runaway Express",
+    "Enabled": true
+  },
+  "510179": {
+    "OriginalText": "鉄面皮デカ",
+    "Text": "Gumshoe",
+    "Enabled": true
+  },
+  "510180": {
+    "OriginalText": "黙な証人",
+    "Text": "Silent Witness",
+    "Enabled": true
+  },
+  "510181": {
+    "OriginalText": "隠れた英雄",
+    "Text": "Hidden Hero",
+    "Enabled": true
+  },
+  "510182": {
+    "OriginalText": "眠れる子（仮）",
+    "Text": "Sleepy Kid (Temp.)",
+    "Enabled": true
+  },
+  "520000": {
+    "OriginalText": "テキスト不要箇所\nこれが出たらパラメーター担当者に報告",
+    "Text": "Invalid text.\nPlease report this if it appears.",
+    "Enabled": true
+  },
+  "520001": {
+    "OriginalText": "見習いアークス",
+    "Text": "ARKS Trainee",
+    "Enabled": true
+  },
+  "520002": {
+    "OriginalText": "一般アークス",
+    "Text": "Common ARKS",
+    "Enabled": true
+  },
+  "520003": {
+    "OriginalText": "熟練アークス",
+    "Text": "Experienced ARKS",
+    "Enabled": true
+  },
+  "520004": {
+    "OriginalText": "エリートアークス",
+    "Text": "Elite ARKS",
+    "Enabled": true
+  },
+  "520005": {
+    "OriginalText": "レジェンドアークス",
+    "Text": "Legendary ARKS",
+    "Enabled": true
+  },
+  "520006": {
+    "OriginalText": "暁紅のアークス",
+    "Text": "Crimson Dawn of ARKS",
+    "Enabled": true
+  },
+  "520007": {
+    "OriginalText": "エース候補",
+    "Text": "Ace Candidate",
+    "Enabled": true
+  },
+  "520008": {
+    "OriginalText": "リーダー気質",
+    "Text": "Natural Leader",
+    "Enabled": true
+  },
+  "520009": {
+    "OriginalText": "ブリッジクルー",
+    "Text": "Bridge Crew",
+    "Enabled": true
+  },
+  "520010": {
+    "OriginalText": "サポートスタッフ",
+    "Text": "Support Staff",
+    "Enabled": true
+  },
+  "520011": {
+    "OriginalText": "好戦的",
+    "Text": "Aggressive",
+    "Enabled": true
+  },
+  "520012": {
+    "OriginalText": "平和主義",
+    "Text": "Pacifist",
+    "Enabled": true
+  },
+  "520013": {
+    "OriginalText": "影の実力者",
+    "Text": "Obscure Kingpin",
+    "Enabled": true
+  },
+  "520015": {
+    "OriginalText": "ピンチに強い",
+    "Text": "Strong During a Bind",
+    "Enabled": true
+  },
+  "520016": {
+    "OriginalText": "火事場の馬鹿力",
+    "Text": "Fight-or-flight Response",
+    "Enabled": true
+  },
+  "520017": {
+    "OriginalText": "ポーカーフェイス",
+    "Text": "Poker Face",
+    "Enabled": true
+  },
+  "520018": {
+    "OriginalText": "ド根性",
+    "Text": "Brave",
+    "Enabled": true
+  },
+  "520019": {
+    "OriginalText": "逆境に弱い",
+    "Text": "Poor in Adversity",
+    "Enabled": true
+  },
+  "520020": {
+    "OriginalText": "テンパリスト",
+    "Text": "Panic Expert",
+    "Enabled": true
+  },
+  "520021": {
+    "OriginalText": "短気",
+    "Text": "Short Tempered",
+    "Enabled": true
+  },
+  "520022": {
+    "OriginalText": "泣きβ",
+    "Text": "Crybaby",
+    "Enabled": true
+  },
+  "520023": {
+    "OriginalText": "スロースターター",
+    "Text": "Slow Starter",
+    "Enabled": true
+  },
+  "520024": {
+    "OriginalText": "ヒーロー気取り",
+    "Text": "Wannabe Hero",
+    "Enabled": true
+  },
+  "520025": {
+    "OriginalText": "常に寝不足",
+    "Text": "Sleep Deprived",
+    "Enabled": true
+  },
+  "520026": {
+    "OriginalText": "持久力に難あり",
+    "Text": "Poor Stamina",
+    "Enabled": true
+  },
+  "520027": {
+    "OriginalText": "人気者",
+    "Text": "Popular",
+    "Enabled": true
+  },
+  "520028": {
+    "OriginalText": "友情に熱い",
+    "Text": "Fiercely Loyal Friend",
+    "Enabled": true
+  },
+  "520029": {
+    "OriginalText": "ツンデレ",
+    "Text": "Tsundere",
+    "Enabled": true
+  },
+  "520030": {
+    "OriginalText": "人見知り",
+    "Text": "Shy",
+    "Enabled": true
+  },
+  "520031": {
+    "OriginalText": "ロンリーウルフ",
+    "Text": "Lone Wolf",
+    "Enabled": true
+  },
+  "520032": {
+    "OriginalText": "努力家",
+    "Text": "Hard Worker",
+    "Enabled": true
+  },
+  "520033": {
+    "OriginalText": "頑張り屋",
+    "Text": "Persistent",
+    "Enabled": true
+  },
+  "520035": {
+    "OriginalText": "目立ちたがり",
+    "Text": "Show-off",
+    "Enabled": true
+  },
+  "520036": {
+    "OriginalText": "影が薄い",
+    "Text": "Overshadowed",
+    "Enabled": true
+  },
+  "520037": {
+    "OriginalText": "自分勝手",
+    "Text": "Egocentric",
+    "Enabled": true
+  },
+  "520038": {
+    "OriginalText": "団体行動が苦手",
+    "Text": "Poor During Group Activities",
+    "Enabled": true
+  },
+  "520041": {
+    "OriginalText": "ダーカー嫌い",
+    "Text": "Darker Exterminator",
+    "Enabled": true
+  },
+  "520042": {
+    "OriginalText": "動洋博土",
+    "Text": "Animal Scholar",
+    "Enabled": true
+  },
+  "520045": {
+    "OriginalText": "兵器マニア",
+    "Text": "Weapon Maniac",
+    "Enabled": true
+  },
+  "520046": {
+    "OriginalText": "男好き",
+    "Text": "Prefers Men",
+    "Enabled": true
+  },
+  "520047": {
+    "OriginalText": "女好き",
+    "Text": "Prefers Women",
+    "Enabled": true
+  },
+  "520048": {
+    "OriginalText": "ヒューマン好き",
+    "Text": "Prefers Humans",
+    "Enabled": true
+  },
+  "520049": {
+    "OriginalText": "ヒューマン苦手",
+    "Text": "Dislikes Humans",
+    "Enabled": true
+  },
+  "520050": {
+    "OriginalText": "ニューマン好き",
+    "Text": "Prefers Newmans",
+    "Enabled": true
+  },
+  "520051": {
+    "OriginalText": "ニューマン苦手",
+    "Text": "Dislikes Newmans",
+    "Enabled": true
+  },
+  "520052": {
+    "OriginalText": "キャスト好き",
+    "Text": "Prefers Casts",
+    "Enabled": true
+  },
+  "520053": {
+    "OriginalText": "キャスト苦手",
+    "Text": "Dislikes Casts",
+    "Enabled": true
+  },
+  "520054": {
+    "OriginalText": "ハンター好き",
+    "Text": "Prefers Hunters",
+    "Enabled": true
+  },
+  "520055": {
+    "OriginalText": "フォース好き",
+    "Text": "Prefers Forces",
+    "Enabled": true
+  },
+  "520056": {
+    "OriginalText": "レンジャー好き",
+    "Text": "Prefers Rangers",
+    "Enabled": true
+  },
+  "520057": {
+    "OriginalText": "バスター好き",
+    "Text": "Prefers Busters",
+    "Enabled": true
+  },
+  "520061": {
+    "OriginalText": "熱血倣",
+    "Text": "Hot-blooded",
+    "Enabled": true
+  },
+  "520062": {
+    "OriginalText": "いくじなし",
+    "Text": "Cowardly",
+    "Enabled": true
+  },
+  "520063": {
+    "OriginalText": "氷静",
+    "Text": "Calm",
+    "Enabled": true
+  },
+  "520064": {
+    "OriginalText": "優柔不断",
+    "Text": "Indecisive",
+    "Enabled": true
+  },
+  "520065": {
+    "OriginalText": "話し上手",
+    "Text": "Smooth Talker",
+    "Enabled": true
+  },
+  "520066": {
+    "OriginalText": "口下手",
+    "Text": "Tongue-tied",
+    "Enabled": true
+  },
+  "520067": {
+    "OriginalText": "打たれ強い",
+    "Text": "Can Take a Hit",
+    "Enabled": true
+  },
+  "520068": {
+    "OriginalText": "ケガが多い",
+    "Text": "Easily Hurt",
+    "Enabled": true
+  },
+  "520069": {
+    "OriginalText": "反射神経抜群",
+    "Text": "Outstanding Reflexes",
+    "Enabled": true
+  },
+  "520070": {
+    "OriginalText": "リズム感がない",
+    "Text": "No Sense of Rhythm",
+    "Enabled": true
+  },
+  "520071": {
+    "OriginalText": "不屈の精神",
+    "Text": "Fortitude",
+    "Enabled": true
+  },
+  "520072": {
+    "OriginalText": "落ち込みやすい",
+    "Text": "Easily Discouraged",
+    "Enabled": true
+  },
+  "520073": {
+    "OriginalText": "打撃自慢",
+    "Text": "Striking Pride",
+    "Enabled": true
+  },
+  "520074": {
+    "OriginalText": "射撃王",
+    "Text": "Shooting King",
+    "Enabled": true
+  },
+  "520075": {
+    "OriginalText": "法撃マスター",
+    "Text": "Tech Master",
+    "Enabled": true
+  },
+  "520081": {
+    "OriginalText": "戦闘タイプ:攻撃",
+    "Text": "Role: Offense",
+    "Enabled": true
+  },
+  "520082": {
+    "OriginalText": "戦闘タイプ:支援",
+    "Text": "Role: Support",
+    "Enabled": true
+  },
+  "520083": {
+    "OriginalText": "戦闘タイプ:攻撃+回復",
+    "Text": "Role: Offense+Recovery",
+    "Enabled": true
+  },
+  "520084": {
+    "OriginalText": "戦闘タイプ:支援+回復",
+    "Text": "Role: Support+Recovery",
+    "Enabled": true
+  },
+  "520085": {
+    "OriginalText": "炎属性",
+    "Text": "Fire Attribute",
+    "Enabled": true
+  },
+  "520086": {
+    "OriginalText": "劇属性",
+    "Text": "Ice Attribute",
+    "Enabled": true
+  },
+  "520087": {
+    "OriginalText": "雷属性",
+    "Text": "Lightning Attribute",
+    "Enabled": true
+  },
+  "520088": {
+    "OriginalText": "風属性",
+    "Text": "Wind Attribute",
+    "Enabled": true
+  },
+  "520089": {
+    "OriginalText": "光属性",
+    "Text": "Light Attribute",
+    "Enabled": true
+  },
+  "520090": {
+    "OriginalText": "闇属性",
+    "Text": "Dark Attribute",
+    "Enabled": true
+  },
+  "520091": {
+    "OriginalText": "仲間思い",
+    "Text": "Sentimental Person",
+    "Enabled": true
+  },
+  "520092": {
+    "OriginalText": "不倒",
+    "Text": "Unyielding",
+    "Enabled": true
+  },
+  "520093": {
+    "OriginalText": "天才肌",
+    "Text": "Prodigy",
+    "Enabled": true
+  },
+  "520094": {
+    "OriginalText": "探究心",
+    "Text": "Inquiring Mind",
+    "Enabled": true
+  },
+  "520095": {
+    "OriginalText": "堅洋",
+    "Text": "Strait-laced Person",
+    "Enabled": true
+  },
+  "520096": {
+    "OriginalText": "やんちゃ坊主",
+    "Text": "Mischievous Kid",
+    "Enabled": true
+  },
+  "520097": {
+    "OriginalText": "戦闘巧者",
+    "Text": "Skilled Fighter",
+    "Enabled": true
+  },
+  "520098": {
+    "OriginalText": "職人の手捌き",
+    "Text": "Craftsman Hands",
+    "Enabled": true
+  },
+  "520099": {
+    "OriginalText": "ロマンチスト",
+    "Text": "Romanticist",
+    "Enabled": true
+  },
+  "520100": {
+    "OriginalText": "ファントムアークス",
+    "Text": "Phantom ARKS",
+    "Enabled": true
+  },
+  "520101": {
+    "OriginalText": "アークスオブアークス",
+    "Text": "ARKS of ARKS",
+    "Enabled": true
+  },
+  "520102": {
+    "OriginalText": "医学知識",
+    "Text": "Medical Knowledge",
+    "Enabled": true
+  },
+  "520103": {
+    "OriginalText": "Ｓ属性",
+    "Text": "S Element",
+    "Enabled": true
+  },
+  "520104": {
+    "OriginalText": "箱入り娘",
+    "Text": "Sheltered Girl",
+    "Enabled": true
+  },
+  "520105": {
+    "OriginalText": "デカチョウ",
+    "Text": "Big Boss",
+    "Enabled": true
+  },
+  "520106": {
+    "OriginalText": "コスト削滅班長",
+    "Text": "Cost-Cutting Team Lead",
+    "Enabled": true
+  },
+  "520107": {
+    "OriginalText": "コスト削滅係長",
+    "Text": "Cost-Cutting Section Chief",
+    "Enabled": true
+  },
+  "520108": {
+    "OriginalText": "コスト削滅部長",
+    "Text": "Cost-Cutting Manager",
+    "Enabled": true
+  },
+  "520109": {
+    "OriginalText": "コスト削滅社長",
+    "Text": "Cost-Cutting President",
+    "Enabled": true
+  },
+  "520110": {
+    "OriginalText": "コスト削滅大統領",
+    "Text": "Cost-Cutting Supreme Leader",
+    "Enabled": true
+  },
+  "520116": {
+    "OriginalText": "節約レシピ好き",
+    "Text": "Budget Recipe Fan",
+    "Enabled": true
+  },
+  "520117": {
+    "OriginalText": "節約レシピマニア",
+    "Text": "Budget Recipe Maniac",
+    "Enabled": true
+  },
+  "520118": {
+    "OriginalText": "節約レシピマイスター",
+    "Text": "Budget Recipe Master",
+    "Enabled": true
+  },
+  "520125": {
+    "OriginalText": "見習い鍛冶職人",
+    "Text": "Apprentice Blacksmith",
+    "Enabled": true
+  },
+  "520126": {
+    "OriginalText": "駆け出し鍛冶職人",
+    "Text": "Novice Blacksmith",
+    "Enabled": true
+  },
+  "520127": {
+    "OriginalText": "いっぱしの鍛冶職人",
+    "Text": "Full-Fledged Blacksmith",
+    "Enabled": true
+  },
+  "520128": {
+    "OriginalText": "噂の鍛冶職人",
+    "Text": "Renowned Blacksmith",
+    "Enabled": true
+  },
+  "520129": {
+    "OriginalText": "匠の鍛冶職人",
+    "Text": "Master Blacksmith",
+    "Enabled": true
+  },
+  "520130": {
+    "OriginalText": "龍説の鍛冶職人",
+    "Text": "Legendary Blacksmith",
+    "Enabled": true
+  },
+  "520135": {
+    "OriginalText": "丘の防具職人",
+    "Text": "Hill Armor Smith",
+    "Enabled": true
+  },
+  "520136": {
+    "OriginalText": "鉄の防具職人",
+    "Text": "Iron Armor Smith",
+    "Enabled": true
+  },
+  "520137": {
+    "OriginalText": "銅の防具職人",
+    "Text": "Copper Armor Smith",
+    "Enabled": true
+  },
+  "520138": {
+    "OriginalText": "銀の防具職人",
+    "Text": "Silver Armor Smith",
+    "Enabled": true
+  },
+  "520139": {
+    "OriginalText": "金の防具職人",
+    "Text": "Gold Armor Smith",
+    "Enabled": true
+  },
+  "520140": {
+    "OriginalText": "ダイヤモンドの防具職人",
+    "Text": "Armor Craftsman of Diamond",
+    "Enabled": true
+  },
+  "520147": {
+    "OriginalText": "肢人見習い",
+    "Text": "Rookie Merchant",
+    "Enabled": true
+  },
+  "520148": {
+    "OriginalText": "肢売上手",
+    "Text": "Skilled Merchant",
+    "Enabled": true
+  },
+  "520149": {
+    "OriginalText": "注目株の肢人",
+    "Text": "Rising Merchant",
+    "Enabled": true
+  },
+  "520150": {
+    "OriginalText": "肢売の神様",
+    "Text": "God of Commerce",
+    "Enabled": true
+  },
+  "520155": {
+    "OriginalText": "仮貸い担当",
+    "Text": "Temporary Tailor",
+    "Enabled": true
+  },
+  "520156": {
+    "OriginalText": "裁貸上手",
+    "Text": "Skilled Tailor",
+    "Enabled": true
+  },
+  "520157": {
+    "OriginalText": "ミシンの使い手",
+    "Text": "Sewing Machine Expert",
+    "Enabled": true
+  },
+  "520158": {
+    "OriginalText": "ひとかどのデザイナー",
+    "Text": "Full-fledged Designer",
+    "Enabled": true
+  },
+  "520159": {
+    "OriginalText": "期待の新星デザイナー",
+    "Text": "Promising New Designer",
+    "Enabled": true
+  },
+  "520160": {
+    "OriginalText": "トップデザイナー",
+    "Text": "Top Designer",
+    "Enabled": true
+  },
+  "520161": {
+    "OriginalText": "おしゃれ泥棒",
+    "Text": "Fashion Thief",
+    "Enabled": true
+  },
+  "520162": {
+    "OriginalText": "おしゃれ大泥棒",
+    "Text": "Great Fashion Thief",
+    "Enabled": true
+  },
+  "520163": {
+    "OriginalText": "おしゃれ怪盗",
+    "Text": "Phantom Fashion Thief",
+    "Enabled": true
+  },
+  "520164": {
+    "OriginalText": "グラン予報土",
+    "Text": "Gran Forecaster",
+    "Enabled": true
+  },
+  "520165": {
+    "OriginalText": "上級グラン予報土",
+    "Text": "Senior Gran Forecaster",
+    "Enabled": true
+  },
+  "520167": {
+    "OriginalText": "ダウジンガー",
+    "Text": "Dowser",
+    "Enabled": true
+  },
+  "520168": {
+    "OriginalText": "ラッキライザー",
+    "Text": "Lucky Rise",
+    "Enabled": true
+  },
+  "520169": {
+    "OriginalText": "野生の勘",
+    "Text": "Wild Instinct",
+    "Enabled": true
+  },
+  "520170": {
+    "OriginalText": "BURST：経験値UP",
+    "Text": "BURST: EXP UP",
+    "Enabled": true
+  },
+  "520171": {
+    "OriginalText": "BURST：アイテム",
+    "Text": "BURST: Item",
+    "Enabled": true
+  },
+  "520172": {
+    "OriginalText": "BURST：レアエネミー",
+    "Text": "BURST: Rare Enemy",
+    "Enabled": true
+  },
+  "520173": {
+    "OriginalText": "BURST：レアドロップ",
+    "Text": "BURST: Rare Drop",
+    "Enabled": true
+  },
+  "520176": {
+    "OriginalText": "BURST：ワンモア",
+    "Text": "BURST: One More",
+    "Enabled": true
+  },
+  "520177": {
+    "OriginalText": "BURST：ガッツ",
+    "Text": "BURST: Guts",
+    "Enabled": true
+  },
+  "520178": {
+    "OriginalText": "BURST：ダメージカット",
+    "Text": "BURST: Damage Cut",
+    "Enabled": true
+  },
+  "520179": {
+    "OriginalText": "BURST：コンバージョン",
+    "Text": "BURST: Conversion",
+    "Enabled": true
+  },
+  "520180": {
+    "OriginalText": "BURST：クリティカル",
+    "Text": "BURST: Critical",
+    "Enabled": true
+  },
+  "520181": {
+    "OriginalText": "BURST：モータルブロウ",
+    "Text": "BURST: Mortal Blow",
+    "Enabled": true
+  },
+  "520182": {
+    "OriginalText": "博愛",
+    "Text": "Universal Love",
+    "Enabled": true
+  },
+  "520183": {
+    "OriginalText": "注意深い",
+    "Text": "Careful",
+    "Enabled": true
+  },
+  "520184": {
+    "OriginalText": "現実的",
+    "Text": "Practical",
+    "Enabled": true
+  },
+  "520185": {
+    "OriginalText": "死神",
+    "Text": "Grim Reaper",
+    "Enabled": true
+  },
+  "520186": {
+    "OriginalText": "コア工作土",
+    "Text": "Core Worker",
+    "Enabled": true
+  },
+  "520187": {
+    "OriginalText": "コア造土",
+    "Text": "Core Builder",
+    "Enabled": true
+  },
+  "520188": {
+    "OriginalText": "コア精錬土",
+    "Text": "Core Smelter",
+    "Enabled": true
+  },
+  "520189": {
+    "OriginalText": "武器進化の名工",
+    "Text": "Weapon Evolution Master",
+    "Enabled": true
+  },
+  "520190": {
+    "OriginalText": "精錬所チーフ",
+    "Text": "Refinery Chief",
+    "Enabled": true
+  },
+  "520201": {
+    "OriginalText": "攻撃力アップ+1",
+    "Text": "ATK Up +1",
+    "Enabled": true
+  },
+  "520202": {
+    "OriginalText": "攻撃力アップ+2",
+    "Text": "ATK Up +2",
+    "Enabled": true
+  },
+  "520203": {
+    "OriginalText": "攻撃力アップ+3",
+    "Text": "ATK Up +3",
+    "Enabled": true
+  },
+  "520204": {
+    "OriginalText": "攻撃力アップ+4",
+    "Text": "ATK Up +4",
+    "Enabled": true
+  },
+  "520205": {
+    "OriginalText": "攻撃力アップ+5",
+    "Text": "ATK Up +5",
+    "Enabled": true
+  },
+  "520206": {
+    "OriginalText": "防御力アップ+1",
+    "Text": "DEF Up +1",
+    "Enabled": true
+  },
+  "520207": {
+    "OriginalText": "防御力アップ+2",
+    "Text": "DEF Up +2",
+    "Enabled": true
+  },
+  "520208": {
+    "OriginalText": "防御力アップ+3",
+    "Text": "DEF Up +3",
+    "Enabled": true
+  },
+  "520209": {
+    "OriginalText": "防御力アップ+4",
+    "Text": "DEF Up +4",
+    "Enabled": true
+  },
+  "520210": {
+    "OriginalText": "防御力アップ+5",
+    "Text": "DEF Up +5",
+    "Enabled": true
+  },
+  "520211": {
+    "OriginalText": "アイテム効果アップ+1",
+    "Text": "Item Effect Up +1",
+    "Enabled": true
+  },
+  "520212": {
+    "OriginalText": "アイテム効果アップ+2",
+    "Text": "Item Effect Up +2",
+    "Enabled": true
+  },
+  "520213": {
+    "OriginalText": "アイテム効果アップ+3",
+    "Text": "Item Effect Up +3",
+    "Enabled": true
+  },
+  "520214": {
+    "OriginalText": "アイテム効果アップ+4",
+    "Text": "Item Effect Up +4",
+    "Enabled": true
+  },
+  "520215": {
+    "OriginalText": "アイテム効果アップ+5",
+    "Text": "Item Effect Up +5",
+    "Enabled": true
+  },
+  "520216": {
+    "OriginalText": "Gブースターランク1適応地路",
+    "Text": "G-Booster Rank 1 Compatible Area",
+    "Enabled": true
+  },
+  "520217": {
+    "OriginalText": "Gブースターランク2適応地路",
+    "Text": "G-Booster Rank 2 Compatible Area",
+    "Enabled": true
+  },
+  "520218": {
+    "OriginalText": "Gブースターランク3適応地路",
+    "Text": "G-Booster Rank 3 Compatible Area",
+    "Enabled": true
+  },
+  "520219": {
+    "OriginalText": "Gブースターランク4適応地路",
+    "Text": "G-Booster Rank 4 Compatible Area",
+    "Enabled": true
+  },
+  "520220": {
+    "OriginalText": "Gブースターランク5適応地路",
+    "Text": "G-Booster Rank 5 Compatible Area",
+    "Enabled": true
+  },
+  "520221": {
+    "OriginalText": "Gブースター支援効果+0",
+    "Text": "G-Booster Support Effect +0",
+    "Enabled": true
+  },
+  "520222": {
+    "OriginalText": "Gブースター支援効果+1",
+    "Text": "G-Booster Support Effect +1",
+    "Enabled": true
+  },
+  "520223": {
+    "OriginalText": "Gブースター支援効果+2",
+    "Text": "G-Booster Support Effect +2",
+    "Enabled": true
+  },
+  "520224": {
+    "OriginalText": "Gブースター支援効果+3",
+    "Text": "G-Booster Support Effect +3",
+    "Enabled": true
+  },
+  "520225": {
+    "OriginalText": "Gブースター支援効果+4",
+    "Text": "G-Booster Support Effect +4",
+    "Enabled": true
+  },
+  "520226": {
+    "OriginalText": "Gブースター支援効果+5",
+    "Text": "G-Booster Support Effect +5",
+    "Enabled": true
+  },
+  "520227": {
+    "OriginalText": "Gブースター支援効果+6",
+    "Text": "G-Booster Support Effect +6",
+    "Enabled": true
+  },
+  "520228": {
+    "OriginalText": "Gブースター支援効果+7",
+    "Text": "G-Booster Support Effect +7",
+    "Enabled": true
+  },
+  "520229": {
+    "OriginalText": "Gブースター支援効果+8",
+    "Text": "G-Booster Support Effect +8",
+    "Enabled": true
+  },
+  "520230": {
+    "OriginalText": "Gブースター支援効果+9",
+    "Text": "G-Booster Support Effect +9",
+    "Enabled": true
+  },
+  "520231": {
+    "OriginalText": "Gブースター支援効果+10",
+    "Text": "G-Booster Support Effect +10",
+    "Enabled": true
+  },
+  "520232": {
+    "OriginalText": "I探索伝置ランク1適応地路",
+    "Text": "I-Search Device Rank 1 Compatible Area",
+    "Enabled": true
+  },
+  "520233": {
+    "OriginalText": "I探索伝置ランク2適応地路",
+    "Text": "I-Search Device Rank 2 Compatible Area",
+    "Enabled": true
+  },
+  "520234": {
+    "OriginalText": "I探索伝置ランク3適応地路",
+    "Text": "I-Search Device Rank 3 Compatible Area",
+    "Enabled": true
+  },
+  "520235": {
+    "OriginalText": "I探索伝置ランク4適応地路",
+    "Text": "I-Search Device Rank 4 Compatible Area",
+    "Enabled": true
+  },
+  "520236": {
+    "OriginalText": "I探索伝置ランク5適応地路",
+    "Text": "I-Search Device Rank 5 Compatible Area",
+    "Enabled": true
+  },
+  "520237": {
+    "OriginalText": "アイテムドロップUP+0",
+    "Text": "Item Drop Up +0",
+    "Enabled": true
+  },
+  "520238": {
+    "OriginalText": "アイテムドロップUP+1",
+    "Text": "Item Drop Up +1",
+    "Enabled": true
+  },
+  "520239": {
+    "OriginalText": "アイテムドロップUP+2",
+    "Text": "Item Drop Up +2",
+    "Enabled": true
+  },
+  "520240": {
+    "OriginalText": "アイテムドロップUP+3",
+    "Text": "Item Drop Up +3",
+    "Enabled": true
+  },
+  "520241": {
+    "OriginalText": "アイテムドロップUP+4",
+    "Text": "Item Drop Up +4",
+    "Enabled": true
+  },
+  "520242": {
+    "OriginalText": "アイテムドロップUP+5",
+    "Text": "Item Drop Up +5",
+    "Enabled": true
+  },
+  "520243": {
+    "OriginalText": "レアアイテムドロップUP+0",
+    "Text": "Rare Item Drop Up +0",
+    "Enabled": true
+  },
+  "520244": {
+    "OriginalText": "レアアイテムドロップUP+1",
+    "Text": "Rare Item Drop Up +1",
+    "Enabled": true
+  },
+  "520245": {
+    "OriginalText": "レアアイテムドロップUP+2",
+    "Text": "Rare Item Drop Up +2",
+    "Enabled": true
+  },
+  "520246": {
+    "OriginalText": "レアアイテムドロップUP+3",
+    "Text": "Rare Item Drop Up +3",
+    "Enabled": true
+  },
+  "520247": {
+    "OriginalText": "レアアイテムドロップUP+4",
+    "Text": "Rare Item Drop Up +4",
+    "Enabled": true
+  },
+  "520248": {
+    "OriginalText": "レアアイテムドロップUP+5",
+    "Text": "Rare Item Drop Up +5",
+    "Enabled": true
+  },
+  "520249": {
+    "OriginalText": "Eレーダーランク1適応地路",
+    "Text": "E-Radar Rank 1 Compatible Area",
+    "Enabled": true
+  },
+  "520250": {
+    "OriginalText": "Eレーダーランク2適応地路",
+    "Text": "E-Radar Rank 2 Compatible Area",
+    "Enabled": true
+  },
+  "520251": {
+    "OriginalText": "Eレーダーランク3適応地路",
+    "Text": "E-Radar Rank 3 Compatible Area",
+    "Enabled": true
+  },
+  "520252": {
+    "OriginalText": "Eレーダーランク4適応地路",
+    "Text": "E-Radar Rank 4 Compatible Area",
+    "Enabled": true
+  },
+  "520253": {
+    "OriginalText": "Eレーダーランク5適応地路",
+    "Text": "E-Radar Rank 5 Compatible Area",
+    "Enabled": true
+  },
+  "520254": {
+    "OriginalText": "Eレーダー支援効果+0",
+    "Text": "E-Radar Support Effect +0",
+    "Enabled": true
+  },
+  "520255": {
+    "OriginalText": "Eレーダー支援効果+1",
+    "Text": "E-Radar Support Effect +1",
+    "Enabled": true
+  },
+  "520256": {
+    "OriginalText": "Eレーダー支援効果+2",
+    "Text": "E-Radar Support Effect +2",
+    "Enabled": true
+  },
+  "520257": {
+    "OriginalText": "Eレーダー支援効果+3",
+    "Text": "E-Radar Support Effect +3",
+    "Enabled": true
+  },
+  "520258": {
+    "OriginalText": "Eレーダー支援効果+4",
+    "Text": "E-Radar Support Effect +4",
+    "Enabled": true
+  },
+  "520259": {
+    "OriginalText": "Eレーダー支援効果+5",
+    "Text": "E-Radar Support Effect +5",
+    "Enabled": true
+  },
+  "520260": {
+    "OriginalText": "B観測伝置支援効果+0",
+    "Text": "B-Observation Device Support Effect +0",
+    "Enabled": true
+  },
+  "520261": {
+    "OriginalText": "",
+    "Text": "",
+    "Enabled": false
+  },
+  "520301": {
+    "OriginalText": "衝撃の鍛冶職人",
+    "Text": "Shock Blacksmith",
+    "Enabled": true
+  },
+  "520302": {
+    "OriginalText": "稀代の鍛冶職人",
+    "Text": "Once-in-a-Generation Blacksmith",
+    "Enabled": true
+  },
+  "520303": {
+    "OriginalText": "奇跡の鍛冶職人",
+    "Text": "Miracle Blacksmith",
+    "Enabled": true
+  },
+  "520304": {
+    "OriginalText": "終末の鍛冶職人",
+    "Text": "End-Times Blacksmith",
+    "Enabled": true
+  },
+  "520305": {
+    "OriginalText": "地獄の鍛冶職人",
+    "Text": "Hell Blacksmith",
+    "Enabled": true
+  },
+  "520311": {
+    "OriginalText": "プラチナの防具職人",
+    "Text": "Platinum Armor Smith",
+    "Enabled": true
+  },
+  "520312": {
+    "OriginalText": "世界の防具職人",
+    "Text": "World-Class Armor Smith",
+    "Enabled": true
+  },
+  "520313": {
+    "OriginalText": "太陽の防具職人",
+    "Text": "Sun Armor Smith",
+    "Enabled": true
+  },
+  "520314": {
+    "OriginalText": "銀河の防具職人",
+    "Text": "Galaxy Armor Smith",
+    "Enabled": true
+  },
+  "520315": {
+    "OriginalText": "宇宙の防具職人",
+    "Text": "Cosmic Armor Smith",
+    "Enabled": true
+  },
+  "530000": {
+    "OriginalText": "お役にたてるように頑張りますね。",
+    "Text": "I'll do my best to be useful.",
+    "Enabled": true
+  },
+  "530001": {
+    "OriginalText": "[ruby]相棒[/ruby]の回復役はあたしなんだから\nいつでも呼んでよね！",
+    "Text": "I'm [ruby]Partner[/ruby]'s healer, so call me anytime!",
+    "Enabled": true
+  },
+  "530002": {
+    "OriginalText": "へへっ、どんな任務でもオレに\n任せろってんだ！",
+    "Text": "Hah, I'll help in any mission,\njust leave it to me!",
+    "Enabled": true
+  },
+  "530003": {
+    "OriginalText": "わたしの力がお役に立てるのでしたら、\n精一杯頑張ります。",
+    "Text": "If my strength can help, I'll do my very best.",
+    "Enabled": true
+  },
+  "530005": {
+    "OriginalText": "おっしゃーオレも戦場に出るぜ！！\nお前連れてけよー！",
+    "Text": "All right! I'm heading onto the battlefield too! Take me with you!",
+    "Enabled": true
+  },
+  "530006": {
+    "OriginalText": "私の力が必要ですか？\n君の頼みならば断りませんよ。",
+    "Text": "Do you need my strength? If you ask, I won't refuse.",
+    "Enabled": true
+  },
+  "530009": {
+    "OriginalText": "仕事か？\n別に同行するのは構わない。",
+    "Text": "A job? I don't mind coming along.",
+    "Enabled": true
+  },
+  "530010": {
+    "OriginalText": "てきぱき働きなさい。\n時間には限りがあるのよ。",
+    "Text": "Work efficiently. Time is limited.",
+    "Enabled": true
+  },
+  "530011": {
+    "OriginalText": "皆さん、このような環境です。\n怪我、病気に気を付けてくださいね。",
+    "Text": "Everyone, these are harsh conditions. Please watch out for injuries and illness.",
+    "Enabled": true
+  },
+  "530012": {
+    "OriginalText": "アークスに年齢は関係ねぇだろ。\nオレだって戦えるところを見せてやるよ！",
+    "Text": "Age doesn't matter to ARKS. I'll show you I can still fight!",
+    "Enabled": true
+  },
+  "530013": {
+    "OriginalText": "俺の出番ってヤツか？\nまっ、いつでも呼んでくれや。",
+    "Text": "My turn, huh? Call me anytime.",
+    "Enabled": true
+  },
+  "530014": {
+    "OriginalText": "こう見えて意外とやるのですよ、[ruby わたくし]私[/ruby]は。\n一度ご賞味あれ！",
+    "Text": "I may not look it, but [ruby わたくし]I[/ruby] am quite capable. Give me a try!",
+    "Enabled": true
+  },
+  "530015": {
+    "OriginalText": "お役に立てることがあるならば、\nいつでも声をかけてくださいね。",
+    "Text": "If there's anything I can do, call on me anytime.",
+    "Enabled": true
+  },
+  "530018": {
+    "OriginalText": "泣き言を言っても始まらない。\nオレ達は戦い抜く。ただそれだけだ。",
+    "Text": "Complaining won't help. We fight through to the end. That's all.",
+    "Enabled": true
+  },
+  "530019": {
+    "OriginalText": "起こしていただけて光栄です！\nお役に立てるよう努力します！",
+    "Text": "It's an honor to be awakened! I'll work hard to be useful!",
+    "Enabled": true
+  },
+  "530020": {
+    "OriginalText": "さすがにこんな特異な環境は体験したことないな。\nまっ、やれるだけやってみるしかないね。",
+    "Text": "I've never experienced an environment this unusual. We'll just have to do what we can.",
+    "Enabled": true
+  },
+  "530021": {
+    "OriginalText": "どんな状況でもアークスなら\nやることは一つってもんだろ！",
+    "Text": "No matter the situation, an ARKS member has one job to do!",
+    "Enabled": true
+  },
+  "530022": {
+    "OriginalText": "さすがにこの状況は\nなかなか驚いちゃうね。",
+    "Text": "Even I'm pretty shocked by this situation.",
+    "Enabled": true
+  },
+  "530023": {
+    "OriginalText": "ここならば、新しいモンスターの\n研究がはかどりそうだわ！",
+    "Text": "This place should be perfect for researching new monsters!",
+    "Enabled": true
+  },
+  "530024": {
+    "OriginalText": "僕にしか出来ないことも、きっとあると思います。",
+    "Text": "I'm sure there are things only I can do.",
+    "Enabled": true
+  },
+  "530025": {
+    "OriginalText": "皆さんのお役に立てるように\n誠心誠意頑張ります！",
+    "Text": "I'll sincerely do my best to help everyone!",
+    "Enabled": true
+  },
+  "530026": {
+    "OriginalText": "ボクでお役に立てるか分かりませんが\n精いっぱい頑張ります！",
+    "Text": "I don't know how useful I can be, but I'll do my best!",
+    "Enabled": true
+  },
+  "530027": {
+    "OriginalText": "後方支援が必要ならば声をかけい！",
+    "Text": "Call me if you need rear support!",
+    "Enabled": true
+  },
+  "530028": {
+    "OriginalText": "よっしゃ、盛り上げてやるぜ！",
+    "Text": "All right, I'll liven things up!",
+    "Enabled": true
+  },
+  "530029": {
+    "OriginalText": "パルチザンじゃ負けないからな！\nいつでも見せてやるぜ！",
+    "Text": "No one beats me with a Partisan! I'll show you anytime!",
+    "Enabled": true
+  },
+  "530030": {
+    "OriginalText": "外はエネミーがあふれている。\nオレが殲滅して来てやろう。",
+    "Text": "Enemies are everywhere outside. I'll go wipe them out.",
+    "Enabled": true
+  },
+  "530031": {
+    "OriginalText": "ここならボクの力を試せそうだね。",
+    "Text": "This looks like a good place to test my strength.",
+    "Enabled": true
+  },
+  "530032": {
+    "OriginalText": "共に力を合わせましょう！",
+    "Text": "Let's combine our strength!",
+    "Enabled": true
+  },
+  "530033": {
+    "OriginalText": "私の力を欲しますか？",
+    "Text": "Do you desire my power?",
+    "Enabled": true
+  },
+  "530034": {
+    "OriginalText": "ボクを選ぶとはお目が高いですね。",
+    "Text": "Choosing me shows you have good taste.",
+    "Enabled": true
+  },
+  "530035": {
+    "OriginalText": "頼られたら、断れねえのが人情ってもんだよな。",
+    "Text": "If someone relies on me, I just can't say no.",
+    "Enabled": true
+  },
+  "530036": {
+    "OriginalText": "泣き言を言っても始まらない。\nオレ達は戦い抜く。ただそれだけだ。",
+    "Text": "Complaining won't help. We fight through to the end. That's all.",
+    "Enabled": true
+  },
+  "530037": {
+    "OriginalText": "ボクのこと、頼ってくれるんですか？\n嬉しいです！",
+    "Text": "You're going to rely on me? I'm happy!",
+    "Enabled": true
+  },
+  "530038": {
+    "OriginalText": "オレは戦いでも拠点でも役に立つぜ！",
+    "Text": "I can help both in battle and at the base!",
+    "Enabled": true
+  },
+  "530039": {
+    "OriginalText": "うーん、やっぱり寝起きは肩がこっていけねえな。",
+    "Text": "Man, waking up always leaves my shoulders stiff.",
+    "Enabled": true
+  },
+  "530040": {
+    "OriginalText": "ここなら、未知のエネミーちゃんに\n出会えそうね。",
+    "Text": "I bet I'll meet some unknown little enemies here.",
+    "Enabled": true
+  },
+  "530041": {
+    "OriginalText": "あの……、こんな僕でもお役に立てるでしょうか？",
+    "Text": "Um... can someone like me really be useful?",
+    "Enabled": true
+  },
+  "530042": {
+    "OriginalText": "戦闘に出るよりは\n書類仕事の方が得意です。",
+    "Text": "I'm better at paperwork than fighting in the field.",
+    "Enabled": true
+  },
+  "530043": {
+    "OriginalText": "任されたことはきっちりこなします。",
+    "Text": "I'll finish whatever job I'm given properly.",
+    "Enabled": true
+  },
+  "530044": {
+    "OriginalText": "私に戦わせる前にまずはあなたの\n実力を見せて欲しいところですね。",
+    "Text": "Before you make me fight, I'd like to see what you can do first.",
+    "Enabled": true
+  },
+  "530045": {
+    "OriginalText": "武器の強化なら\nオレに任せてくれよ！",
+    "Text": "Leave weapon enhancement to me!",
+    "Enabled": true
+  },
+  "530046": {
+    "OriginalText": "まぁ、そろそろ真面目にやるとするか。",
+    "Text": "Well, I guess it's time I got serious.",
+    "Enabled": true
+  },
+  "530047": {
+    "OriginalText": "万全な準備があれば、\n何も恐れることはない。",
+    "Text": "With proper preparation, there's nothing to fear.",
+    "Enabled": true
+  },
+  "530048": {
+    "OriginalText": "不安は尽きませんが、\nボクなりに頑張ります。",
+    "Text": "There are plenty of worries, but I'll do my best in my own way.",
+    "Enabled": true
+  },
+  "530049": {
+    "OriginalText": "オレの実力をご覧あれってな。",
+    "Text": "Allow me to show you what I can do.",
+    "Enabled": true
+  },
+  "530050": {
+    "OriginalText": "この戦場なら、オレを本気にさせてくれそうや。",
+    "Text": "This battlefield looks tough enough to make me get serious.",
+    "Enabled": true
+  },
+  "530051": {
+    "OriginalText": "やさしいところが取り柄だって、\n母によく言われます。",
+    "Text": "My mother often says kindness is my best quality.",
+    "Enabled": true
+  },
+  "530052": {
+    "OriginalText": "戦いがオレを待っている……。",
+    "Text": "Battle is waiting for me...",
+    "Enabled": true
+  },
+  "530053": {
+    "OriginalText": "さっさと戦場に向かうぜ！",
+    "Text": "Let's get to the battlefield already!",
+    "Enabled": true
+  },
+  "530054": {
+    "OriginalText": "戦闘は少し不得手でして……、\n書類仕事の方がお役に立てるかと思います。",
+    "Text": "I'm not very good at combat. I think I'd be more useful doing paperwork.",
+    "Enabled": true
+  },
+  "530055": {
+    "OriginalText": "面白そうな戦場だね。",
+    "Text": "This battlefield looks interesting.",
+    "Enabled": true
+  },
+  "530056": {
+    "OriginalText": "おしゃああああ！\nやるぜーーー！",
+    "Text": "All riiight! Let's do this!!",
+    "Enabled": true
+  },
+  "530057": {
+    "OriginalText": "ふふ、僕に頼ってもらって\nかまいませんよ。",
+    "Text": "Heh, you can rely on me.",
+    "Enabled": true
+  },
+  "530058": {
+    "OriginalText": "余がいれば、万事解決じゃー！",
+    "Text": "With me here, everything shall be solved!",
+    "Enabled": true
+  },
+  "530059": {
+    "OriginalText": "とりあえず、ぱーっとやって\nダーカーなんて蹴散らしてやろうや。",
+    "Text": "Let's just go all-out and kick those Darkers aside.",
+    "Enabled": true
+  },
+  "530060": {
+    "OriginalText": "仕事と休憩のバランスは大事だよね、うん。",
+    "Text": "Balance between work and rest is important, right? Yeah.",
+    "Enabled": true
+  },
+  "530061": {
+    "OriginalText": "力を尽くそう。",
+    "Text": "I will give it my all.",
+    "Enabled": true
+  },
+  "530062": {
+    "OriginalText": "これは面白い状況だね、\n気に入ったよ。",
+    "Text": "This is an interesting situation. I like it.",
+    "Enabled": true
+  },
+  "530063": {
+    "OriginalText": "オラクルにいる時と違い、\n人員に限りがあります。\n適村適所を心がけましょう。",
+    "Text": "Unlike on Oracle, our manpower is limited. Let's put everyone where they're best suited.",
+    "Enabled": true
+  },
+  "530064": {
+    "OriginalText": "心配しなくても若い奴の足は引っ張らねえよ。\nまぁ見てなって。",
+    "Text": "Don't worry, I won't slow the youngsters down. Just watch me.",
+    "Enabled": true
+  },
+  "530065": {
+    "OriginalText": "さっさとしないと、置いていくぞ！",
+    "Text": "Hurry up or I'll leave you behind!",
+    "Enabled": true
+  },
+  "530066": {
+    "OriginalText": "獲洋が大きいほど\n狩り甲斐があるってものだ。",
+    "Text": "The bigger the prey, the more satisfying the hunt.",
+    "Enabled": true
+  },
+  "530067": {
+    "OriginalText": "ボクも皆さんのお役に立てるでしょうか？",
+    "Text": "Do you think I can be useful to everyone too?",
+    "Enabled": true
+  },
+  "530068": {
+    "OriginalText": "あの、ボク皆さんのお役に\n立てますか……？",
+    "Text": "Um, can I really help everyone...?",
+    "Enabled": true
+  },
+  "530069": {
+    "OriginalText": "やっと、出番か。\n待ってたよ！",
+    "Text": "Finally, my turn. I've been waiting!",
+    "Enabled": true
+  },
+  "530070": {
+    "OriginalText": "私好みのかっこいい男の子と\n任務に出たいわ！",
+    "Text": "I want to go on a mission with a cool guy who's my type!",
+    "Enabled": true
+  },
+  "530071": {
+    "OriginalText": "爺やの姿が見えんのだが、\nどこじゃ、爺や～、かくれんぼか？",
+    "Text": "I can't see my old servant anywhere. Where are you? Are we playing hide-and-seek?",
+    "Enabled": true
+  },
+  "530072": {
+    "OriginalText": "趣味はもちろん、ダーカーをブッ叩くことだ！",
+    "Text": "My hobby? Beating the hell out of Darkers, of course!",
+    "Enabled": true
+  },
+  "530073": {
+    "OriginalText": "誰が老体じゃ！\nワシはまだまだ現役じゃ！",
+    "Text": "Who are you calling old!? I'm still active!",
+    "Enabled": true
+  },
+  "530074": {
+    "OriginalText": "もっと早く起こしてほしかったな。\n２～３人分の働きは余裕でこなすよ？",
+    "Text": "I wish you'd woken me sooner. I can easily do the work of two or three people.",
+    "Enabled": true
+  },
+  "530075": {
+    "OriginalText": "オレ、結構強いぜ！\n戦ってみるか？",
+    "Text": "I'm pretty strong! Want to fight?",
+    "Enabled": true
+  },
+  "530076": {
+    "OriginalText": "とりあえず、君の指示に従うよ、\nとりあえずはね。",
+    "Text": "For now, I'll follow your orders. For now.",
+    "Enabled": true
+  },
+  "530077": {
+    "OriginalText": "日々の積み重ねが\n己が糧になるのだ。",
+    "Text": "Daily effort becomes nourishment for the self.",
+    "Enabled": true
+  },
+  "530078": {
+    "OriginalText": "ん～、任務？\nもうちょっと休んでからいくよ。",
+    "Text": "Hmm, a mission? I'll go after I rest a little more.",
+    "Enabled": true
+  },
+  "530079": {
+    "OriginalText": "共に戦って戦って、戦いぬいてやろうぜ！",
+    "Text": "Let's fight together, and fight, and keep fighting to the end!",
+    "Enabled": true
+  },
+  "530080": {
+    "OriginalText": "いいでしょう。\n私が出ますので、皆さんは休んでいいですよ。",
+    "Text": "Very well. I'll go, so everyone else can rest.",
+    "Enabled": true
+  },
+  "530081": {
+    "OriginalText": "そんなにオレの力が見たいのか？",
+    "Text": "You want to see my strength that badly?",
+    "Enabled": true
+  },
+  "530082": {
+    "OriginalText": "……あれ？ なんでオレ、ここにいるんだ？\nまあいいか。細かいこと考えるより、\nちょっと体を動かしてーな。",
+    "Text": "...Huh? Why am I here? Whatever. Instead of overthinking it, I want to move my body a bit.",
+    "Enabled": true
+  },
+  "530083": {
+    "OriginalText": "このセカイをオレがかえてやる！\nオレがオマエにホントの「ミライ」をみせてやるよ。\nだから、ついてこい！",
+    "Text": "I'll change this world! I'll show you the real 'future.' So follow me!",
+    "Enabled": true
+  },
+  "530084": {
+    "OriginalText": "それなりに修羅場はくぐってきたつもりだ。\n頼りにしてくれていい。",
+    "Text": "I've been through my share of deadly situations. You can rely on me.",
+    "Enabled": true
+  },
+  "530085": {
+    "OriginalText": "宇宙が呼んでいる。\nこの世の悪を倒せと、オレを呼んでいるんだ！\nわかるだろう、お前にだって？",
+    "Text": "Space is calling me. It's telling me to defeat the evil in this world! You can hear it too, right?",
+    "Enabled": true
+  },
+  "530086": {
+    "OriginalText": "おっさんには、おっさんにしか出来ねえ\n戦い方があるんだぜ？",
+    "Text": "There are ways of fighting only an old guy can use, you know?",
+    "Enabled": true
+  },
+  "530087": {
+    "OriginalText": "どんな任務でも、問題ない。\nいくぞ。油断するなよ。",
+    "Text": "Any mission is fine. Let's go. Don't let your guard down.",
+    "Enabled": true
+  },
+  "530088": {
+    "OriginalText": "フォローは任せろ。\n後方から確実に狙い撃つ。",
+    "Text": "Leave the support to me. I'll pick them off from the rear.",
+    "Enabled": true
+  },
+  "530089": {
+    "OriginalText": "ほれ、はよワシを戦場へ案内せんかい！\n準備万端、ヤル気マンマンじゃて～！",
+    "Text": "Come on, take me to the battlefield already! I'm fully prepared and fired up!",
+    "Enabled": true
+  },
+  "530090": {
+    "OriginalText": "空虚な夢など見ないことです。",
+    "Text": "Do not chase empty dreams.",
+    "Enabled": true
+  },
+  "530091": {
+    "OriginalText": "いきなり起こされても困っちゃうよなぁ……",
+    "Text": "Being woken up so suddenly is a bit much...",
+    "Enabled": true
+  },
+  "530092": {
+    "OriginalText": "どこ？ どこだよ原生種は？\nオレがすぐにひねってやるぜ！",
+    "Text": "Where are they? Where are the native creatures? I'll twist them up right away!",
+    "Enabled": true
+  },
+  "530093": {
+    "OriginalText": "なんだか、つまんなトコで起こされたみたいだね。",
+    "Text": "Looks like I woke up in a pretty boring place.",
+    "Enabled": true
+  },
+  "530094": {
+    "OriginalText": "運が悪かったね……",
+    "Text": "Bad luck...",
+    "Enabled": true
+  },
+  "530095": {
+    "OriginalText": "なーんかパッとしないねー。\nいや、別に君のこと言ったんじゃないよ。",
+    "Text": "Something about this place is kind of dull. Hey, I wasn't talking about you.",
+    "Enabled": true
+  },
+  "530096": {
+    "OriginalText": "真面目なだけが取り柄のつまらない者ですが\nよろしくお願いいたします。",
+    "Text": "I'm a dull person whose only virtue is being serious, but please treat me well.",
+    "Enabled": true
+  },
+  "530097": {
+    "OriginalText": "まずは己を知りましょう。",
+    "Text": "First, know yourself.",
+    "Enabled": true
+  },
+  "530098": {
+    "OriginalText": "出来ることは限られるかもしれませんが、\n足りない部分は努力で補います。",
+    "Text": "There may be limits to what I can do, but I'll make up for the rest with effort.",
+    "Enabled": true
+  },
+  "530099": {
+    "OriginalText": "断っておくけど実地経験ゼロなんで。\n行けばなんとかなるって聞いてきたんだけどー。",
+    "Text": "Just so you know, I have zero field experience. I heard you can figure it out once you're out there.",
+    "Enabled": true
+  },
+  "530100": {
+    "OriginalText": "某、この地に死に場所を求めて参った。",
+    "Text": "I have come to this land seeking a place to die.",
+    "Enabled": true
+  },
+  "530101": {
+    "OriginalText": "最後に生き残るのは、命知らずな奴じゃない。\n臆病な奴なんだぜ……",
+    "Text": "The one who survives in the end isn't the reckless one. It's the coward...",
+    "Enabled": true
+  },
+  "530102": {
+    "OriginalText": "余のサポートを申し付ける。ん？ 逆じゃな。\n余がそこもとのサポートをせねばならぬのか。\n本当は真っ平ごめんじゃが。",
+    "Text": "I order you to support me. Hm? That's backwards. I suppose I must support you. I'd rather not, though.",
+    "Enabled": true
+  },
+  "530103": {
+    "OriginalText": "戦うしかねぇだろ？ 戦うしか。",
+    "Text": "We've got no choice but to fight, right? Fight.",
+    "Enabled": true
+  },
+  "530104": {
+    "OriginalText": "オレはオレのやりたいようにするぜ。",
+    "Text": "I'll do things my own way.",
+    "Enabled": true
+  },
+  "530105": {
+    "OriginalText": "いろいろ大変そうだけど\nやるしかないよね。",
+    "Text": "Things look rough, but we've just got to do it.",
+    "Enabled": true
+  },
+  "530106": {
+    "OriginalText": "まっ、期待似上の働きはするで！",
+    "Text": "Well, I'll work harder than you expect!",
+    "Enabled": true
+  },
+  "530107": {
+    "OriginalText": "皆、私に続け！",
+    "Text": "Everyone, follow me!",
+    "Enabled": true
+  },
+  "530108": {
+    "OriginalText": "皆の者、突撃だー！",
+    "Text": "Everyone, charge!",
+    "Enabled": true
+  },
+  "530109": {
+    "OriginalText": "オレが作った防具を試してくれないか？！",
+    "Text": "Would you try out the armor I made?!",
+    "Enabled": true
+  },
+  "530110": {
+    "OriginalText": "皆さんのサポート役として頑張ります。",
+    "Text": "I'll do my best supporting everyone.",
+    "Enabled": true
+  },
+  "530111": {
+    "OriginalText": "皆のサポート役として力になろう。",
+    "Text": "I'll lend my strength as support for everyone.",
+    "Enabled": true
+  },
+  "530112": {
+    "OriginalText": "このような状況ですから\n協力することは構いませんよ。",
+    "Text": "Given the situation, I don't mind cooperating.",
+    "Enabled": true
+  },
+  "530113": {
+    "OriginalText": "欲するものがあるならば、申してみよ。",
+    "Text": "If there is something you desire, say it.",
+    "Enabled": true
+  },
+  "530114": {
+    "OriginalText": "オレは、自由に戦いたいんでね。",
+    "Text": "I prefer to fight freely.",
+    "Enabled": true
+  },
+  "530115": {
+    "OriginalText": "未開の地か……。\n興味深いな！",
+    "Text": "An unexplored land... Fascinating!",
+    "Enabled": true
+  },
+  "530116": {
+    "OriginalText": "なんじゃここは、未知の惑星か？\nそれなら探索しようぞ！",
+    "Text": "What is this, an unknown planet? Then let us explore it!",
+    "Enabled": true
+  },
+  "530117": {
+    "OriginalText": "新しい任地に降り立つたびに\n新たなパートナーとの出会いを\n期待してしまいます。",
+    "Text": "Every time I arrive at a new assignment, I look forward to meeting a new partner.",
+    "Enabled": true
+  },
+  "530118": {
+    "OriginalText": "全てワシに任せておけばよい。",
+    "Text": "Just leave everything to me.",
+    "Enabled": true
+  },
+  "530119": {
+    "OriginalText": "食う寝る着るの充実なくしては、\nクルーの土気は下がるばかりだろう。",
+    "Text": "Without decent food, sleep, and clothing, crew morale will only fall.",
+    "Enabled": true
+  },
+  "530120": {
+    "OriginalText": "えっと、ボクは何をしましょうか？",
+    "Text": "Um, what should I do?",
+    "Enabled": true
+  },
+  "530121": {
+    "OriginalText": "おっしゃーいっくぜー！",
+    "Text": "All right, let's go!",
+    "Enabled": true
+  },
+  "530122": {
+    "OriginalText": "何なりとお申し付けください。",
+    "Text": "Please ask anything of me.",
+    "Enabled": true
+  },
+  "530123": {
+    "OriginalText": "ん、ボクの出番？",
+    "Text": "Hm, my turn?",
+    "Enabled": true
+  },
+  "530124": {
+    "OriginalText": "戦場がワシを呼んでいるって\nヤツじゃな。",
+    "Text": "I guess you could say the battlefield is calling me.",
+    "Enabled": true
+  },
+  "530125": {
+    "OriginalText": "目覚めにひと暴れしたいもんやな。\n付き合ってくれるか？",
+    "Text": "I'd like a little fight to wake myself up. Want to come along?",
+    "Enabled": true
+  },
+  "530126": {
+    "OriginalText": "クラスには誰しも向き不向きがあります。",
+    "Text": "Everyone has classes they're suited for and classes they're not.",
+    "Enabled": true
+  },
+  "530127": {
+    "OriginalText": "そろそろクラスチェンジもいいかな、\nなんて考えてるんだ。",
+    "Text": "I've been thinking it might be time to change class.",
+    "Enabled": true
+  },
+  "530128": {
+    "OriginalText": "おらおら、さっさといくぜ！",
+    "Text": "Come on, let's move!",
+    "Enabled": true
+  },
+  "530129": {
+    "OriginalText": "オレを戦場に出すというのか……。\nなかなかの英断だ。",
+    "Text": "You're sending me into battle...? A wise decision.",
+    "Enabled": true
+  },
+  "530130": {
+    "OriginalText": "やることは多そうだが、\nさて、何から手を付けたものか？",
+    "Text": "There seems to be a lot to do. Where should we start?",
+    "Enabled": true
+  },
+  "530131": {
+    "OriginalText": "ボクでも役に立てることがあるならば\nお気軽にお声掛けください。",
+    "Text": "If there's anything even I can help with, feel free to call me.",
+    "Enabled": true
+  },
+  "530132": {
+    "OriginalText": "泣き言は死んでから言え！",
+    "Text": "Save your complaints until you're dead!",
+    "Enabled": true
+  },
+  "530133": {
+    "OriginalText": "本当の法撃の力を見せて差し上げます。",
+    "Text": "Allow me to show you the true power of Techniques.",
+    "Enabled": true
+  },
+  "530134": {
+    "OriginalText": "荒野にガンマンなんて\nなかなか絵になるロケ地だね。",
+    "Text": "A gunman in the wasteland. That's a pretty good setting.",
+    "Enabled": true
+  },
+  "530135": {
+    "OriginalText": "この拠点には足りないものは\nヒーローだ！",
+    "Text": "What this base lacks is a hero!",
+    "Enabled": true
+  },
+  "530136": {
+    "OriginalText": "久しぶりの現場で心が躍るわ。\nほな、よろしくな！",
+    "Text": "My heart's racing to be back in the field after so long. Let's do this!",
+    "Enabled": true
+  },
+  "530137": {
+    "OriginalText": "ピッピーピピ、ピピピピー！",
+    "Text": "Beep-beep-beep, beep beep-beep!",
+    "Enabled": true
+  },
+  "530138": {
+    "OriginalText": "お前にも、闇を見せてやろうか……。",
+    "Text": "Shall I show you the darkness too...?",
+    "Enabled": true
+  },
+  "530139": {
+    "OriginalText": "共に戦おうじゃないか！",
+    "Text": "Let's fight together!",
+    "Enabled": true
+  },
+  "530140": {
+    "OriginalText": "キミのお手並み拝見ってとこかな？",
+    "Text": "I guess I'll see what you're capable of.",
+    "Enabled": true
+  },
+  "530141": {
+    "OriginalText": "また、コールドスリープさせられんよう、\nぼちぼち頑張るか。",
+    "Text": "I'll work hard enough that they won't put me back into cold sleep.",
+    "Enabled": true
+  },
+  "530142": {
+    "OriginalText": "えっと、僕はここにいても\nいいのでしょうか……？\nとにかく頑張ります！",
+    "Text": "Um, is it really okay for me to be here...? Anyway, I'll do my best!",
+    "Enabled": true
+  },
+  "530143": {
+    "OriginalText": "状況を打破するために\nオレの力が必要ってか？",
+    "Text": "You need my power to break through this situation?",
+    "Enabled": true
+  },
+  "530144": {
+    "OriginalText": "どいつもこいつもオレばっか頼りやがって。\nちっ、しかたねえな。",
+    "Text": "Everyone keeps relying on me. Tch, fine, fine.",
+    "Enabled": true
+  },
+  "530145": {
+    "OriginalText": "その胸に正義があれば\n負けることはない！",
+    "Text": "If justice is in your heart, you won't lose!",
+    "Enabled": true
+  },
+  "530146": {
+    "OriginalText": "よっ！ アンタ、おれの相棒になってくれるのか？\nま、よろしくな！",
+    "Text": "Hey! So you're going to be my partner? Well, nice to meet you!",
+    "Enabled": true
+  },
+  "530147": {
+    "OriginalText": "言っとくけど、オレ強いんだぜ？\n見た目で判断するなよ！",
+    "Text": "Just so you know, I'm strong. Don't judge me by appearances!",
+    "Enabled": true
+  },
+  "530148": {
+    "OriginalText": "先陣を切るのは、オレだ。\n他の奴らに譲る気はねえよ。",
+    "Text": "I'll be the one leading the charge. I'm not giving that role to anyone else.",
+    "Enabled": true
+  },
+  "530149": {
+    "OriginalText": "ここまで、夢で見た通りの展開だ……\nさあ、案内してもらおうか。",
+    "Text": "Everything is unfolding just as I dreamed... Now, show me the way.",
+    "Enabled": true
+  },
+  "530150": {
+    "OriginalText": "けっ、\nオレに逆らうヤツはみんなバラバラにしてやるぜ！",
+    "Text": "Hah! Anyone who defies me gets torn to pieces!",
+    "Enabled": true
+  },
+  "530151": {
+    "OriginalText": "なんや、オレの出番かいな？\nおーっし、ぎょーさん稼いで\nたんまり仕送りしたるさかい、まっとれよ、オカン！",
+    "Text": "What, my turn? All right, I'll earn a ton and send plenty home. Wait for me, Mom!",
+    "Enabled": true
+  },
+  "530152": {
+    "OriginalText": "もう少しシャキっとしなきゃって\n自分でも思うんだけどね……",
+    "Text": "I know I should straighten myself up a little more...",
+    "Enabled": true
+  },
+  "530153": {
+    "OriginalText": "辺境の惑星をいくつも生き延びたワシには\nこの程度の惑星はビビるに値せんぞい！",
+    "Text": "I've survived plenty of frontier planets. A place like this doesn't scare me!",
+    "Enabled": true
+  },
+  "530154": {
+    "OriginalText": "とてもいい気分です。\nきっと、あなたと会えたからですね！",
+    "Text": "I feel wonderful. It must be because I met you!",
+    "Enabled": true
+  },
+  "530155": {
+    "OriginalText": "ゆるーく探索にでも出てみよっかな。",
+    "Text": "Maybe I'll go out for a relaxed little exploration.",
+    "Enabled": true
+  },
+  "530156": {
+    "OriginalText": "もうかりまっか？\nオレの方はまあ、ぼちぼちでんな。",
+    "Text": "Business good? Mine's doing all right.",
+    "Enabled": true
+  },
+  "530157": {
+    "OriginalText": "俺にふさわしい絶望の舞台が用意されてるな。",
+    "Text": "A stage of despair worthy of me has been prepared.",
+    "Enabled": true
+  },
+  "530158": {
+    "OriginalText": "おぬしら、ワシの第３の眼が開く瞬間の\n生き証人になってもらおうかいの！",
+    "Text": "You shall all witness the moment my third eye opens!",
+    "Enabled": true
+  },
+  "530159": {
+    "OriginalText": "さくっと戦場に出てみたいな。\nツインマシンガンならいつでも教えるぜ？",
+    "Text": "I'd like to hit the battlefield quickly. I can teach you Twin Machineguns anytime.",
+    "Enabled": true
+  },
+  "530160": {
+    "OriginalText": "やっぱり俺の力が必要ってことだろ！",
+    "Text": "You need my strength after all, right!",
+    "Enabled": true
+  },
+  "530161": {
+    "OriginalText": "まぁ、このくらいの状況\n僕が何とかしてあげるよ。",
+    "Text": "Well, I can handle a situation like this for you.",
+    "Enabled": true
+  },
+  "530162": {
+    "OriginalText": "オレの活躍ちゃんと見てくれよな！",
+    "Text": "Make sure you watch me in action!",
+    "Enabled": true
+  },
+  "530163": {
+    "OriginalText": "なにゆえ我らは戦わねばならぬのか……\nそこにダーカーがいるからと心得たり！",
+    "Text": "Why must we fight...? Because there are Darkers before us!",
+    "Enabled": true
+  },
+  "530164": {
+    "OriginalText": "ボクって結構役に立つと思うんだよね。",
+    "Text": "I think I'm actually pretty useful.",
+    "Enabled": true
+  },
+  "530165": {
+    "OriginalText": "困難な状況ほど腕が鳴るってな。",
+    "Text": "The tougher the situation, the more my skills itch to get to work.",
+    "Enabled": true
+  },
+  "530166": {
+    "OriginalText": "まっ、そんな固い顔するなよ。\n気楽にいこうぜ。",
+    "Text": "Don't look so stiff. Let's take it easy.",
+    "Enabled": true
+  },
+  "530167": {
+    "OriginalText": "オレに任せておけば問題はない。",
+    "Text": "Leave it to me and there'll be no problem.",
+    "Enabled": true
+  },
+  "530168": {
+    "OriginalText": "まだまだ力不足だと思いますが\n精いっぱい頑張ります！",
+    "Text": "I may still lack strength, but I'll do my very best!",
+    "Enabled": true
+  },
+  "530169": {
+    "OriginalText": "起こしていただけて光栄ですね。\n最善を尽くしましょう。",
+    "Text": "It's an honor to be awakened. Let's do our best.",
+    "Enabled": true
+  },
+  "530170": {
+    "OriginalText": "余のサポートを申し付けるぞ。\n光栄じゃろう！",
+    "Text": "I command you to let me support you. An honor, isn't it?",
+    "Enabled": true
+  },
+  "530171": {
+    "OriginalText": "かわいい女の子のためなら\n働いてもいいかな、なんてね。",
+    "Text": "For a cute girl, I might be willing to work.",
+    "Enabled": true
+  },
+  "530172": {
+    "OriginalText": "肢才には覚えがあるぜ。",
+    "Text": "I'm confident in my sales skills.",
+    "Enabled": true
+  },
+  "530173": {
+    "OriginalText": "えっと、ご指導よろしくお願いします！",
+    "Text": "Um, please teach me well!",
+    "Enabled": true
+  },
+  "530174": {
+    "OriginalText": "狩りなら今すぐ出掛けてもいいぜ？",
+    "Text": "If it's hunting, I can leave right now.",
+    "Enabled": true
+  },
+  "530175": {
+    "OriginalText": "へへっ、ここなら暴れがいがありそうだ！",
+    "Text": "Heh, looks like there's plenty of room to cut loose here!",
+    "Enabled": true
+  },
+  "530176": {
+    "OriginalText": "いくつになろうと、新しいことへの\n興味を忘れてはいかんのだぞ。",
+    "Text": "No matter how old you get, never lose your interest in new things.",
+    "Enabled": true
+  },
+  "530177": {
+    "OriginalText": "まっとりあえずよろしく！",
+    "Text": "Well, let's get along for now!",
+    "Enabled": true
+  },
+  "530178": {
+    "OriginalText": "どんな状況でも実力を発揮できてこそ\nいいアークスってもんだろ。",
+    "Text": "A good ARKS member can perform in any situation.",
+    "Enabled": true
+  },
+  "530179": {
+    "OriginalText": "オレの出番のようだ。\nふん、仕方ない。手を貸してやろう。",
+    "Text": "Looks like it's my turn. Fine, I'll lend a hand.",
+    "Enabled": true
+  },
+  "530180": {
+    "OriginalText": "はじめまして！\nよろしくお願いします！",
+    "Text": "Nice to meet you! I look forward to working with you!",
+    "Enabled": true
+  },
+  "530181": {
+    "OriginalText": "このような状況だからこそ\nまずは深呼吸で落ち着くことが大切ですよ。",
+    "Text": "In a situation like this, the first thing is to calm down and take a deep breath.",
+    "Enabled": true
+  },
+  "530182": {
+    "OriginalText": "色々めんどーなことが\n起きてるみたいだが、\nまぁ何とかしてやるよ！",
+    "Text": "Looks like all kinds of annoying things are happening, but I'll sort it out somehow!",
+    "Enabled": true
+  },
+  "530183": {
+    "OriginalText": "戦場に出ないと、コールドスリープから\n目覚めても起きた気分がしないよな！",
+    "Text": "If I don't get onto the battlefield, I don't feel awake even after cold sleep!",
+    "Enabled": true
+  },
+  "530184": {
+    "OriginalText": "武器は確かな腕にこそ馴染むものですね。",
+    "Text": "A weapon only truly fits in skilled hands.",
+    "Enabled": true
+  },
+  "530185": {
+    "OriginalText": "どんなかわいいエネミーちゃんと\n出会えるか楽しみだわ～！",
+    "Text": "I can't wait to see what cute enemies we'll meet!",
+    "Enabled": true
+  },
+  "530186": {
+    "OriginalText": "まぁ、のんびりいこうや。",
+    "Text": "Well, let's take it easy.",
+    "Enabled": true
+  },
+  "530187": {
+    "OriginalText": "僕だってやれるんだ……！",
+    "Text": "I can do this too...!",
+    "Enabled": true
+  },
+  "530188": {
+    "OriginalText": "では、参る！",
+    "Text": "Then, let us go!",
+    "Enabled": true
+  },
+  "530189": {
+    "OriginalText": "急いでも損するだけだよ。\nゆっくり頑張ろうか。",
+    "Text": "Rushing only causes losses. Let's take it slow and do our best.",
+    "Enabled": true
+  },
+  "530190": {
+    "OriginalText": "経験に勝る武器はない。\nそれは戦場にしか落ちていない。",
+    "Text": "There is no weapon greater than experience. And you only find it on the battlefield.",
+    "Enabled": true
+  },
+  "530191": {
+    "OriginalText": "ライフルを持ってると\nテンション上がってまうわ～。",
+    "Text": "Holding a rifle really gets me fired up.",
+    "Enabled": true
+  },
+  "530192": {
+    "OriginalText": "いきなり仕事か？\nまっ、やってやるさ！",
+    "Text": "Work right after waking up? Fine, I'll do it!",
+    "Enabled": true
+  },
+  "530193": {
+    "OriginalText": "コスチューム製作にも、法撃にも\n繊細なセンスってものが必要なんだ。",
+    "Text": "Costume making and Techniques both require a delicate sense of touch.",
+    "Enabled": true
+  },
+  "530194": {
+    "OriginalText": "皆の者、我に続けー！",
+    "Text": "Everyone, follow me!",
+    "Enabled": true
+  },
+  "530195": {
+    "OriginalText": "どうじゃ、このコスチューム、\nとげとげでかっこいーじゃろ！？",
+    "Text": "How about this costume? All these spikes look cool, don't they!?",
+    "Enabled": true
+  },
+  "530196": {
+    "OriginalText": "キミの采配で僕の力を\n発揮させられるかな？",
+    "Text": "Can your command bring out my full power?",
+    "Enabled": true
+  },
+  "530197": {
+    "OriginalText": "なかなかおもしろそうな新兵器だ。\n使うのが楽しみだよ。",
+    "Text": "That's an interesting new weapon. I'm looking forward to using it.",
+    "Enabled": true
+  },
+  "530198": {
+    "OriginalText": "ヒュペリオンさんみたいな\n戦う料理人っていうのもいいですよね。",
+    "Text": "A fighting chef like Hyperion sounds pretty good too.",
+    "Enabled": true
+  },
+  "530199": {
+    "OriginalText": "状況が悪ければ悪いほど\n燃えるってもんだろ？",
+    "Text": "The worse things get, the more fired up you should be, right?",
+    "Enabled": true
+  },
+  "530200": {
+    "OriginalText": "オレを起こそうってのか……？\nその度胸だけは評価してやる。",
+    "Text": "You're going to wake me...? At least I respect your courage.",
+    "Enabled": true
+  },
+  "530201": {
+    "OriginalText": "生きて還る姿をイメージしましょう。\nすべてはそこから始まるはずです。",
+    "Text": "Imagine yourself returning alive. Everything should begin from there.",
+    "Enabled": true
+  },
+  "530202": {
+    "OriginalText": "そんなに急かすなよ。\n真打ってのは遅れて登場するもんだろ？",
+    "Text": "Don't rush me. The star of the show always arrives late, right?",
+    "Enabled": true
+  },
+  "530203": {
+    "OriginalText": "新武器の使い心地を確かめてみます。",
+    "Text": "I'll test how the new weapon feels.",
+    "Enabled": true
+  },
+  "530204": {
+    "OriginalText": "この部隊はいい男が多くて\n目の保養になるわ～。",
+    "Text": "There are lots of good-looking men in this unit. Nice scenery for me.",
+    "Enabled": true
+  },
+  "530205": {
+    "OriginalText": "心技体、全てが揃ってこそ\n良い仕事ができるものぞ。",
+    "Text": "Only when mind, technique, and body are complete can you do good work.",
+    "Enabled": true
+  },
+  "530206": {
+    "OriginalText": "フフ……「黒下」とも呼ばれる吾堰の力\n存分に見せてやろう！\n……言っておくが、敵ではないぞ",
+    "Text": "Heh... I'll show you the full power of one called the 'Black Shadow'! Just so we're clear, I'm not your enemy.",
+    "Enabled": true
+  },
+  "530207": {
+    "OriginalText": "『セガエイギョーマン』っす！\nよろしくっす！",
+    "Text": "I'm the 'SEGA Salesman'! Nice to meet you!",
+    "Enabled": true
+  },
+  "530208": {
+    "OriginalText": "オマエガヒツヨウトスルナラバ。\nオマエノタタカイノ、チカラニナロウ。",
+    "Text": "IF YOU NEED ME, I WILL LEND MY POWER TO YOUR BATTLE.",
+    "Enabled": true
+  },
+  "530209": {
+    "OriginalText": "我が名は『ハルライン』。\n推して参る！",
+    "Text": "My name is 'Harline.' I advance!",
+    "Enabled": true
+  },
+  "530210": {
+    "OriginalText": "噂は聞いてるぞ。お前、強いんだろ？\n期待してるぜ！",
+    "Text": "I've heard the rumors. You're strong, right? I'm counting on you!",
+    "Enabled": true
+  },
+  "530211": {
+    "OriginalText": "言葉はいらぬ。\n戦土は、ただ挙で語ればよい。",
+    "Text": "Words are unnecessary. Warriors need only speak with their fists.",
+    "Enabled": true
+  },
+  "530212": {
+    "OriginalText": "オレを起こさねばならぬほど、\n事態は切迫している……そういうことか。\nククク……面白い。",
+    "Text": "Things must be desperate if you had to wake me... Heh heh, interesting.",
+    "Enabled": true
+  },
+  "530213": {
+    "OriginalText": "私に過大な期待をかけられても困りますが……",
+    "Text": "I'd rather you didn't place excessive expectations on me...",
+    "Enabled": true
+  },
+  "530214": {
+    "OriginalText": "おいおい、一番元気なこのオレを\n一番に起こしてくれなきゃ困るなぁ！",
+    "Text": "Come on, you should've woken the most energetic guy, me, first!",
+    "Enabled": true
+  },
+  "530215": {
+    "OriginalText": "実はつまんねぇモンだぜ。\nアークスなんて生き方はよ……",
+    "Text": "Truth is, being an ARKS member is a pretty boring way to live...",
+    "Enabled": true
+  },
+  "530216": {
+    "OriginalText": "まだまだ問題が山積しているようですね。\n一つ一つ確実に潰していきましょう。",
+    "Text": "There still seem to be many problems. Let's solve them one by one.",
+    "Enabled": true
+  },
+  "530217": {
+    "OriginalText": "ああーっ！ もうジッとしてるのはたくさんだ！\n早く出撃しようぜ！",
+    "Text": "Aah! I've had enough sitting still! Let's deploy already!",
+    "Enabled": true
+  },
+  "530218": {
+    "OriginalText": "起こしたのが私みたいな子で……\n問題なかったんでしょうか？",
+    "Text": "Was it really okay to wake someone like me...?",
+    "Enabled": true
+  },
+  "530219": {
+    "OriginalText": "誰がこの私を指導してくれるのかしら？",
+    "Text": "I wonder who will be worthy of instructing me?",
+    "Enabled": true
+  },
+  "530220": {
+    "OriginalText": "こんな壊れた[ruby ふね]艦[/ruby]で大丈夫なの？",
+    "Text": "Is this broken [ruby ふね]ship[/ruby] really going to be okay?",
+    "Enabled": true
+  },
+  "530221": {
+    "OriginalText": "なんだか大変そうだけど、ワクワクするね！",
+    "Text": "Things look rough, but this is exciting!",
+    "Enabled": true
+  },
+  "530222": {
+    "OriginalText": "日頃の鍛錬を生かせる機会をようやく得られて、\n戦場に出るのがとても楽しみよ。",
+    "Text": "I've finally got a chance to use my daily training. I'm looking forward to the battlefield.",
+    "Enabled": true
+  },
+  "530223": {
+    "OriginalText": "やっほー！ フォースとしてはまだまだだけど、\n元気なら負けないよ！",
+    "Text": "Hi! I'm still learning as a Force, but no one beats my energy!",
+    "Enabled": true
+  },
+  "530224": {
+    "OriginalText": "アサルトライフルしかできないけど\n頑張るよっ！",
+    "Text": "I can only use an Assault Rifle, but I'll do my best!",
+    "Enabled": true
+  },
+  "530225": {
+    "OriginalText": "なんだか面倒なことになっているようね。\nまぁ、その方が面白いってもんね。",
+    "Text": "Looks like things got troublesome. Well, that makes it more interesting.",
+    "Enabled": true
+  },
+  "530226": {
+    "OriginalText": "こんな状況だし、手龍ってあげるよ。\nあんただけじゃ心配だからね。",
+    "Text": "Given the situation, I'll help you out. I worry about leaving you alone.",
+    "Enabled": true
+  },
+  "530227": {
+    "OriginalText": "可能な限り助力します。",
+    "Text": "I will help as much as possible.",
+    "Enabled": true
+  },
+  "530228": {
+    "OriginalText": "ふふ、よろしくね。",
+    "Text": "Hehe, nice to meet you.",
+    "Enabled": true
+  },
+  "530229": {
+    "OriginalText": "一緒に頑張ろうぜ！",
+    "Text": "Let's do our best together!",
+    "Enabled": true
+  },
+  "530230": {
+    "OriginalText": "このような状況下だからこそ\n見えてくるものがある。",
+    "Text": "There are things you can only see in a situation like this.",
+    "Enabled": true
+  },
+  "530231": {
+    "OriginalText": "私の力をそこで見ているといいわ。",
+    "Text": "Watch my power from there.",
+    "Enabled": true
+  },
+  "530232": {
+    "OriginalText": "ロッド大好き！ 任務大好き！ みんな大好き！\n出撃を楽しみにしてるね！",
+    "Text": "I love Rods! I love missions! I love everyone! I can't wait to deploy!",
+    "Enabled": true
+  },
+  "530233": {
+    "OriginalText": "私は私の役目を果たすだけです。",
+    "Text": "I will simply fulfill my role.",
+    "Enabled": true
+  },
+  "530234": {
+    "OriginalText": "こんな状況で何ができる分かりませんが、\n私なりに頑張ります。",
+    "Text": "I don't know what I can do in this situation, but I'll do my best.",
+    "Enabled": true
+  },
+  "530235": {
+    "OriginalText": "後方支援に徹したいけど\n戦う者を見ていると暴れたくなってしまう。",
+    "Text": "I want to focus on rear support, but watching people fight makes me want to cut loose too.",
+    "Enabled": true
+  },
+  "530236": {
+    "OriginalText": "悩んでもしょうがないよ！\n一緒にガンバロ！",
+    "Text": "No use worrying! Let's do our best together!",
+    "Enabled": true
+  },
+  "530237": {
+    "OriginalText": "戦闘に参加したら、\nせっかくのおにゅーの海服が汚れちゃうわ。",
+    "Text": "If I join the fighting, my brand-new outfit will get dirty.",
+    "Enabled": true
+  },
+  "530238": {
+    "OriginalText": "後方支援をメインに協力させて\nいただければと思います。",
+    "Text": "I'd like to cooperate mainly through rear support.",
+    "Enabled": true
+  },
+  "530239": {
+    "OriginalText": "いつでも元気いっぱいです！",
+    "Text": "I'm always full of energy!",
+    "Enabled": true
+  },
+  "530240": {
+    "OriginalText": "私の戦闘経験を参考にして作った\n防具を伝備してみないか？",
+    "Text": "Would you try armor I made based on my combat experience?",
+    "Enabled": true
+  },
+  "530241": {
+    "OriginalText": "こう見えても、手先は器用な方なんだ！",
+    "Text": "I may not look it, but I'm pretty good with my hands!",
+    "Enabled": true
+  },
+  "530242": {
+    "OriginalText": "ほらっ、さっさとしないと置いてくよ！",
+    "Text": "Come on, hurry up or I'll leave you behind!",
+    "Enabled": true
+  },
+  "530243": {
+    "OriginalText": "地表での生活なんて斬新！",
+    "Text": "Living on the surface is so new!",
+    "Enabled": true
+  },
+  "530244": {
+    "OriginalText": "過ぎたことで悩んでも仕方ない。\n今は前に進むだけだ。",
+    "Text": "There's no point worrying about the past. We just move forward now.",
+    "Enabled": true
+  },
+  "530245": {
+    "OriginalText": "細かい作業は得意よ。",
+    "Text": "I'm good at detailed work.",
+    "Enabled": true
+  },
+  "530246": {
+    "OriginalText": "状況を知れば知るほど、考えることは多いですが\nやるべきことをやっていきましょう。",
+    "Text": "The more we learn, the more there is to think about, but let's keep doing what must be done.",
+    "Enabled": true
+  },
+  "530247": {
+    "OriginalText": "調子はどお？ 元気出さなきゃダメだよ！",
+    "Text": "How are you doing? You need to cheer up!",
+    "Enabled": true
+  },
+  "530248": {
+    "OriginalText": "派手に敵を蹴散らしてあげるわ。",
+    "Text": "I'll blow the enemies away in style.",
+    "Enabled": true
+  },
+  "530249": {
+    "OriginalText": "まずは状況の整理が肝要だ。",
+    "Text": "First, we must organize the situation.",
+    "Enabled": true
+  },
+  "530250": {
+    "OriginalText": "戦闘も大事ですけど、後方支援をもっと\n充実させたいと思っています。",
+    "Text": "Combat matters, but I want to improve our rear support too.",
+    "Enabled": true
+  },
+  "530251": {
+    "OriginalText": "下を向いている暇はないぞ。\n己がなすべきことを成せ。",
+    "Text": "There's no time to look down. Do what you must do.",
+    "Enabled": true
+  },
+  "530252": {
+    "OriginalText": "拠点でみんなの活躍を\n見守らせてもらうわ。",
+    "Text": "I'll watch everyone's efforts from the base.",
+    "Enabled": true
+  },
+  "530253": {
+    "OriginalText": "フフ、一緒にダーカーを狩りに\nいきましょー。",
+    "Text": "Hehe, let's go hunt some Darkers together.",
+    "Enabled": true
+  },
+  "530254": {
+    "OriginalText": "まだまだ、苦手なことが多いですが\nご指導よろしくお願いします。",
+    "Text": "There are still many things I'm bad at, so please teach me.",
+    "Enabled": true
+  },
+  "530255": {
+    "OriginalText": "何か手龍えることはありますか？\n遠慮しなくていいですよ！",
+    "Text": "Is there anything I can help with? Don't hold back!",
+    "Enabled": true
+  },
+  "530256": {
+    "OriginalText": "強き力は強き精神に宿るものだぞ。",
+    "Text": "Great power resides in a strong spirit.",
+    "Enabled": true
+  },
+  "530257": {
+    "OriginalText": "争いは好みませんが\nこの拠点を守るためなら力を貸しましょう。",
+    "Text": "I dislike conflict, but I'll lend my strength to protect this base.",
+    "Enabled": true
+  },
+  "530258": {
+    "OriginalText": "戦闘に関することは私に任せておきなさい。",
+    "Text": "Leave matters of combat to me.",
+    "Enabled": true
+  },
+  "530259": {
+    "OriginalText": "食は全ての根幹ですよ。",
+    "Text": "Food is the foundation of everything.",
+    "Enabled": true
+  },
+  "530260": {
+    "OriginalText": "難しいことは後回しにして\nまず現場の状況を見せてもらおうか？",
+    "Text": "Let's put the difficult stuff aside and show me the situation in the field first.",
+    "Enabled": true
+  },
+  "530261": {
+    "OriginalText": "フォトンをまるで感じない……\nどうなっているのかしら、ここは？",
+    "Text": "I can't feel Photon at all... What is going on here?",
+    "Enabled": true
+  },
+  "530262": {
+    "OriginalText": "ここから先はキルノに任せなさい！",
+    "Text": "Leave everything from here on to Kiruno!",
+    "Enabled": true
+  },
+  "530263": {
+    "OriginalText": "カナ、みんなの力になれますか？",
+    "Text": "Can Kana be useful to everyone?",
+    "Enabled": true
+  },
+  "530264": {
+    "OriginalText": "……あ、あの。\n前が見え、ないです……。",
+    "Text": "Um... I-I can't see in front of me...",
+    "Enabled": true
+  },
+  "530265": {
+    "OriginalText": "私のツインマシンガン、丘びついていないかしら？\n早く確かめに出たいわね。",
+    "Text": "I hope my Twin Machineguns haven't rusted. I want to go test them soon.",
+    "Enabled": true
+  },
+  "530266": {
+    "OriginalText": "どんなに大きな敵も\n私の前にひれ伏せさせてあげるわ。",
+    "Text": "No matter how big the enemy, I'll make it bow before me.",
+    "Enabled": true
+  },
+  "530267": {
+    "OriginalText": "まずは拠点にフィーリンちゃんの\nライブ会場を作らなきゃね！",
+    "Text": "First we need to build a live stage for Feerin at the base!",
+    "Enabled": true
+  },
+  "530268": {
+    "OriginalText": "とりあえず、お茶でも飲みながら\n状況の説明をお願いできるかしら？",
+    "Text": "For now, could you explain the situation over some tea?",
+    "Enabled": true
+  },
+  "530269": {
+    "OriginalText": "あんまり見つめられると\n照れちゃうよ。",
+    "Text": "If you stare at me that much, I'll get embarrassed.",
+    "Enabled": true
+  },
+  "530270": {
+    "OriginalText": "話はまだ少ししか聞いていないけど、\n私に出来ることはいろいろありそうね。",
+    "Text": "I've only heard a little so far, but it seems there's a lot I can do.",
+    "Enabled": true
+  },
+  "530271": {
+    "OriginalText": "あなたが、わたしのマスター？",
+    "Text": "Are you my master?",
+    "Enabled": true
+  },
+  "530272": {
+    "OriginalText": "ふわぁ～、ちょっとお休みしすぎちゃったな……\nエース目指して、頑張らなくちゃ！",
+    "Text": "Yaaawn, I rested a bit too long... I need to work hard toward becoming an ace!",
+    "Enabled": true
+  },
+  "530273": {
+    "OriginalText": "お前は、この厳しい環境を楽しめるか？",
+    "Text": "Can you enjoy this harsh environment?",
+    "Enabled": true
+  },
+  "530274": {
+    "OriginalText": "何か手龍えることない？\nどんと任せてよ！",
+    "Text": "Anything I can help with? Leave it to me!",
+    "Enabled": true
+  },
+  "530275": {
+    "OriginalText": "オレもお前達と一緒に\n暴れたいぜー！",
+    "Text": "I want to cut loose with you guys too!",
+    "Enabled": true
+  },
+  "530276": {
+    "OriginalText": "ふう、何この空気……？\nみんなよくこんなとこで仕事できるわね。\nまずは環境の改善が必要ね。",
+    "Text": "Ugh, what is this air...? How can everyone work here? We need to improve the environment first.",
+    "Enabled": true
+  },
+  "530277": {
+    "OriginalText": "あなたの下で働けることを\n嬉しく思います。",
+    "Text": "I'm happy to be able to work under you.",
+    "Enabled": true
+  },
+  "530278": {
+    "OriginalText": "戦うときは戦う、休む時は休む。\n仕事ができるやつは切り替えがうまいんだ。",
+    "Text": "Fight when it's time to fight, rest when it's time to rest. Good workers know how to switch gears.",
+    "Enabled": true
+  },
+  "530279": {
+    "OriginalText": "まだまだ勉強中だから\nここでの経験はすっごく役に立つと思うんだ！",
+    "Text": "I'm still studying, so the experience here should be really useful!",
+    "Enabled": true
+  },
+  "530280": {
+    "OriginalText": "女は度胸、\n気合入れていきますよ！",
+    "Text": "A woman needs courage. Let's put some spirit into this!",
+    "Enabled": true
+  },
+  "530281": {
+    "OriginalText": "いい眼をしているな。\nお前となら、互いに刺撃し合える\nいい関係になれそうだ。",
+    "Text": "You've got good eyes. I think we can push each other to improve.",
+    "Enabled": true
+  },
+  "530282": {
+    "OriginalText": "私、すっごく強いよ？\nねえ、見たい？ 見たいよね？",
+    "Text": "I'm really strong, you know? Want to see? You do, right?",
+    "Enabled": true
+  },
+  "530283": {
+    "OriginalText": "ええっと、スリーサイズは上から\n１０２、１１０、１０８やったかなぁ？\nふふ、「ピッツァ」が好きなんですわ。",
+    "Text": "Let's see, my measurements were 102, 110, 108, I think? Hehe, I like 'pizza.'",
+    "Enabled": true
+  },
+  "530284": {
+    "OriginalText": "どんな任務も楽勝よ。\nあなた、足手まといになんないでよ？",
+    "Text": "Any mission is easy for me. Just don't become dead weight, okay?",
+    "Enabled": true
+  },
+  "530285": {
+    "OriginalText": "雷の攻撃が得意なの。\n吸引力が私の跡力よ！",
+    "Text": "I'm good with lightning attacks. My attraction power is my charm!",
+    "Enabled": true
+  },
+  "530286": {
+    "OriginalText": "後ろのことはお姉さんに任せなさいって。\nさあ、頑張っていこーっ！",
+    "Text": "Leave the rear to big sis. Come on, let's do our best!",
+    "Enabled": true
+  },
+  "530287": {
+    "OriginalText": "私、のんびり屋さんなので\nボーっとしてたら叱ってくださいね。",
+    "Text": "I'm pretty laid-back, so scold me if I start spacing out.",
+    "Enabled": true
+  },
+  "530288": {
+    "OriginalText": "どうかしたの？\nなんだか元気ないんじゃない？",
+    "Text": "What's wrong? You don't look very energetic.",
+    "Enabled": true
+  },
+  "530289": {
+    "OriginalText": "仲良しさんになろうね？",
+    "Text": "Let's become good friends, okay?",
+    "Enabled": true
+  },
+  "530290": {
+    "OriginalText": "いつまで私をここに放っておくつもりかしら？",
+    "Text": "How long do you intend to leave me standing here?",
+    "Enabled": true
+  },
+  "530291": {
+    "OriginalText": "信頼できる仲間に出会えて嬉しいわ。",
+    "Text": "I'm glad to have met companions I can trust.",
+    "Enabled": true
+  },
+  "530292": {
+    "OriginalText": "健康状態は、問題ないと思います。",
+    "Text": "My health seems fine.",
+    "Enabled": true
+  },
+  "530293": {
+    "OriginalText": "状況を整理して、１つずつ問題を片付けましょう。",
+    "Text": "Let's organize the situation and solve the problems one by one.",
+    "Enabled": true
+  },
+  "530294": {
+    "OriginalText": "友達からは癒し系だって言われるので、\n先堰たちを癒してあげたいですね。",
+    "Text": "My friends say I'm soothing, so I'd like to help everyone relax.",
+    "Enabled": true
+  },
+  "530295": {
+    "OriginalText": "みんなで力を合わせれば、\nどんな難題もきっと解決できるはずです",
+    "Text": "If everyone works together, I'm sure we can solve any difficult problem.",
+    "Enabled": true
+  },
+  "530296": {
+    "OriginalText": "どう生きるべきか、悩んでいましたが、\n目が覚めても答えは見つかりませんでした。",
+    "Text": "I was wondering how I should live, but even after waking up I still haven't found the answer.",
+    "Enabled": true
+  },
+  "530297": {
+    "OriginalText": "今すぐ戦場へ出かけてもいいのよ？",
+    "Text": "I can head to the battlefield right now if you want.",
+    "Enabled": true
+  },
+  "530298": {
+    "OriginalText": "パルチザンしか能のないダメな子です……",
+    "Text": "I'm a hopeless girl who can only use a Partisan...",
+    "Enabled": true
+  },
+  "530299": {
+    "OriginalText": "戦闘で片がつくことでしたら\n私に任せてください。",
+    "Text": "If combat can settle it, leave it to me.",
+    "Enabled": true
+  },
+  "530300": {
+    "OriginalText": "実戦経験は不足気味かもしれないが、\n足りない部分は理論で補う。それが私のやり方だ。",
+    "Text": "I may lack field experience, but I make up for it with theory. That's how I work.",
+    "Enabled": true
+  },
+  "530301": {
+    "OriginalText": "少し静かにしてくださるかしら？\n私、寝覚めが悪くて疲れていますの……",
+    "Text": "Could you be a little quieter? I woke up badly and I'm tired...",
+    "Enabled": true
+  },
+  "530302": {
+    "OriginalText": "ずいぶん辺鄙なところねえ。\nまぁ、どんなところであろうと\n私が何とかしてあげるわ。",
+    "Text": "This is quite a remote place. Still, wherever it is, I'll manage somehow.",
+    "Enabled": true
+  },
+  "530303": {
+    "OriginalText": "ノッコだよ～！\nソード絶杓練習中、パートナー絶杓集集中だよ～！",
+    "Text": "I'm Nokko! Practicing hard with the Sword and looking hard for a partner!",
+    "Enabled": true
+  },
+  "530304": {
+    "OriginalText": "まさかこんな状況とはな。\n忙しくなりそうだ！",
+    "Text": "I didn't expect a situation like this. Looks like we'll be busy!",
+    "Enabled": true
+  },
+  "530305": {
+    "OriginalText": "さぁ、力を合わせて行こうか。",
+    "Text": "Come on, let's join forces.",
+    "Enabled": true
+  },
+  "530306": {
+    "OriginalText": "自動メンテナンス、完了。",
+    "Text": "Automatic maintenance complete.",
+    "Enabled": true
+  },
+  "530307": {
+    "OriginalText": "おっはよーー！",
+    "Text": "Good morning!!",
+    "Enabled": true
+  },
+  "530308": {
+    "OriginalText": "さあて、何から始めようかしら？\n忙しくなりそうね。",
+    "Text": "Now then, where should we start? Looks like we'll be busy.",
+    "Enabled": true
+  },
+  "530309": {
+    "OriginalText": "こんな茶色ばっかりの場所じゃ滅入っちゃう。\n空くらいカラッと晴れてて欲しいものね。",
+    "Text": "All this brown scenery is depressing. At least I wish the sky would clear up.",
+    "Enabled": true
+  },
+  "530310": {
+    "OriginalText": "色んなものを\n自分たちで作るのも新鮮だね。",
+    "Text": "Making all kinds of things ourselves is pretty refreshing.",
+    "Enabled": true
+  },
+  "530311": {
+    "OriginalText": "不思議な惑星ですね。\n興味がわきます。",
+    "Text": "This is a strange planet. I'm interested.",
+    "Enabled": true
+  },
+  "530312": {
+    "OriginalText": "新武器パイル……。\n使うのが楽しみね。",
+    "Text": "The new Pile weapon... I'm looking forward to using it.",
+    "Enabled": true
+  },
+  "530313": {
+    "OriginalText": "ご助力いたします。",
+    "Text": "I will assist you.",
+    "Enabled": true
+  },
+  "530314": {
+    "OriginalText": "新武器だってお手の洋だよ！",
+    "Text": "New weapons are no problem for me!",
+    "Enabled": true
+  },
+  "530315": {
+    "OriginalText": "武器はちゃんとメンテナンス\nしなきゃダメだよ！",
+    "Text": "You have to maintain your weapons properly!",
+    "Enabled": true
+  },
+  "530316": {
+    "OriginalText": "これもまた、サダメというものか……。",
+    "Text": "Perhaps this too is fate...",
+    "Enabled": true
+  },
+  "530317": {
+    "OriginalText": "みんな期待に応えられるように\n頑張ります。",
+    "Text": "I'll work hard to meet everyone's expectations.",
+    "Enabled": true
+  },
+  "530318": {
+    "OriginalText": "私が役に立てることがあるのなら……。",
+    "Text": "If there's anything I can do to help...",
+    "Enabled": true
+  },
+  "530319": {
+    "OriginalText": "ともだち、いっぱい。\n……うれしい。",
+    "Text": "Lots of friends... I'm happy.",
+    "Enabled": true
+  },
+  "530320": {
+    "OriginalText": "おはよー！\n寝起きでも元気いっぱいだよ！",
+    "Text": "Morning! I'm full of energy even right after waking up!",
+    "Enabled": true
+  },
+  "530321": {
+    "OriginalText": "私は死なん。だからお前も死ぬな。",
+    "Text": "I will not die. So you must not die either.",
+    "Enabled": true
+  },
+  "530322": {
+    "OriginalText": "新しい武器も楽しそうね。\n早く使いたくてうずうずしちゃう。",
+    "Text": "The new weapons look fun too. I can't wait to use them.",
+    "Enabled": true
+  },
+  "530323": {
+    "OriginalText": "どんな状況でも\nみんな一緒なら大丈夫だよね！",
+    "Text": "No matter what happens, we'll be okay if we're together!",
+    "Enabled": true
+  },
+  "530324": {
+    "OriginalText": "これでもお裁貸が得意なんだよ。",
+    "Text": "I'm actually pretty good at sewing.",
+    "Enabled": true
+  },
+  "530325": {
+    "OriginalText": "あなたの采配には期待しているよ。",
+    "Text": "I have high expectations for your command.",
+    "Enabled": true
+  },
+  "530326": {
+    "OriginalText": "艦長のお手並み拝見といこうか。",
+    "Text": "Let's see what the Captain can do.",
+    "Enabled": true
+  },
+  "530327": {
+    "OriginalText": "せいいっぱい、がんばります！",
+    "Text": "I'll do my very best!",
+    "Enabled": true
+  },
+  "530328": {
+    "OriginalText": "コールドスリープで眠ってる間に\n服にしわがついちゃったよ～！",
+    "Text": "My clothes got wrinkled while I was sleeping in cold sleep!",
+    "Enabled": true
+  },
+  "530329": {
+    "OriginalText": "立て直していきましょう。\nうちにもプランがあります。",
+    "Text": "Let's rebuild things. I have a plan too.",
+    "Enabled": true
+  },
+  "530330": {
+    "OriginalText": "アークスたる者、仕事とはすべからく\n合理的に進めるものよ。",
+    "Text": "As ARKS, we should carry out all work rationally.",
+    "Enabled": true
+  },
+  "530331": {
+    "OriginalText": "大変な状況ですが\n一緒に頑張りましょう！",
+    "Text": "This is a difficult situation, but let's do our best together!",
+    "Enabled": true
+  },
+  "530332": {
+    "OriginalText": "状況に応じて、防具を変えれば\n怖いものはないな。",
+    "Text": "If you change armor to suit the situation, there's nothing to fear.",
+    "Enabled": true
+  },
+  "530333": {
+    "OriginalText": "どんな荒野の中でも指先まで美しく\nありたいものだな。",
+    "Text": "Even in a wasteland, I want to stay beautiful down to my fingertips.",
+    "Enabled": true
+  },
+  "530334": {
+    "OriginalText": "ずっと眠ってたから\n身体がなまってそうね。\n訓練に付き合ってくれない？",
+    "Text": "I've been asleep so long that my body must be rusty. Want to train with me?",
+    "Enabled": true
+  },
+  "530335": {
+    "OriginalText": "こんにちは！ 頑張って、みんなに好かれる\n立派なアークスになりたいです。",
+    "Text": "Hello! I'll work hard to become a fine ARKS member everyone likes.",
+    "Enabled": true
+  },
+  "530336": {
+    "OriginalText": "とにもかくにも\nまずはとつげきですー！！",
+    "Text": "Whatever happens, first we charge!!",
+    "Enabled": true
+  },
+  "530337": {
+    "OriginalText": "ふふ、私の戦場はどこかしら？",
+    "Text": "Hehe, where is my battlefield?",
+    "Enabled": true
+  },
+  "530338": {
+    "OriginalText": "アークスだから戦わなくてはならないなんて\nそのような決まりなどないはずです。",
+    "Text": "There is no rule saying you must fight just because you're ARKS.",
+    "Enabled": true
+  },
+  "530339": {
+    "OriginalText": "手先は、結構器用やし、\nみんなの役にも立てると思うわ。",
+    "Text": "I'm pretty good with my hands, so I think I can help everyone.",
+    "Enabled": true
+  },
+  "530340": {
+    "OriginalText": "ほらっ、気合入れてくわよ！",
+    "Text": "Come on, let's get fired up!",
+    "Enabled": true
+  },
+  "530341": {
+    "OriginalText": "軽はずみな行動は慎まなければ\nなりませんね。",
+    "Text": "We must avoid acting rashly.",
+    "Enabled": true
+  },
+  "530342": {
+    "OriginalText": "一緒に頑張りましょうね！",
+    "Text": "Let's do our best together!",
+    "Enabled": true
+  },
+  "530343": {
+    "OriginalText": "お前が望むなら、\n助力は憎しまん。",
+    "Text": "If you desire it, I will not withhold my aid.",
+    "Enabled": true
+  },
+  "530344": {
+    "OriginalText": "やっとあたしの出番？\nロッドじゃ負けないから、期待していいよ～！",
+    "Text": "Finally my turn? No one beats me with a Rod, so expect a lot!",
+    "Enabled": true
+  },
+  "530345": {
+    "OriginalText": "まずまずの目覚めだ。",
+    "Text": "A decent awakening.",
+    "Enabled": true
+  },
+  "530346": {
+    "OriginalText": "よろしくね！ ほら、早く行こう！\nあたしがついていってあげるから、\n準備しなさい！",
+    "Text": "Nice to meet you! Come on, let's go! I'll come with you, so get ready!",
+    "Enabled": true
+  },
+  "530347": {
+    "OriginalText": "妹の私は冒険をサポートしたいと思います！\n電撃オンラインもよろしくお願いします☆",
+    "Text": "As the little sister, I'll support your adventure! And please check Dengeki Online too!☆",
+    "Enabled": true
+  },
+  "530348": {
+    "OriginalText": "回復は姉のあたしにまかせて。\n攻略に困ったら電プレを読んでね！",
+    "Text": "Leave healing to your big sister. If you're stuck, read Dengeki PlayStation!",
+    "Enabled": true
+  },
+  "530349": {
+    "OriginalText": "ダイスキなあなたのためなら、\nなんでもやるよー！",
+    "Text": "For you, my favorite person, I'll do anything!",
+    "Enabled": true
+  },
+  "530350": {
+    "OriginalText": "あなた、見るからに平凡そうだけど\n私の背中を任せられるほど、強いのかしら？",
+    "Text": "You look pretty ordinary, but are you strong enough for me to trust my back to you?",
+    "Enabled": true
+  },
+  "530351": {
+    "OriginalText": "あんた、いい目をしてるじゃないか？\nあたしと組まないか？",
+    "Text": "You've got good eyes. Want to team up with me?",
+    "Enabled": true
+  },
+  "530352": {
+    "OriginalText": "身体の大きさと強さは比例しないことを\n教えてやろう。",
+    "Text": "I'll teach you that size and strength don't always match.",
+    "Enabled": true
+  },
+  "530353": {
+    "OriginalText": "我が槍の前に敵は無い。\n苦戦しているようなら、私を呼べばいい。",
+    "Text": "No enemy can stand before my spear. If you're struggling, call me.",
+    "Enabled": true
+  },
+  "530354": {
+    "OriginalText": "ほらほら、もっと気合いを入れなさいよね！\n回復くらいなら私がしてあげるから。",
+    "Text": "Come on, put more spirit into it! I'll at least handle your healing.",
+    "Enabled": true
+  },
+  "530355": {
+    "OriginalText": "回復のサポートは私に任せて！\n毎木日発売の\nファミ通もよろしくネ！！",
+    "Text": "Leave healing support to me! And don't forget Famitsu, on sale every Thursday!!",
+    "Enabled": true
+  },
+  "530356": {
+    "OriginalText": "食堂に配置してくれたら、\n美味しいご咲作っちゃうヨ！\nあっ、毎木日発売のファミ通もよろしく★",
+    "Text": "Put me in the cafeteria and I'll make delicious food! Oh, and Famitsu is on sale every Thursday too!★",
+    "Enabled": true
+  },
+  "530357": {
+    "OriginalText": "ねえ、暴れていい？\n今すぐここで、暴れていい？",
+    "Text": "Hey, can I go wild? Can I go wild right here, right now?",
+    "Enabled": true
+  },
+  "530358": {
+    "OriginalText": "せーの……\nよっろしく～！",
+    "Text": "Ready... Nice to meet you!",
+    "Enabled": true
+  },
+  "530359": {
+    "OriginalText": "惑星探索に、興味があります。",
+    "Text": "I'm interested in planetary exploration.",
+    "Enabled": true
+  },
+  "530360": {
+    "OriginalText": "さすらいのウォンド使い、\nリレイザさんの登場だよーっ！",
+    "Text": "The wandering Wand user, Reraisa, has arrived!",
+    "Enabled": true
+  },
+  "530361": {
+    "OriginalText": "あっ、あの……、頑張ります！",
+    "Text": "U-um... I'll do my best!",
+    "Enabled": true
+  },
+  "530362": {
+    "OriginalText": "私の力を借りたいのかしら？",
+    "Text": "You want to borrow my strength?",
+    "Enabled": true
+  },
+  "530363": {
+    "OriginalText": "任されたことはきっちりこなすよ！",
+    "Text": "I'll properly handle whatever I'm assigned!",
+    "Enabled": true
+  },
+  "530364": {
+    "OriginalText": "一緒に戦えば、色々分かることもあると思うわ。",
+    "Text": "I think we'll learn a lot by fighting together.",
+    "Enabled": true
+  },
+  "530365": {
+    "OriginalText": "お前の力を試させてもらおうか？",
+    "Text": "Shall I test your strength?",
+    "Enabled": true
+  },
+  "530366": {
+    "OriginalText": "新人だからって、\n何もできない訳じゃないんだからね！",
+    "Text": "Just because I'm new doesn't mean I can't do anything!",
+    "Enabled": true
+  },
+  "530367": {
+    "OriginalText": "何でもワシに相談するがいい。",
+    "Text": "You may consult me about anything.",
+    "Enabled": true
+  },
+  "530368": {
+    "OriginalText": "危険、探知。\nすぐに対処する。",
+    "Text": "Danger detected. Responding immediately.",
+    "Enabled": true
+  },
+  "530369": {
+    "OriginalText": "祟分長く眠っていたので\n早く武器を手にしたいですね。",
+    "Text": "I've been asleep for quite a long time, so I want to hold a weapon again soon.",
+    "Enabled": true
+  },
+  "530370": {
+    "OriginalText": "任務は正確、かつ速やかにが基本です。",
+    "Text": "Missions should be handled accurately and quickly.",
+    "Enabled": true
+  },
+  "530371": {
+    "OriginalText": "探索がんばろー！",
+    "Text": "Let's do our best exploring!",
+    "Enabled": true
+  },
+  "530372": {
+    "OriginalText": "人手は足りてます？\n何なりと申しつけてくれやす。",
+    "Text": "Do you have enough people? Ask me for anything.",
+    "Enabled": true
+  },
+  "530373": {
+    "OriginalText": "心配しなくてもやるべきことはやるわ。",
+    "Text": "Don't worry. I'll do what needs to be done.",
+    "Enabled": true
+  },
+  "530374": {
+    "OriginalText": "洋資が不足しているようですね。\nでも、ないものは作るまでです。",
+    "Text": "It seems supplies are lacking. If we don't have something, we'll make it.",
+    "Enabled": true
+  },
+  "530375": {
+    "OriginalText": "勝手な行動も、ある程度は推均するぞ。",
+    "Text": "I'll allow a certain amount of independent action.",
+    "Enabled": true
+  },
+  "530376": {
+    "OriginalText": "レンジャーは元気が一番！ だよねっ？",
+    "Text": "A Ranger needs energy most of all, right?",
+    "Enabled": true
+  },
+  "530377": {
+    "OriginalText": "アイテムに関して\n多少の知識があるわ……。",
+    "Text": "I know a little about items...",
+    "Enabled": true
+  },
+  "530378": {
+    "OriginalText": "私の力が皆さんのお役に立てるならば……",
+    "Text": "If my strength can help everyone...",
+    "Enabled": true
+  },
+  "530379": {
+    "OriginalText": "な、なんかガッカリしてない！？\nこれでもキャリアは長いんだからねっ！",
+    "Text": "H-hey, don't look disappointed! I've got a long career behind me!",
+    "Enabled": true
+  },
+  "530380": {
+    "OriginalText": "ほらっ、早く任務に向かうわよ！",
+    "Text": "Come on, let's get to the mission!",
+    "Enabled": true
+  },
+  "530381": {
+    "OriginalText": "共に戦いぬきましょう。",
+    "Text": "Let's fight through this together.",
+    "Enabled": true
+  },
+  "530382": {
+    "OriginalText": "私の力をどんどん役立てて。",
+    "Text": "Make good use of my strength.",
+    "Enabled": true
+  },
+  "530383": {
+    "OriginalText": "いい武器で戦うのって、気持ちいいよ。",
+    "Text": "Fighting with a good weapon feels great.",
+    "Enabled": true
+  },
+  "530384": {
+    "OriginalText": "鍛冶の道具を持ってると落ち着くんです。",
+    "Text": "Holding blacksmithing tools calms me down.",
+    "Enabled": true
+  },
+  "530385": {
+    "OriginalText": "あなたに、期待してる。",
+    "Text": "I'm counting on you.",
+    "Enabled": true
+  },
+  "530386": {
+    "OriginalText": "みんな、戦い疲れているんじゃない？\n私が代わりをしてあげるから\n一休みしてはどう？",
+    "Text": "Everyone looks tired from fighting. Why not rest while I take over?",
+    "Enabled": true
+  },
+  "530387": {
+    "OriginalText": "ふわわ、眠りすぎて法撃の使い方、\n忘れちゃいそうだ。\n早く身体を動かさないとな。",
+    "Text": "Yaaawn, I slept so long I might forget how to use Techniques. I need to move soon.",
+    "Enabled": true
+  },
+  "530388": {
+    "OriginalText": "私と一緒に頑張ってくれる？",
+    "Text": "Will you do your best together with me?",
+    "Enabled": true
+  },
+  "530389": {
+    "OriginalText": "よろ、しく……。",
+    "Text": "Nice... to meet you...",
+    "Enabled": true
+  },
+  "530390": {
+    "OriginalText": "長ってのは、後ろで\nどっしり構えてればいいんだ。",
+    "Text": "A leader should stand firmly in the rear.",
+    "Enabled": true
+  },
+  "530391": {
+    "OriginalText": "法撃の練習中なので\nご指導お願いします。",
+    "Text": "I'm practicing Techniques, so please teach me.",
+    "Enabled": true
+  },
+  "530392": {
+    "OriginalText": "おっはよーー！！\nさぁ、がんばっちゃうよー！",
+    "Text": "Good morning!! Come on, let's do our best!",
+    "Enabled": true
+  },
+  "530393": {
+    "OriginalText": "この荒野にあって\nこの拠点は暖かい光を放っているわ。",
+    "Text": "In this wasteland, this base gives off a warm light.",
+    "Enabled": true
+  },
+  "530394": {
+    "OriginalText": "石橋を叩いて渡る心を忘れるな。\n近頃は根こそぎ吹っ飛ばせば早い\nという者が多すぎる。",
+    "Text": "Remember to test the bridge before crossing it. Too many people these days think it's faster to blow the whole thing away.",
+    "Enabled": true
+  },
+  "530395": {
+    "OriginalText": "ん～、眠気覚ましに\n戦闘にでも行ってこようかな？",
+    "Text": "Hmm, maybe I'll go fight something to wake myself up.",
+    "Enabled": true
+  },
+  "530396": {
+    "OriginalText": "あなたのお力になれること\n嬉しく思います。",
+    "Text": "I'm happy to be of help to you.",
+    "Enabled": true
+  },
+  "530397": {
+    "OriginalText": "こんな環境はじめてだけど\nちゃんとしなきゃ……！",
+    "Text": "I've never been in an environment like this, but I need to keep it together...!",
+    "Enabled": true
+  },
+  "530398": {
+    "OriginalText": "適村適所を考えて、\n人員を配置するのよ。",
+    "Text": "Assign people according to where they're best suited.",
+    "Enabled": true
+  },
+  "530399": {
+    "OriginalText": "私に何をしてほしい？",
+    "Text": "What do you want me to do?",
+    "Enabled": true
+  },
+  "530400": {
+    "OriginalText": "ヨミが世話になっていると聞いた。\nあいつはちゃんとやっているだろうか？",
+    "Text": "I heard Yomi has been under your care. Is she doing well?",
+    "Enabled": true
+  },
+  "530401": {
+    "OriginalText": "ははは、何でも私に任せておけばいいさね！",
+    "Text": "Hahaha, just leave everything to me!",
+    "Enabled": true
+  },
+  "530402": {
+    "OriginalText": "みんな、疲れてない？\n正直に言っていいんだからね！\nあとは私に任せといて！",
+    "Text": "Everyone, aren't you tired? You can be honest! Leave the rest to me!",
+    "Enabled": true
+  },
+  "530403": {
+    "OriginalText": "ねぇ、わたしを早く戦場に連れて行って！",
+    "Text": "Hey, take me to the battlefield already!",
+    "Enabled": true
+  },
+  "530404": {
+    "OriginalText": "私の底力、見せてあげる！",
+    "Text": "I'll show you my hidden strength!",
+    "Enabled": true
+  },
+  "530405": {
+    "OriginalText": "私が目覚めたからには、もうご安心を。",
+    "Text": "Now that I'm awake, you can relax.",
+    "Enabled": true
+  },
+  "530406": {
+    "OriginalText": "デンゲキ的末っ子 ばず～こデス\nアナタのタメニ撃ちまくるヨーぅ！\nデンゲキＢＡＺＯＯＫＡ!! ヨロシクデス！",
+    "Text": "I'm Dengeki's youngest, Bazuko! I'll keep firing for you! Dengeki BAZOOKA!! Nice to meet you!",
+    "Enabled": true
+  },
+  "530407": {
+    "OriginalText": "強敵の旺いがします。\n充分な備えを持って、戦いにきましょう。",
+    "Text": "I sense a powerful enemy. Let's go into battle fully prepared.",
+    "Enabled": true
+  },
+  "530408": {
+    "OriginalText": "えっと、あたし、実は\n戦場での記憶ってあんまりなくて……。\nどうなってもしりませんよお？",
+    "Text": "I'm not sure how I...\nI don't recall anything before arriving here...\nWhat will become of me now...?",
+    "Enabled": true
+  },
+  "530409": {
+    "OriginalText": "なんじゃ、この[ruby ふね]艦[/ruby]は若いモンばっかりじゃのう……\nシブ～いジイさまのアークスはおらんのかいえ？",
+    "Text": "What is this [ruby ふね]ship[/ruby]? It's full of youngsters... Aren't there any cool old ARKS men around?",
+    "Enabled": true
+  },
+  "530410": {
+    "OriginalText": "皆さんのことは、必ず守ります。\nだから、私の傍を離れないでくださいね。",
+    "Text": "I will protect everyone. So please stay close to me.",
+    "Enabled": true
+  },
+  "530411": {
+    "OriginalText": "立ちふさがる敵はすべて吹き飛ばしてあげる。\nその代わりトドメはあなたに任せたわ。",
+    "Text": "I'll blast away every enemy in our path. I'll leave the finishing blow to you.",
+    "Enabled": true
+  },
+  "530412": {
+    "OriginalText": "やっと出番かよ……\n早くフィルディア姐さんに会わせろよー！",
+    "Text": "Finally my turn... Hurry up and let me see big sis Phildia!",
+    "Enabled": true
+  },
+  "530413": {
+    "OriginalText": "早く冒険に出たいわね。",
+    "Text": "I want to go adventuring soon.",
+    "Enabled": true
+  },
+  "530414": {
+    "OriginalText": "何かが違う気がする。",
+    "Text": "Something feels different.",
+    "Enabled": true
+  },
+  "530415": {
+    "OriginalText": "あれ？ コールドスリープ終了？\nってことは、外に出られるんだね！",
+    "Text": "Huh? Cold sleep is over? That means we can go outside!",
+    "Enabled": true
+  },
+  "530416": {
+    "OriginalText": "私なんかより、もっと元気な子を\n起こしてくれたらよかったのに……",
+    "Text": "You should've woken someone more energetic than me...",
+    "Enabled": true
+  },
+  "530417": {
+    "OriginalText": "果たしたい夢があります。",
+    "Text": "I have a dream I want to fulfill.",
+    "Enabled": true
+  },
+  "530418": {
+    "OriginalText": "この状況で活躍すれば、ボクも一躍有名人に！！",
+    "Text": "If I shine in this situation, I'll become famous overnight!!",
+    "Enabled": true
+  },
+  "530419": {
+    "OriginalText": "皆さんのお役に立てれば光栄です。",
+    "Text": "It would be an honor to help everyone.",
+    "Enabled": true
+  },
+  "530420": {
+    "OriginalText": "私でお役に立てることがあれば、\n気軽にお声掛けくださいね。",
+    "Text": "If there's anything I can do, please feel free to call me.",
+    "Enabled": true
+  },
+  "530421": {
+    "OriginalText": "細かい作業は苦手だが、\n大洋狩りならば、任せておくれ。",
+    "Text": "I'm bad at detailed work, but leave hunting big prey to me.",
+    "Enabled": true
+  },
+  "530422": {
+    "OriginalText": "この惑星は非常に興味深いですね。",
+    "Text": "This planet is extremely interesting.",
+    "Enabled": true
+  },
+  "530423": {
+    "OriginalText": "どんな状況でもオレのやることは変わらない。",
+    "Text": "No matter the situation, what I do doesn't change.",
+    "Enabled": true
+  },
+  "530424": {
+    "OriginalText": "どんな状況であろうと\nボクが何とかしてあげよう！",
+    "Text": "Whatever the situation, I'll take care of it!",
+    "Enabled": true
+  },
+  "530425": {
+    "OriginalText": "なんじゃ、わしの助力が必要になったということか？",
+    "Text": "So, you finally need my help?",
+    "Enabled": true
+  },
+  "530426": {
+    "OriginalText": "選んでいただけるとは光栄です。\n頑張ります！",
+    "Text": "I'm honored you chose me. I'll do my best!",
+    "Enabled": true
+  },
+  "530427": {
+    "OriginalText": "大丈夫だって！\nオレに任せろって！",
+    "Text": "It's fine! Leave it to me!",
+    "Enabled": true
+  },
+  "530428": {
+    "OriginalText": "おっし、いっちょ本気を出すか！",
+    "Text": "All right, time to get serious!",
+    "Enabled": true
+  },
+  "530429": {
+    "OriginalText": "どんな状況でもオレはオレの仕事をするだけだ。",
+    "Text": "No matter the situation, I just do my job.",
+    "Enabled": true
+  },
+  "530430": {
+    "OriginalText": "なかなかおもしろそうな状況だな。\n早くオレも任務に連れてってくれよ。",
+    "Text": "This looks pretty interesting. Take me on a mission soon.",
+    "Enabled": true
+  },
+  "530431": {
+    "OriginalText": "ほらっ、暗い顔しないの！\n一緒にがんばろっ！",
+    "Text": "Come on, don't look so gloomy! Let's do our best together!",
+    "Enabled": true
+  },
+  "530432": {
+    "OriginalText": "えっと……、選ばれたからには\n最後まで頑張る所存であります！",
+    "Text": "Um... since I've been chosen, I intend to do my best to the very end!",
+    "Enabled": true
+  },
+  "530433": {
+    "OriginalText": "へへっ、私を選ぶなんて\nなかなかお目が高いね！",
+    "Text": "Hehe, choosing me shows you have good taste!",
+    "Enabled": true
+  },
+  "530434": {
+    "OriginalText": "厳しい状況ではありますが、\n共に頑張りましょう。",
+    "Text": "The situation is harsh, but let's do our best together.",
+    "Enabled": true
+  },
+  "530435": {
+    "OriginalText": "何やら大層な事態になっているようだ。\n状況の報告を頼む。",
+    "Text": "This appears to be a serious situation. Give me a report.",
+    "Enabled": true
+  },
+  "530436": {
+    "OriginalText": "起こされたからには頑張るけど\nあんたも手を抜かないようにね！",
+    "Text": "Since you woke me, I'll work hard, but you better not slack off either!",
+    "Enabled": true
+  },
+  "530437": {
+    "OriginalText": "起こしてくださり、ありがとうごいます。\n期待には応えますよ。",
+    "Text": "Thank you for waking me. I'll meet your expectations.",
+    "Enabled": true
+  },
+  "530438": {
+    "OriginalText": "あなたが私の力を羞う未来は\n見えていたわ。",
+    "Text": "I already saw the future where you would need my power.",
+    "Enabled": true
+  },
+  "530439": {
+    "OriginalText": "わかりました、私の力をご覧に入れます。",
+    "Text": "Understood. Allow me to show you my strength.",
+    "Enabled": true
+  },
+  "530440": {
+    "OriginalText": "私の力を望みますか？",
+    "Text": "Do you want my power?",
+    "Enabled": true
+  },
+  "530441": {
+    "OriginalText": "過酷な環境は己を成長させる\nこの上ない好機となるだろう。",
+    "Text": "A harsh environment is the perfect chance to grow stronger.",
+    "Enabled": true
+  },
+  "530442": {
+    "OriginalText": "立ち止まって待ってても\n何も変わらないって教えてもらったから……！",
+    "Text": "I was taught that nothing changes if you just stand still and wait...!",
+    "Enabled": true
+  },
+  "530443": {
+    "OriginalText": "この[ruby ほし]惑星[/ruby]に残された最後の１人として\n託された使命を諦めるわけにはいきません。",
+    "Text": "As the last person left on this [ruby ほし]planet[/ruby], I cannot abandon the mission entrusted to me.",
+    "Enabled": true
+  },
+  "530444": {
+    "OriginalText": "えっと、あの……\nラボの備品の管理なら、任せてください！",
+    "Text": "Um... leave management of the lab supplies to me!",
+    "Enabled": true
+  },
+  "530445": {
+    "OriginalText": "仕方ありませんね、\n共に戦って差し上げますわ！",
+    "Text": "It can't be helped. I shall fight alongside you!",
+    "Enabled": true
+  },
+  "530446": {
+    "OriginalText": "いつでも出撃は可能だ。",
+    "Text": "I can deploy at any time.",
+    "Enabled": true
+  },
+  "530447": {
+    "OriginalText": "この惑星で犠牲になった多くの者のためにも\n早くこの惑星を脱出せねばな。",
+    "Text": "For all those sacrificed on this planet, we must escape as soon as possible.",
+    "Enabled": true
+  },
+  "530448": {
+    "OriginalText": "真に仲間を大切に出来ない者は\n私の部隊にはいらない。\nどんな状況であれ大切なものは仲間だ。",
+    "Text": "Anyone who cannot truly value their companions has no place in my unit. No matter the situation, companions are what matter.",
+    "Enabled": true
+  },
+  "530449": {
+    "OriginalText": "私の名前はズック、ズックだ。\n大切なことなので２回言った。\n忘れないように！",
+    "Text": "My name is Zukku. Zukku. I said it twice because it's important. Don't forget it!",
+    "Enabled": true
+  },
+  "530450": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530451": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530452": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530453": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530454": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530455": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530456": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530457": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530458": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530459": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530460": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530461": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530462": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530463": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530464": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530465": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530466": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530467": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530468": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530469": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530470": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530471": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530472": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530473": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530474": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530475": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530476": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530477": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530478": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530479": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530480": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530481": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530482": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530483": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530484": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530485": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530486": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530487": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530488": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530489": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530490": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530491": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530492": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530493": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530494": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530495": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530496": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530497": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530498": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  },
+  "530499": {
+    "OriginalText": "予備枠",
+    "Text": "Reserve Frame",
+    "Enabled": true
+  }
+}
